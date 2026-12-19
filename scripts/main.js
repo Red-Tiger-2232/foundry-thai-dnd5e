@@ -106,6 +106,104 @@ function translatePage(page) {
   if ( html || meaning ) page.text.content = `<div class="thai-dnd5e" lang="th">${meaning}${html ?? current}</div>`;
 }
 
+// ---- Display layer: Thai for English words left inside Thai text, Thai names on hover ----
+let wordRE = null, wordMap = null;
+function buildWords() {
+  wordMap = new Map();
+  for ( const [en, th] of Object.entries(DATA.names ?? {}) ) if ( en.length >= 4 ) wordMap.set(en, th);
+  for ( const [en, th] of Object.entries(DATA.terms ?? {}) ) {
+    if ( en.startsWith("_") ) continue;
+    wordMap.set(en, th); wordMap.set(en.toLowerCase(), th);
+  }
+  const keys = [...new Set([...wordMap.keys()].map(k => k.toLowerCase()))].sort((a, b) => b.length - a.length);
+  const esc = k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  wordRE = new RegExp(`(?<![A-Za-z])(${keys.map(esc).join("|")})(?![A-Za-z])`, "gi");
+}
+function lookupWord(m) {
+  // Names match with their own capitals; game terms match any case.
+  return wordMap.get(m) ?? (DATA.terms?.[m] || null) ?? wordMap.get(m.toLowerCase())
+    ?? wordMap.get(m[0].toUpperCase() + m.slice(1).toLowerCase()) ?? null;
+}
+const SKIP = "script, style, code, [contenteditable], prose-mirror, textarea, .thai-dnd5e-term";
+function thaiizeText(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  for ( let n = walker.nextNode(); n; n = walker.nextNode() ) {
+    if ( /[A-Za-z]{3}/.test(n.nodeValue) && !n.parentElement?.closest(SKIP) ) nodes.push(n);
+  }
+  for ( const node of nodes ) {
+    const text = node.nodeValue;
+    wordRE.lastIndex = 0;
+    if ( !wordRE.test(text) ) continue;
+    wordRE.lastIndex = 0;
+    const plain = !!node.parentElement.closest("a, #tooltip, [data-tooltip], [data-tooltip-html]");
+    const frag = document.createDocumentFragment();
+    let last = 0, changed = false;
+    for ( const m of text.matchAll(wordRE) ) {
+      const th = lookupWord(m[0]);
+      if ( !th ) continue;
+      changed = true;
+      // "ไทย (english gloss)": the gloss is now Thai too, so drop it instead of saying it twice.
+      if ( text[m.index - 1] === "(" && text[m.index + m[0].length] === ")" && /[\u0E00-\u0E7F]\s*\($/.test(text.slice(0, m.index)) ) {
+        frag.append(text.slice(last, m.index - 1).replace(/\s+$/, ""));
+        last = m.index + m[0].length + 1;
+        continue;
+      }
+      frag.append(text.slice(last, m.index));
+      if ( plain ) frag.append(th);
+      else {
+        const span = document.createElement("span");
+        span.className = "thai-dnd5e-term"; span.dataset.tooltip = m[0]; span.textContent = th;
+        frag.append(span);
+      }
+      last = m.index + m[0].length;
+    }
+    if ( !changed ) continue;
+    frag.append(text.slice(last));
+    node.replaceWith(frag);
+  }
+}
+const TITLE_SEL = ".name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
+function addThaiNames(root) {
+  for ( const el of root.querySelectorAll(TITLE_SEL) ) {
+    if ( el.dataset.thaiName ) continue;
+    const th = DATA.names?.[el.textContent.trim()];
+    if ( !th ) continue;
+    el.dataset.thaiName = th;
+    if ( el.closest("#tooltip") ) {
+      const line = document.createElement("span");
+      line.className = "thai-dnd5e-name"; line.textContent = th;
+      el.after(line);
+    } else if ( !el.closest("[data-tooltip], [data-tooltip-html]") ) {
+      el.dataset.tooltip = th;
+    }
+  }
+}
+function processNode(el) {
+  if ( !(el instanceof HTMLElement) ) return;
+  addThaiNames(el);
+  const blocks = el.matches(".thai-dnd5e") ? [el] : el.querySelectorAll(".thai-dnd5e");
+  for ( const b of blocks ) thaiizeText(b);
+}
+function startDisplayLayer() {
+  buildWords();
+  processNode(document.body);
+  const pending = new Set();
+  let scheduled = false;
+  new MutationObserver(records => {
+    for ( const r of records ) for ( const n of r.addedNodes ) if ( n.nodeType === 1 ) pending.add(n);
+    if ( scheduled || !pending.size ) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      const nodes = [...pending]; pending.clear();
+      for ( const n of nodes ) if ( n.isConnected ) {
+        try { processNode(n); } catch(err) { console.error(`${MODULE_ID} |`, err); }
+      }
+    });
+  }).observe(document.body, { childList: true, subtree: true });
+}
+
 // Roll cards say e.g. "เช็ก Wisdom (Perception)": hovering the line shows what the words mean.
 function addRollTooltip(message, html) {
   const sys = message.system ?? {};
@@ -125,6 +223,18 @@ function addRollTooltip(message, html) {
 // Run after base data and again after derived data: dnd5e fills some descriptions
 // (e.g. items on premade heroes) only while deriving. A text already in Thai has no
 // entry, so the second pass leaves it alone.
+// GM-facing text: effect descriptions, monster biographies, roll tables and their results.
+function swapHTML(obj, key) {
+  const v = obj?.[key];
+  if ( typeof v !== "string" || !v || v.startsWith('<div class="thai-dnd5e"') ) return;
+  const e = textEntry(v);
+  if ( e?.desc ) obj[key] = `<div class="thai-dnd5e" lang="th">${e.desc}</div>`;
+}
+const translateEffect = effect => swapHTML(effect, "description");
+const translateActor = actor => swapHTML(actor.system?.details?.biography, "value");
+const translateTable = table => swapHTML(table, "description");
+const translateResult = result => swapHTML(result, "description");
+
 function wrapPrepare(cls, fn) {
   const proto = cls.prototype;
   for ( const method of ["prepareBaseData", "prepareDerivedData"] ) {
@@ -148,11 +258,21 @@ Hooks.once("init", () => {
     hint: "แสดงกล่องสรุปสั้น ๆ ไว้บนสุดของคำอธิบายคาถา ให้ GM และผู้เล่นรู้ทันทีว่าต้องทอยอะไร (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
+  game.settings.register(MODULE_ID, "thaiWords", {
+    name: "แปลคำอังกฤษในคำอธิบาย + ชี้ชื่อเห็นภาษาไทย",
+    hint: "เปลี่ยนคำอังกฤษที่ปนในคำอธิบาย (เช่น Dexterity, fire, Prone) เป็นไทย ชี้แล้วเห็นคำอังกฤษเดิม และชี้ชื่อคาถา/ไอเทม/สกิลแล้วเห็นชื่อไทย (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: true, requiresReload: true
+  });
   if ( !game.settings.get(MODULE_ID, "enabled") ) return;
   showGmBox = game.settings.get(MODULE_ID, "gmBox");
   wrapPrepare(CONFIG.Item.documentClass, translateItem);
   wrapPrepare(CONFIG.JournalEntryPage.documentClass, translatePage);
+  wrapPrepare(CONFIG.ActiveEffect.documentClass, translateEffect);
+  wrapPrepare(CONFIG.Actor.documentClass, translateActor);
+  wrapPrepare(CONFIG.RollTable.documentClass, translateTable);
+  wrapPrepare(CONFIG.TableResult.documentClass, translateResult);
   Hooks.on("renderChatMessageHTML", addRollTooltip);
+  if ( game.settings.get(MODULE_ID, "thaiWords") ) Hooks.once("ready", startDisplayLayer);
   console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
     + `${Object.keys(DATA.texts).length} other texts, `
     + `${Object.keys(DATA.conditions).length} condition pages`);
