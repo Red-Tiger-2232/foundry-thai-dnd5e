@@ -247,7 +247,9 @@ function thaiizeText(root, skip = SKIP) {
 const TITLE_SEL = "td.attribution-label, .name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
 let showThaiNames = false;
 let showParen = false;
-const thaiName = en => PCS.has(en) ? undefined : (DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined));
+const thaiName0 = en => PCS.has(en) ? undefined : (DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined));
+// "Fire Bolt (Legacy)" -> name of "Fire Bolt".
+const thaiName = en => thaiName0(en) ?? (/ \(Legacy\)$/.test(en ?? "") ? thaiName0(en.replace(/ \(Legacy\)$/, "")) : undefined);
 function addThaiNames(root) {
   for ( const el of root.querySelectorAll(TITLE_SEL) ) {
     if ( el.dataset.thaiName ) continue;
