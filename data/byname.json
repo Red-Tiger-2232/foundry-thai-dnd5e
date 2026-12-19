@@ -1,0 +1,7863 @@
+{
+"background|Acolyte": {
+"2014": "t:3389f0799e8ae",
+"2024": "t:ef5f3c56b9b0a"
+},
+"background|Criminal": {
+"2024": "t:41ac18ee1c881"
+},
+"background|Sage": {
+"2024": "t:12f3bd509f7a6c"
+},
+"background|Soldier": {
+"2024": "t:a3d3eefae0e66"
+},
+"class|Barbarian": {
+"2024": "t:1dd0a808f1cc16"
+},
+"class|Bard": {
+"2024": "t:17a9f47845c554"
+},
+"class|Cleric": {
+"2024": "t:1e033868c53cde"
+},
+"class|Druid": {
+"2024": "t:1e46f5a96365f9"
+},
+"class|Fighter": {
+"2024": "t:70328b036a372"
+},
+"class|Monk": {
+"2024": "t:1a019767467127"
+},
+"class|Paladin": {
+"2024": "t:111f03fc6586a6"
+},
+"class|Ranger": {
+"2024": "t:1b06e51518a81c"
+},
+"class|Rogue": {
+"2024": "t:3ce4f7726a50"
+},
+"class|Sorcerer": {
+"2024": "t:fec06f77bf65"
+},
+"class|Warlock": {
+"2024": "t:11e2dac19607b5"
+},
+"class|Wizard": {
+"2024": "t:fdb1c1fe6d00"
+},
+"consumable|Acid": {
+"2024": "t:13242ea8bd38b6"
+},
+"consumable|Acid (vial)": {
+"2014": "t:10c4b8a6a455e"
+},
+"consumable|Alchemist's Fire": {
+"2014": "t:d33f72b5acf00",
+"2024": "t:1ca4dd243060eb"
+},
+"consumable|Alchemy Jug": {
+"2014": "t:1f315e517f4425"
+},
+"consumable|Ammunition of Slaying": {
+"2024": "t:24ef441b685e9"
+},
+"consumable|Ammunition, +1, +2, or +3": {
+"2024": "t:1caf6294fa37e8"
+},
+"consumable|Antitoxin": {
+"2014": "t:bdffba7f900d7",
+"2024": "t:1978ca98d434c2"
+},
+"consumable|Apparatus of the Crab": {
+"2014": "t:ef21751b09862"
+},
+"consumable|Arrow": {
+"2014": "t:340633344263a"
+},
+"consumable|Arrow +1": {
+"2014": "t:12fe84ed8c9fce"
+},
+"consumable|Arrow +2": {
+"2014": "t:12fe84ed8c9fce"
+},
+"consumable|Arrow +3": {
+"2014": "t:12fe84ed8c9fce"
+},
+"consumable|Arrow of Slaying": {
+"2014": "t:bac38f1808111"
+},
+"consumable|Arrows": {
+"2024": "t:13a143b6c176c3"
+},
+"consumable|Assassin's Blood": {
+"2014": "t:b23142034740e",
+"2024": "t:1223225a780c6a"
+},
+"consumable|Bag of Beans": {
+"2014": "t:12db5ceef861f4"
+},
+"consumable|Bag of Tricks (Grey)": {
+"2014": "t:1800adce134e2"
+},
+"consumable|Bag of Tricks (Rust)": {
+"2014": "t:1e0e526728b95f"
+},
+"consumable|Bag of Tricks (Tan)": {
+"2014": "t:16d2250ad8fc35"
+},
+"consumable|Balance": {
+"2024": "t:189e836ecb6fc1"
+},
+"consumable|Ball Bearings": {
+"2014": "t:5b6259e30f8ae",
+"2024": "t:15f8212998ed62"
+},
+"consumable|Basic Poison": {
+"2014": "t:1f6a7cff4fa636"
+},
+"consumable|Bead of Force": {
+"2014": "t:1d5f776d92e479",
+"2024": "t:1ac82a865e3009"
+},
+"consumable|Bead of Nourishment": {
+"2024": "t:2451039b1d152"
+},
+"consumable|Block and Tackle": {
+"2014": "t:7810f708d9e09"
+},
+"consumable|Blowgun Needle": {
+"2014": "t:10c37a74dea8d9"
+},
+"consumable|Bolt of Slaying": {
+"2014": "t:1adcfcce8218a2"
+},
+"consumable|Bolts": {
+"2024": "t:19f4a92b56d13d"
+},
+"consumable|Bowl of Commanding Water Elementals": {
+"2014": "t:1d138a770ac4f6"
+},
+"consumable|Brass Horn of Valhalla": {
+"2014": "t:cfd6d32c6bc19"
+},
+"consumable|Brazier of Commanding Fire Elementals": {
+"2014": "t:1e9ebaa2ebf822"
+},
+"consumable|Bronze Horn of Valhalla": {
+"2014": "t:843dea1882bef"
+},
+"consumable|Broom of Flying": {
+"2014": "t:cf9a22fe9c28f"
+},
+"consumable|Bullets, Firearm": {
+"2024": "t:1af67a1047a91"
+},
+"consumable|Bullets, Sling": {
+"2024": "t:1af67a1047a91"
+},
+"consumable|Bullseye Lantern": {
+"2014": "t:187b609bda9891",
+"2024": "t:187b609bda9891"
+},
+"consumable|Burnt Othur Fumes": {
+"2014": "t:1819d6e511d75d",
+"2024": "t:1d5d68eb69c24b"
+},
+"consumable|Caltrops": {
+"2014": "t:a92ad88e0a037",
+"2024": "t:1a54feb44c9da3"
+},
+"consumable|Candle": {
+"2014": "t:bd0de5aec7995",
+"2024": "t:1fcce306b6a60f"
+},
+"consumable|Candle of Invocation": {
+"2014": "t:38ce1ea2cb57a",
+"2024": "t:1fc53964b9face"
+},
+"consumable|Carpet of Flying (3x5)": {
+"2014": "t:cdade527320e8"
+},
+"consumable|Carpet of Flying (4x6)": {
+"2014": "t:4abe23dca15ca"
+},
+"consumable|Carpet of Flying (5x7)": {
+"2014": "t:1471d39b776e3e"
+},
+"consumable|Carpet of Flying (6x9)": {
+"2014": "t:33979dd7bc397"
+},
+"consumable|Censer of Controlling Air Elementals": {
+"2014": "t:813aee5c28850"
+},
+"consumable|Chain": {
+"2024": "t:d7f066321473b"
+},
+"consumable|Chain (10 feet)": {
+"2014": "t:1eed1894604519"
+},
+"consumable|Chime of Opening": {
+"2014": "t:151b18d879922b"
+},
+"consumable|Climber's Kit": {
+"2014": "t:50c3bbe27e7fd"
+},
+"consumable|Comet": {
+"2024": "t:18b5e70b777112"
+},
+"consumable|Crawler Mucus": {
+"2014": "t:1c074886c12cc5",
+"2024": "t:436c7ecff1cc"
+},
+"consumable|Crossbow Bolt": {
+"2014": "t:1edb01a041369d"
+},
+"consumable|Crossbow Bolt +1": {
+"2014": "t:cdeef79effd16"
+},
+"consumable|Crossbow Bolt +2": {
+"2014": "t:cdeef79effd16"
+},
+"consumable|Crossbow Bolt +3": {
+"2014": "t:cdeef79effd16"
+},
+"consumable|Crystal Ball": {
+"2014": "t:3ea15618c1b1c"
+},
+"consumable|Crystal Ball of Mind Reading": {
+"2014": "t:1d8cd4ab27e2d9"
+},
+"consumable|Crystal Ball of Telepathy": {
+"2014": "t:8dbba268d318b"
+},
+"consumable|Crystal Ball of True Seeing": {
+"2014": "t:1d18d1fc51a4f5"
+},
+"consumable|Cube of Force": {
+"2014": "t:16042d1a738268"
+},
+"consumable|Cubic Gate": {
+"2014": "t:f371af9e38ceb"
+},
+"consumable|Decanter of Endless Water": {
+"2014": "t:147c85a7f6a8e5"
+},
+"consumable|Deck of Illusions": {
+"2014": "t:1e03297bccb8e7"
+},
+"consumable|Deck of Many Things": {
+"2014": "t:18d38391da94a6"
+},
+"consumable|Dimensional Shackles": {
+"2014": "t:17a46eb7df445c"
+},
+"consumable|Donjon": {
+"2024": "t:a740027930bc0"
+},
+"consumable|Drow Poison": {
+"2014": "t:199fa9e29ad8ac"
+},
+"consumable|Dust of Disappearance": {
+"2014": "t:1e6528ca993534",
+"2024": "t:182db376eb6b1c"
+},
+"consumable|Dust of Dryness": {
+"2014": "t:12fbfcfb9650a8",
+"2024": "t:1c80fdf127f3e2"
+},
+"consumable|Dust of Sneezing and Choking": {
+"2014": "t:12b4e2b2ebafb6",
+"2024": "t:133cb6b8c5062f"
+},
+"consumable|Efreeti Bottle": {
+"2014": "t:1a1e7a75d8bf42",
+"2024": "t:4635788c92cf0"
+},
+"consumable|Elemental Gem": {
+"2024": "t:487ecd2b2f7a"
+},
+"consumable|Elemental Gem (Blue Sapphire)": {
+"2024": "t:9e395ca711c40"
+},
+"consumable|Elemental Gem (Emerald)": {
+"2024": "t:6b33fde95684e"
+},
+"consumable|Elemental Gem (Red Corundum)": {
+"2024": "t:5e8f59ac1a8e0"
+},
+"consumable|Elemental Gem (Yellow Diamond)": {
+"2024": "t:17ca15a57f7f4e"
+},
+"consumable|Elemental Gem of Air": {
+"2014": "t:6fd7327119bab"
+},
+"consumable|Elemental Gem of Earth": {
+"2014": "t:1f829e93d78cd9"
+},
+"consumable|Elemental Gem of Fire": {
+"2014": "t:1feed109124369"
+},
+"consumable|Elemental Gem of Water": {
+"2014": "t:43cdc54ce094e"
+},
+"consumable|Elixir of Health": {
+"2024": "t:172918273fc10d"
+},
+"consumable|Essence of Ether": {
+"2014": "t:10f073c776a21f",
+"2024": "t:1b0954d3706b13"
+},
+"consumable|Euryale": {
+"2024": "t:58254c301fcb7"
+},
+"consumable|Eversmoking Bottle": {
+"2014": "t:27f542119c86c"
+},
+"consumable|Fates": {
+"2024": "t:d596492c2544"
+},
+"consumable|Feather Token": {
+"2024": "t:75fb7e9d19125"
+},
+"consumable|Feather Token (Anchor)": {
+"2024": "t:1eea807a0bca10"
+},
+"consumable|Feather Token (Bird)": {
+"2024": "t:e6b18ac9eaf2e"
+},
+"consumable|Feather Token (Fan)": {
+"2024": "t:3be7a30f4e6a4"
+},
+"consumable|Feather Token (Swan Boat)": {
+"2024": "t:bf9925ef87ab4"
+},
+"consumable|Feather Token (Tree)": {
+"2024": "t:c6f6bae87994a"
+},
+"consumable|Feather Token (Whip)": {
+"2024": "t:12e7e328cc7292"
+},
+"consumable|Feather Token Anchor": {
+"2014": "t:1a230d78ed3e52"
+},
+"consumable|Feather Token Bird": {
+"2014": "t:be374b97cc7fb"
+},
+"consumable|Feather Token Fan": {
+"2014": "t:1a750cff0a5a8f"
+},
+"consumable|Feather Token Swan Boat": {
+"2014": "t:129ec8aeab04a5"
+},
+"consumable|Feather Token Tree": {
+"2014": "t:1010c681c024a7"
+},
+"consumable|Feather Token Whip": {
+"2014": "t:183be867e52f40"
+},
+"consumable|Feed": {
+"2014": "t:8f81a66f2317d"
+},
+"consumable|Figurine of Wondrous Power (Bronze Griffon)": {
+"2014": "t:19a2d4b6a9901e"
+},
+"consumable|Figurine of Wondrous Power (Ebony Fly)": {
+"2014": "t:184e668f3f2fff"
+},
+"consumable|Figurine of Wondrous Power (Golden Lions)": {
+"2014": "t:132c6474224816"
+},
+"consumable|Figurine of Wondrous Power (Ivory Goat of Terror)": {
+"2014": "t:1f7035d8ffd4d4"
+},
+"consumable|Figurine of Wondrous Power (Ivory Goat of Travail)": {
+"2014": "t:1b208886cc07e9"
+},
+"consumable|Figurine of Wondrous Power (Ivory Goat of Traveling)": {
+"2014": "t:4c1c0ff69a46a"
+},
+"consumable|Figurine of Wondrous Power (Marble Elephant)": {
+"2014": "t:28391bffd7437"
+},
+"consumable|Figurine of Wondrous Power (Obsidian Steed)": {
+"2014": "t:1cdc9abfc9e49"
+},
+"consumable|Figurine of Wondrous Power (Onyx Dog)": {
+"2014": "t:9731460f06e2c"
+},
+"consumable|Figurine of Wondrous Power (Serpentine Owl)": {
+"2014": "t:7c842ca6b404d"
+},
+"consumable|Figurine of Wondrous Power (Silver Raven)": {
+"2014": "t:10df09fd7bc88a"
+},
+"consumable|Flames": {
+"2024": "t:a367c0977535d"
+},
+"consumable|Flask of Holy Water": {
+"2014": "t:144f3afca3fb45"
+},
+"consumable|Folding Boat": {
+"2014": "t:162c5ec6a85308"
+},
+"consumable|Fool": {
+"2024": "t:a0514380b371c"
+},
+"consumable|Gem": {
+"2024": "t:7562b3ca66018"
+},
+"consumable|Gem of Brightness": {
+"2014": "t:1c61d941218f05"
+},
+"consumable|Gem of Seeing": {
+"2014": "t:3559499ddeab0"
+},
+"consumable|Healer's Kit": {
+"2014": "t:4ca916cea6f4b",
+"2024": "t:1d9e69b05bcd0"
+},
+"consumable|Hempen Rope (50 ft.)": {
+"2014": "t:1fd48650a5b9a7"
+},
+"consumable|Holy Water": {
+"2024": "t:13746cb28df758"
+},
+"consumable|Hooded Lantern": {
+"2014": "t:ec2fc5ded227c",
+"2024": "t:ec2fc5ded227c"
+},
+"consumable|Horn of Blasting": {
+"2014": "t:2470df16193e8"
+},
+"consumable|Horseshoes of Speed": {
+"2014": "t:1e6c3009b746e6"
+},
+"consumable|Horseshoes of a Zephyr": {
+"2014": "t:137bd401bf34ab"
+},
+"consumable|Hunting Trap": {
+"2014": "t:1a3d39b3f6ff34",
+"2024": "t:17adf5ddbcc776"
+},
+"consumable|Ink": {
+"2024": "t:17b8bd09200dab"
+},
+"consumable|Instant Fortress": {
+"2014": "t:1f6dba72bf8791"
+},
+"consumable|Iron Bands of Binding": {
+"2014": "t:1b2790b0f435e6"
+},
+"consumable|Iron Flask": {
+"2014": "t:11fa40208e634f"
+},
+"consumable|Iron Horn of Valhalla": {
+"2014": "t:16442b15ffab37"
+},
+"consumable|Iron Spike": {
+"2014": "t:5b34cb493ee85"
+},
+"consumable|Jester": {
+"2024": "t:dc8ed7516a9c8"
+},
+"consumable|Key": {
+"2024": "t:1e89bd9fb055fd"
+},
+"consumable|Knight": {
+"2024": "t:ff06450d8babb"
+},
+"consumable|Lamp": {
+"2014": "t:12bb0ccd016dc8"
+},
+"consumable|Lantern of Revealing": {
+"2014": "t:1a7afb3547335d"
+},
+"consumable|Lock": {
+"2014": "t:88997e4be6d98"
+},
+"consumable|Magical Berries": {
+"2024": "t:13a7f66f9a88d7"
+},
+"consumable|Malice": {
+"2014": "t:1bd018eb8e0321",
+"2024": "t:12abf130492fea"
+},
+"consumable|Manacles": {
+"2014": "t:13cf1fa8f64057",
+"2024": "t:1918f08b19b1e2"
+},
+"consumable|Manual of Bodily Health": {
+"2014": "t:1f6e15b6602f3d"
+},
+"consumable|Manual of Gainful Exercise": {
+"2014": "t:c9a2e61eb2cf7"
+},
+"consumable|Manual of Golems": {
+"2014": "t:1a4f2d2272eecb"
+},
+"consumable|Manual of Quickness of Action": {
+"2014": "t:14ff8e161444ac"
+},
+"consumable|Marvelous Pigments": {
+"2014": "t:c218cc5e1965"
+},
+"consumable|Midnight Tears": {
+"2014": "t:d41ffacbb4ceb",
+"2024": "t:3ec129924cb36"
+},
+"consumable|Mirror of Life Trapping": {
+"2014": "t:512865fee0367"
+},
+"consumable|Moon": {
+"2024": "t:2ff300efe2b7b"
+},
+"consumable|Necklace of Fireballs": {
+"2014": "t:1f93b3f4783f47"
+},
+"consumable|Needles": {
+"2024": "t:1af67a1047a91"
+},
+"consumable|Oil": {
+"2024": "t:1db92e3bc7cd39"
+},
+"consumable|Oil Flask": {
+"2014": "t:19c2be89dea2ce"
+},
+"consumable|Oil of Etherealness": {
+"2014": "t:530734aaa062d",
+"2024": "t:1cf47e5e17cecd"
+},
+"consumable|Oil of Sharpness": {
+"2014": "t:cfe9976a2fe4",
+"2024": "t:1817fa2c1c0ec9"
+},
+"consumable|Oil of Slipperiness": {
+"2014": "t:feda2f89afbb8",
+"2024": "t:1c51815cae3e85"
+},
+"consumable|Oil of Taggit": {
+"2014": "t:dc1ef2af3eaa",
+"2024": "t:1003fce25c95b"
+},
+"consumable|Pale Tincture": {
+"2014": "t:d7864aa5c431a",
+"2024": "t:aaf22796d666b"
+},
+"consumable|Pearl of Power": {
+"2014": "t:546d74a4abd3"
+},
+"consumable|Philter of Love": {
+"2014": "t:9928e9fd454fc",
+"2024": "t:8cebdec85d9bb"
+},
+"consumable|Pipes of Haunting": {
+"2014": "t:674763e3195b2"
+},
+"consumable|Pipes of the Sewers": {
+"2014": "t:c625561746643"
+},
+"consumable|Piton": {
+"2014": "t:10c0a70f4a47c1"
+},
+"consumable|Poison, Basic": {
+"2024": "t:12efdda3d4c008"
+},
+"consumable|Portable Hole": {
+"2014": "t:18ee60c9acd2ef"
+},
+"consumable|Portable Ram": {
+"2014": "t:fe2e5ae7eb9bd"
+},
+"consumable|Potion of Acid Resistance": {
+"2014": "t:13f22bf701f31b"
+},
+"consumable|Potion of Animal Friendship": {
+"2014": "t:b9fd441045dae",
+"2024": "t:1f757932c31bd5"
+},
+"consumable|Potion of Clairvoyance": {
+"2014": "t:1065ab45101463",
+"2024": "t:125a7cf0aff256"
+},
+"consumable|Potion of Climbing": {
+"2014": "t:80ecc3cede0a8",
+"2024": "t:1a0c09737372f9"
+},
+"consumable|Potion of Cloud Giant Strength": {
+"2014": "t:154d3a373c973a"
+},
+"consumable|Potion of Cold Resistance": {
+"2014": "t:336527883152e"
+},
+"consumable|Potion of Diminution": {
+"2014": "t:1f71a9253ff3e6",
+"2024": "t:50e1df57e1be0"
+},
+"consumable|Potion of Fire Giant Strength": {
+"2014": "t:287e1eabdd2fb"
+},
+"consumable|Potion of Fire Resistance": {
+"2014": "t:1313baca26638"
+},
+"consumable|Potion of Flying": {
+"2014": "t:16b411b967dc90",
+"2024": "t:8a86906175605"
+},
+"consumable|Potion of Force Resistance": {
+"2014": "t:169dac226edcb5"
+},
+"consumable|Potion of Frost Giant Strength": {
+"2014": "t:5126dfbf5442e"
+},
+"consumable|Potion of Gaseous Form": {
+"2014": "t:105822747fe452",
+"2024": "t:16296707845081"
+},
+"consumable|Potion of Giant Strength": {
+"2024": "t:136ff716fb764d"
+},
+"consumable|Potion of Giant Strength (Cloud)": {
+"2024": "t:76de3c9359c72"
+},
+"consumable|Potion of Giant Strength (Fire)": {
+"2024": "t:431f89c802df5"
+},
+"consumable|Potion of Giant Strength (Frost)": {
+"2024": "t:1e8239ff12c52d"
+},
+"consumable|Potion of Giant Strength (Hill)": {
+"2024": "t:1143d924a7e1"
+},
+"consumable|Potion of Giant Strength (Stone)": {
+"2024": "t:1e8239ff12c52d"
+},
+"consumable|Potion of Giant Strength (Storm)": {
+"2024": "t:16a06869475636"
+},
+"consumable|Potion of Greater Healing": {
+"2014": "t:90977040e9a7f"
+},
+"consumable|Potion of Growth": {
+"2014": "t:445b9c8870ab9",
+"2024": "t:15cce687bceb41"
+},
+"consumable|Potion of Healing": {
+"2014": "t:90977040e9a7f"
+},
+"consumable|Potion of Healing (Greater)": {
+"2024": "t:788f6af2eac4d"
+},
+"consumable|Potion of Healing (Superior)": {
+"2024": "t:22857f8dd466d"
+},
+"consumable|Potion of Healing (Supreme)": {
+"2024": "t:6f3daa1679c6a"
+},
+"consumable|Potion of Heroism": {
+"2014": "t:1de730341103eb",
+"2024": "t:55380f0f07cc5"
+},
+"consumable|Potion of Hill Giant Strength": {
+"2014": "t:198bc474d65c13"
+},
+"consumable|Potion of Invisibility": {
+"2014": "t:15066afe9ee8ef",
+"2024": "t:1f581bc74b0c92"
+},
+"consumable|Potion of Invulnerability": {
+"2024": "t:115d69f7b22528"
+},
+"consumable|Potion of Lightning Resistance": {
+"2014": "t:13e0a6cd86c21b"
+},
+"consumable|Potion of Longevity": {
+"2024": "t:4d60d2549b1d9"
+},
+"consumable|Potion of Mind Reading": {
+"2014": "t:1536e659bfcff7",
+"2024": "t:7e31efe8ff632"
+},
+"consumable|Potion of Necrotic Resistance": {
+"2014": "t:1f4291813d9ef1"
+},
+"consumable|Potion of Poison": {
+"2014": "t:7c52eb775f886",
+"2024": "t:1334b352c0ad46"
+},
+"consumable|Potion of Poison Resistance": {
+"2014": "t:5a151cf916417"
+},
+"consumable|Potion of Psychic Resistance": {
+"2014": "t:d2fba353cd20c"
+},
+"consumable|Potion of Radiant Resistance": {
+"2014": "t:e0d9aeca58859"
+},
+"consumable|Potion of Resistance": {
+"2024": "t:1f274bbe8c5516"
+},
+"consumable|Potion of Speed": {
+"2014": "t:f9b0ae3e34712",
+"2024": "t:b97e4d7e0b4e3"
+},
+"consumable|Potion of Stone Giant Strength": {
+"2014": "t:43806c46294bf"
+},
+"consumable|Potion of Storm Giant Strength": {
+"2014": "t:ca61c6a940b3a"
+},
+"consumable|Potion of Superior Healing": {
+"2014": "t:90977040e9a7f"
+},
+"consumable|Potion of Supreme Healing": {
+"2014": "t:90977040e9a7f"
+},
+"consumable|Potion of Thunder Resistance": {
+"2014": "t:d7d9f1ffe1cec"
+},
+"consumable|Potion of Vitality": {
+"2024": "t:1980e1ff8ee271"
+},
+"consumable|Potion of Water Breathing": {
+"2014": "t:7a29bfff484f1",
+"2024": "t:c228038b7fd9f"
+},
+"consumable|Purple Worm Poison": {
+"2014": "t:119864156c3b79",
+"2024": "t:249051bda8183"
+},
+"consumable|Puzzle": {
+"2024": "t:a1c9508e6d35d"
+},
+"consumable|Rations": {
+"2014": "t:1da175b6cca774",
+"2024": "t:61978e01e2435"
+},
+"consumable|Restorative Ointment": {
+"2014": "t:12fa91f5c2b046"
+},
+"consumable|Rogue": {
+"2024": "t:58eb4c807c8a7"
+},
+"consumable|Rope": {
+"2024": "t:14096d925e7bf7"
+},
+"consumable|Rope of Climbing": {
+"2014": "t:1ed0d93cc9bc3d"
+},
+"consumable|Rope of Entanglement": {
+"2014": "t:1ec3a436aea167"
+},
+"consumable|Ruin": {
+"2024": "t:1e51228a977cc"
+},
+"consumable|Sage": {
+"2024": "t:1ab2a1da5ae44"
+},
+"consumable|Scarab of Protection": {
+"2014": "t:1195f038db728d"
+},
+"consumable|Serpent Venom": {
+"2014": "t:1bdd7e48a49c99",
+"2024": "t:1f38d70553ea89"
+},
+"consumable|Silk Rope (50 ft.)": {
+"2014": "t:1fd48650a5b9a7"
+},
+"consumable|Silver Horn of Valhalla": {
+"2014": "t:f532f1c02737e"
+},
+"consumable|Skull": {
+"2024": "t:37910aa78c501"
+},
+"consumable|Sling Bullet": {
+"2014": "t:e7890cc3e9250"
+},
+"consumable|Sling Bullet +1": {
+"2014": "t:8704996f1c558"
+},
+"consumable|Sling Bullet +2": {
+"2014": "t:8704996f1c558"
+},
+"consumable|Sling Bullet +3": {
+"2014": "t:8704996f1c558"
+},
+"consumable|Sling Bullet of Slaying": {
+"2014": "t:1a2c27711238d5"
+},
+"consumable|Sovereign Glue": {
+"2014": "t:df6051183a6e7"
+},
+"consumable|Spell Scroll": {
+"2024": "t:77afadb2203ed"
+},
+"consumable|Spell Scroll 1st Level": {
+"2014": "t:109f73238b61f8"
+},
+"consumable|Spell Scroll 2nd Level": {
+"2014": "t:1c8a2a86c00279"
+},
+"consumable|Spell Scroll 3rd Level": {
+"2014": "t:1a8e923407a1f7"
+},
+"consumable|Spell Scroll 4th Level": {
+"2014": "t:1ab2b291fc86de"
+},
+"consumable|Spell Scroll 5th Level": {
+"2014": "t:1efeb907073023"
+},
+"consumable|Spell Scroll 6th Level": {
+"2014": "t:1ea802981b94a7"
+},
+"consumable|Spell Scroll 7th Level": {
+"2014": "t:17e5da04cac2b7"
+},
+"consumable|Spell Scroll 8th Level": {
+"2014": "t:1e48f3bf46b5e2"
+},
+"consumable|Spell Scroll 9th Level": {
+"2014": "t:16f6602e9969c5"
+},
+"consumable|Spell Scroll Cantrip": {
+"2014": "t:137baedda7bef5"
+},
+"consumable|Spell Scroll, 1st Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 2nd Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 3rd Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 4th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 5th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 6th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 7th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 8th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, 9th Level": {
+"2024": "t:fc4d72f11e805"
+},
+"consumable|Spell Scroll, Level 1": {
+"2024": "t:10dac8b7a633e0"
+},
+"consumable|Sphere of Annihilation": {
+"2014": "t:1b6594763e6a70"
+},
+"consumable|Spider's Sting": {
+"2024": "t:16247189827b7c"
+},
+"consumable|Star": {
+"2024": "t:1de49af2912eaa"
+},
+"consumable|Stone of Controlling Earth Elementals": {
+"2014": "t:92ef2855c437e"
+},
+"consumable|Sun": {
+"2024": "t:105e1e1dc01749"
+},
+"consumable|Talisman of Pure Good": {
+"2014": "t:122e81f8ee07e2"
+},
+"consumable|Talisman of Ultimate Evil": {
+"2014": "t:166f8bef1332e8"
+},
+"consumable|Talons": {
+"2024": "t:1d645569fb9198"
+},
+"consumable|Throne": {
+"2024": "t:1318ff36061803"
+},
+"consumable|Tome of Clear Thought": {
+"2014": "t:deb1eb9559805"
+},
+"consumable|Tome of Leadership and Influence": {
+"2014": "t:3fc6d5e54d33c"
+},
+"consumable|Tome of Understanding": {
+"2014": "t:aa75ebf914698"
+},
+"consumable|Torch": {
+"2014": "t:1e855dca38990a",
+"2024": "t:12bd0f707a5417"
+},
+"consumable|Torpor": {
+"2014": "t:733b0b04181c0",
+"2024": "t:1c0b9672fa7723"
+},
+"consumable|Truth Serum": {
+"2014": "t:12969cea301950",
+"2024": "t:1d5dc80665c7c7"
+},
+"consumable|Universal Solvent": {
+"2014": "t:15f1a23f75b4fb"
+},
+"consumable|Void": {
+"2024": "t:1ce0d95cfdcb4a"
+},
+"consumable|Water (Pint)": {
+"2024": "t:68b2d797f04ef"
+},
+"consumable|Water, fresh (Pint)": {
+"2024": "t:68b2d797f04ef"
+},
+"consumable|Waterskin": {
+"2014": "t:1e14b3e1ef601e"
+},
+"consumable|Well of Many Worlds": {
+"2014": "t:17f756698247dc"
+},
+"consumable|Wind Fan": {
+"2014": "t:1f4f16127a1d3d"
+},
+"consumable|Wyvern Poison": {
+"2014": "t:378b19755e891",
+"2024": "t:1c9a3dda377fc1"
+},
+"container|Alms Box": {
+"2014": "t:eb68466c0ebce"
+},
+"container|Backpack": {
+"2014": "t:13787899076a31",
+"2024": "t:1802b47c89ee85"
+},
+"container|Bag of Devouring": {
+"2014": "t:e568455ceb616",
+"2024": "t:5f4e5d46d035c"
+},
+"container|Bag of Holding": {
+"2014": "t:1adadcc26f313d",
+"2024": "t:c7de00298dcd5"
+},
+"container|Barrel": {
+"2014": "t:177c62320a386c",
+"2024": "t:c6125563b064c"
+},
+"container|Basket": {
+"2014": "t:6251e559891a6",
+"2024": "t:1ad340589777e1"
+},
+"container|Bottle, Glass": {
+"2024": "t:fb0f8676a3148"
+},
+"container|Bucket": {
+"2014": "t:11b7388a450765",
+"2024": "t:8b47a83812cd4"
+},
+"container|Burglar's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:e03763c5deb37"
+},
+"container|Case, Crossbow Bolt": {
+"2024": "t:15e4b4a296350"
+},
+"container|Case, Map or Scroll": {
+"2024": "t:ac59cf64f11af"
+},
+"container|Chest": {
+"2014": "t:10d0d36b83e15d",
+"2024": "t:1ed06bf133d35c"
+},
+"container|Component Pouch": {
+"2014": "t:1e4a4af59a0689",
+"2024": "t:8e60a81c06d3a"
+},
+"container|Crossbow Bolt Case": {
+"2014": "t:1b60f4ae675832"
+},
+"container|Diplomat's Pack": {
+"2014": "t:10d0d36b83e15d",
+"2024": "t:11385d0258cdbb"
+},
+"container|Dungeoneer's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:1457abcc0ff6a5"
+},
+"container|Efficient Quiver": {
+"2014": "t:b81efc040f2cd",
+"2024": "t:eee24c264d7a"
+},
+"container|Entertainer's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:ecaf148a915a2"
+},
+"container|Explorer's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:14830edc250d9a"
+},
+"container|Flask": {
+"2014": "t:996d6806e5b75",
+"2024": "t:9e37bd6cd03e5"
+},
+"container|Folding Boat": {
+"2024": "t:eb16af9d85014"
+},
+"container|Glass Bottle": {
+"2014": "t:1d59c4404b26c1"
+},
+"container|Handy Haversack": {
+"2014": "t:1e804154bdb432",
+"2024": "t:134edddc45e8b1"
+},
+"container|Iron Pot": {
+"2014": "t:29918450d1c6e"
+},
+"container|Jug": {
+"2014": "t:1138f9755e11bb",
+"2024": "t:1eeaecae443e30"
+},
+"container|Long Compartment": {
+"2024": "t:1ab201b3f869b6"
+},
+"container|Map Case": {
+"2014": "t:4ae1fd35253bb"
+},
+"container|Map or Scroll Case": {
+"2014": "t:4ae1fd35253bb",
+"2024": "t:4ae1fd35253bb"
+},
+"container|Midsize Compartment": {
+"2024": "t:bab669d6279dd"
+},
+"container|Pitcher": {
+"2014": "t:1138f9755e11bb"
+},
+"container|Pot, Iron": {
+"2024": "t:6880e69ba9ad"
+},
+"container|Pouch": {
+"2014": "t:ce6fbdb259cfb",
+"2024": "t:16d8a92ac2567b"
+},
+"container|Priest's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:f6812a11b1eb6"
+},
+"container|Quiver": {
+"2014": "t:67adf81166417",
+"2024": "t:1ec2d6ad263948"
+},
+"container|Sack": {
+"2014": "t:7d1547ed723a6",
+"2024": "t:1732523515bb64"
+},
+"container|Saddlebags": {
+"2014": "t:a3face6ed6035"
+},
+"container|Scholar's Pack": {
+"2014": "t:13787899076a31",
+"2024": "t:529743c948e61"
+},
+"container|Scroll Case": {
+"2014": "t:4ae1fd35253bb"
+},
+"container|Short Compartment": {
+"2024": "t:15ae33fa69bda"
+},
+"container|Tankard": {
+"2014": "t:18a38787e0730d"
+},
+"container|Vial": {
+"2014": "t:45093650832b7",
+"2024": "t:1bc6e0baa1a3ec"
+},
+"container|Waterskin": {
+"2024": "t:4c4ae767262f1"
+},
+"equipment|Activate Folding Boat": {
+"2024": "t:158fc12c1d2ec1"
+},
+"equipment|Adamantine Armor": {
+"2024": "t:4404e376f70e9"
+},
+"equipment|Adamantine Breastplate": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Chain Mail": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Chain Shirt": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Half Plate Armor": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Plate Armor": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Ring Mail": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Scale Mail": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Adamantine Splint Armor": {
+"2014": "t:1237136bb958fb"
+},
+"equipment|Air Ring of Elemental Command": {
+"2024": "t:f0fa4658012e4"
+},
+"equipment|Amulet": {
+"2014": "t:2f4e0f812981d",
+"2024": "t:1c7f92ff85eedd"
+},
+"equipment|Amulet of Health": {
+"2014": "t:ca86fb66a04da",
+"2024": "t:ef6e52590d059"
+},
+"equipment|Amulet of Proof against Detection and Location": {
+"2014": "t:9cf75358625a4",
+"2024": "t:13ff333ab1216f"
+},
+"equipment|Amulet of the Planes": {
+"2014": "t:14519bfb5c98ea",
+"2024": "t:181177e3bd6a49"
+},
+"equipment|Animated Shield": {
+"2014": "t:2a132cfd779d6",
+"2024": "t:fe20ba394c511"
+},
+"equipment|Apparatus of the Crab": {
+"2024": "t:14584f84429d50"
+},
+"equipment|Armor of Invulnerability": {
+"2014": "t:aedbd534549d2",
+"2024": "t:11d494cf53fe7a"
+},
+"equipment|Armor of Resistance": {
+"2024": "t:44ff7249a2a7d"
+},
+"equipment|Armor of Vulnerability": {
+"2014": "t:1fe0cb96d0a247",
+"2024": "t:e4236b1685675"
+},
+"equipment|Armor, +1, +2, or +3": {
+"2024": "t:289f35411312b"
+},
+"equipment|Arrow-Catching Shield": {
+"2014": "t:12cdedee3316cb",
+"2024": "t:f9c4f47f12ccf"
+},
+"equipment|Bag of Beans": {
+"2024": "t:9b0a7e148a814"
+},
+"equipment|Bell": {
+"2024": "t:16b9aa090d592"
+},
+"equipment|Belt of Cloud Giant Strength": {
+"2014": "t:148a339980a53b"
+},
+"equipment|Belt of Dwarvenkind": {
+"2014": "t:135659f7ecc2d5",
+"2024": "t:74de607561eec"
+},
+"equipment|Belt of Fire Giant Strength": {
+"2014": "t:8d83c44d0c957"
+},
+"equipment|Belt of Frost Giant Strength": {
+"2014": "t:e2b5a677633ea"
+},
+"equipment|Belt of Giant Strength": {
+"2024": "t:1b58b319bfa8aa"
+},
+"equipment|Belt of Giant Strength (cloud)": {
+"2024": "t:22eeced361148"
+},
+"equipment|Belt of Giant Strength (fire)": {
+"2024": "t:8b8d7bf840d7"
+},
+"equipment|Belt of Giant Strength (frost)": {
+"2024": "t:19410639de3655"
+},
+"equipment|Belt of Giant Strength (hill)": {
+"2024": "t:1223760dc77fb2"
+},
+"equipment|Belt of Giant Strength (stone)": {
+"2024": "t:19410639de3655"
+},
+"equipment|Belt of Giant Strength (storm)": {
+"2024": "t:1e9a0c4f7d298b"
+},
+"equipment|Belt of Hill Giant Strength": {
+"2014": "t:47ce42f5d3d83"
+},
+"equipment|Belt of Stone Giant Strength": {
+"2014": "t:e2b5a677633ea"
+},
+"equipment|Belt of Storm Giant Strength": {
+"2014": "t:6cac36da8866c"
+},
+"equipment|Bit and Bridle": {
+"2014": "t:b369adf602867"
+},
+"equipment|Boots of Elvenkind": {
+"2014": "t:192d58e4f00eee",
+"2024": "t:1996eea8a24dd6"
+},
+"equipment|Boots of Levitation": {
+"2014": "t:1f3be7e2046293",
+"2024": "t:115d4a3ec1d03d"
+},
+"equipment|Boots of Speed": {
+"2014": "t:74fffb0bde53",
+"2024": "t:17b1482afa6ac2"
+},
+"equipment|Boots of Striding and Springing": {
+"2014": "t:1c69ad4a0d760a",
+"2024": "t:192b78bb019cd8"
+},
+"equipment|Boots of the Winterlands": {
+"2014": "t:ff4fd84d826b9",
+"2024": "t:186314c60d2bd2"
+},
+"equipment|Bowl of Commanding Water Elementals": {
+"2024": "t:1b8e1011934271"
+},
+"equipment|Bracers of Archery": {
+"2014": "t:8e1133e695bc8",
+"2024": "t:b218902128726"
+},
+"equipment|Bracers of Defense": {
+"2014": "t:79c08381235a",
+"2024": "t:15b8d9e2df1496"
+},
+"equipment|Brass Horn of Valhalla": {
+"2024": "t:c1d3efe4f6777"
+},
+"equipment|Brazier of Commanding Fire Elementals": {
+"2024": "t:17d6fd586ac35"
+},
+"equipment|Breastplate": {
+"2014": "t:a33fb3e4bf0e5"
+},
+"equipment|Breastplate +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Breastplate +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Breastplate +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Breastplate Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Bronze Griffon": {
+"2024": "t:1497f46f81db62"
+},
+"equipment|Bronze Horn of Valhalla": {
+"2024": "t:19649c7f83dbf9"
+},
+"equipment|Brooch of Shielding": {
+"2014": "t:16d9f81ae38f2d",
+"2024": "t:303e3e500111f"
+},
+"equipment|Broom of Flying": {
+"2024": "t:416d17387baca"
+},
+"equipment|Cape of the Mountebank": {
+"2014": "t:f92fc9e56b0a",
+"2024": "t:1309cae6487413"
+},
+"equipment|Carpet of Flying": {
+"2024": "t:be18c39a9863a"
+},
+"equipment|Censer of Controlling Air Elementals": {
+"2024": "t:cea13e8f1ba4"
+},
+"equipment|Chain Mail": {
+"2014": "t:a9e55cce1395e"
+},
+"equipment|Chain Mail +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Mail +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Mail +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Mail Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Chain Shirt": {
+"2014": "t:13de4faf8ecc6e"
+},
+"equipment|Chain Shirt +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Shirt +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Shirt +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Chain Shirt Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Chime of Opening": {
+"2024": "t:2299c6c16c55d"
+},
+"equipment|Circlet of Blasting": {
+"2014": "t:188ba296a2c2c0",
+"2024": "t:15faa7832ddc2e"
+},
+"equipment|Climber's Kit": {
+"2024": "t:1f3215725aa825"
+},
+"equipment|Cloak of Arachnida": {
+"2014": "t:1da65c5e4931bf",
+"2024": "t:adf1b5b668574"
+},
+"equipment|Cloak of Displacement": {
+"2014": "t:f22fdc602b3c2",
+"2024": "t:1470e7ac7cc4f0"
+},
+"equipment|Cloak of Elvenkind": {
+"2014": "t:124913da6ca5e",
+"2024": "t:16a27f5323d83a"
+},
+"equipment|Cloak of Invisibility": {
+"2024": "t:1f789d50b972ee"
+},
+"equipment|Cloak of Protection": {
+"2014": "t:1b4c68de3c36d4",
+"2024": "t:182a39ac24a6"
+},
+"equipment|Cloak of the Bat": {
+"2014": "t:734ee8663081c",
+"2024": "t:4539b985aca4d"
+},
+"equipment|Cloak of the Manta Ray": {
+"2014": "t:7fdc34cebac59",
+"2024": "t:b90a9060c6c67"
+},
+"equipment|Clothes, Fine": {
+"2024": "t:1a94a6380f96cf"
+},
+"equipment|Clothes, Traveler's": {
+"2024": "t:166671c763fc22"
+},
+"equipment|Collapsing Roof": {
+"2024": "t:17fc00c8c12d0f"
+},
+"equipment|Common Clothes": {
+"2014": "t:7fccfbcf09bd1"
+},
+"equipment|Costume": {
+"2024": "t:175bb2a188efec"
+},
+"equipment|Costume Clothes": {
+"2014": "t:cca28da2e07c2"
+},
+"equipment|Crystal": {
+"2014": "t:f6d4dde869023",
+"2024": "t:157fed7d25e726"
+},
+"equipment|Crystal Ball": {
+"2024": "t:143769b034ae42"
+},
+"equipment|Crystal Ball of Mind Reading": {
+"2024": "t:7daf1b5c1a198"
+},
+"equipment|Crystal Ball of Telepathy": {
+"2024": "t:19ad229e80b654"
+},
+"equipment|Crystal Ball of True Seeing": {
+"2024": "t:16f70d7482b233"
+},
+"equipment|Cube of Force": {
+"2024": "t:1e11ccae97548"
+},
+"equipment|Cubic Gate": {
+"2024": "t:1531071eff1134"
+},
+"equipment|Decanter of Endless Water": {
+"2024": "t:bc54e10e8463f"
+},
+"equipment|Deck of Illusions": {
+"2024": "t:91a7654c20b12"
+},
+"equipment|Demon Armor": {
+"2014": "t:69b3356f1bb67",
+"2024": "t:146bec9b5c0954"
+},
+"equipment|Dimensional Shackles": {
+"2024": "t:13b6f2ecb9899b"
+},
+"equipment|Dragon Orb": {
+"2024": "t:677c9546dec1a"
+},
+"equipment|Dragon Scale Mail": {
+"2014": "t:1cd28d553164f0",
+"2024": "t:1b1b4ad6a7b499"
+},
+"equipment|Dwarven Plate": {
+"2014": "t:c280e86f4f606",
+"2024": "t:124ff1abb18076"
+},
+"equipment|Earth Ring of Elemental Command": {
+"2024": "t:1a1f605fe37c15"
+},
+"equipment|Ebony Fly": {
+"2024": "t:6b5bca560c6b8"
+},
+"equipment|Efreeti Chain": {
+"2024": "t:779331687ac14"
+},
+"equipment|Elven Chain": {
+"2014": "t:17cb9095acc73b",
+"2024": "t:138c11d0499d0b"
+},
+"equipment|Emblem": {
+"2014": "t:1eb6dc9ea9da04",
+"2024": "t:750214b822994"
+},
+"equipment|Eversmoking Bottle": {
+"2024": "t:1c1e7fb6373657"
+},
+"equipment|Exotic Saddle": {
+"2014": "t:11d3a1fb2b5116"
+},
+"equipment|Eyes of Charming": {
+"2014": "t:10e72a5dddcddb",
+"2024": "t:ec92bcad348c4"
+},
+"equipment|Eyes of Minute Seeing": {
+"2014": "t:1da75406bdbe6a",
+"2024": "t:134fb259c947cd"
+},
+"equipment|Eyes of the Eagle": {
+"2014": "t:162fa018446082",
+"2024": "t:1642c3fcf8cff3"
+},
+"equipment|Falling Net": {
+"2024": "t:14c46de83f35f2"
+},
+"equipment|Figurine of Wondrous Power": {
+"2024": "t:1b5875cd5f0e1b"
+},
+"equipment|Fine Clothes": {
+"2014": "t:ebe78abf82efe",
+"2024": "t:ebe78abf82efe"
+},
+"equipment|Fire Ring of Elemental Command": {
+"2024": "t:1b591aa5ab3eca"
+},
+"equipment|Fire-Casting Statue": {
+"2024": "t:f125e28d05b17"
+},
+"equipment|Gauntlets of Ogre Power": {
+"2014": "t:20916830eb5d0",
+"2024": "t:1e1a94d458acc9"
+},
+"equipment|Gem of Brightness": {
+"2024": "t:1b25efea9f7b36"
+},
+"equipment|Gem of Seeing": {
+"2024": "t:15b2cede9dcc93"
+},
+"equipment|Glamoured Studded Leather": {
+"2014": "t:68052032cf8cb",
+"2024": "t:12852292eb4538"
+},
+"equipment|Gloves of Missile Snaring": {
+"2014": "t:7bdf7c59b31de",
+"2024": "t:15c01d69bfaba7"
+},
+"equipment|Gloves of Swimming and Climbing": {
+"2014": "t:3151cad23f0f0",
+"2024": "t:dadc87fd84bcb"
+},
+"equipment|Gloves of Thievery": {
+"2024": "t:c30dcc0aee1f1"
+},
+"equipment|Goggles of Night": {
+"2014": "t:1b7fd660a8de35",
+"2024": "t:f9f6e470be5ca"
+},
+"equipment|Golden Lions": {
+"2024": "t:dac0ae255cb97"
+},
+"equipment|Grappling Hook": {
+"2024": "t:1a1e770dbb93b8"
+},
+"equipment|Gray Bag of Tricks": {
+"2024": "t:150ddae7d3c40a"
+},
+"equipment|Half Plate Armor": {
+"2014": "t:1cc908e0bb722"
+},
+"equipment|Half Plate Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Half Plate Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Half Plate Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Half Plate Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Hat of Disguise": {
+"2014": "t:ea0d31598b5c6",
+"2024": "t:f12492494aac"
+},
+"equipment|Hat of Many Spells": {
+"2024": "t:ed0cc4775d9cf"
+},
+"equipment|Headband of Intellect": {
+"2014": "t:1dc76c16d5638d",
+"2024": "t:16871f6b2c9359"
+},
+"equipment|Helm of Brilliance": {
+"2014": "t:161e43e17f3ed5",
+"2024": "t:185676c32c3e76"
+},
+"equipment|Helm of Comprehending Languages": {
+"2014": "t:1100ed5215a9a5",
+"2024": "t:c7b6d952a5ea"
+},
+"equipment|Helm of Telepathy": {
+"2014": "t:1b556ded0f6d36",
+"2024": "t:e78f7f933dafd"
+},
+"equipment|Helm of Teleportation": {
+"2014": "t:c4e73b9e9eca9",
+"2024": "t:6b88c2f425bd0"
+},
+"equipment|Hidden Pit": {
+"2024": "t:149dc43272760e"
+},
+"equipment|Hide Armor": {
+"2014": "t:143779a4f29f3d"
+},
+"equipment|Hide Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Hide Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Hide Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Hide Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Horn of Blasting": {
+"2024": "t:4bf66ec7f15ef"
+},
+"equipment|Horn of Valhalla": {
+"2024": "t:d51e1f28f4822"
+},
+"equipment|Horseshoes of Speed": {
+"2024": "t:15a4b1efcd9d47"
+},
+"equipment|Horseshoes of a Zephyr": {
+"2024": "t:fde27ed8c92e3"
+},
+"equipment|Immovable Rod": {
+"2014": "t:34bbc955b202a",
+"2024": "t:1017a75a18a7b9"
+},
+"equipment|Ink Pen": {
+"2024": "t:15d16de8456b2"
+},
+"equipment|Instant Fortress": {
+"2024": "t:79718faadfbae"
+},
+"equipment|Ioun Stone": {
+"2024": "t:140eadd077077b"
+},
+"equipment|Ioun Stone of Absorption": {
+"2014": "t:46c380b0e3506",
+"2024": "t:1781281618dbbd"
+},
+"equipment|Ioun Stone of Agility": {
+"2014": "t:ddfbb27644360",
+"2024": "t:14df484952816a"
+},
+"equipment|Ioun Stone of Awareness": {
+"2014": "t:8020f7fe837e6",
+"2024": "t:1d482fb7bf1ec3"
+},
+"equipment|Ioun Stone of Fortitude": {
+"2014": "t:a73bec6be857f",
+"2024": "t:2a950834f342"
+},
+"equipment|Ioun Stone of Greater Absorption": {
+"2014": "t:10e110a3811783",
+"2024": "t:69ef8ce721587"
+},
+"equipment|Ioun Stone of Insight": {
+"2014": "t:1b2b780ab6acbb",
+"2024": "t:92416d0dc160c"
+},
+"equipment|Ioun Stone of Intellect": {
+"2014": "t:1259d6d0ce7cdc",
+"2024": "t:ffa25f8331169"
+},
+"equipment|Ioun Stone of Leadership": {
+"2014": "t:11709a8f5fb078",
+"2024": "t:15dc2d22b029d7"
+},
+"equipment|Ioun Stone of Mastery": {
+"2014": "t:1c2016d2884565",
+"2024": "t:14773d0a63e458"
+},
+"equipment|Ioun Stone of Protection": {
+"2014": "t:1409ddb59535fa",
+"2024": "t:e268bd33c99b0"
+},
+"equipment|Ioun Stone of Regeneration": {
+"2014": "t:7c2e3221593b6",
+"2024": "t:196039a5d937c8"
+},
+"equipment|Ioun Stone of Reserve": {
+"2014": "t:1371c92d771b25",
+"2024": "t:2f50a8ad306e1"
+},
+"equipment|Ioun Stone of Strength": {
+"2014": "t:1871af1b15d4f0",
+"2024": "t:1361a67b601863"
+},
+"equipment|Ioun Stone of Sustenance": {
+"2014": "t:1c3c5f2c278917",
+"2024": "t:165939c51410f5"
+},
+"equipment|Iron Bands": {
+"2024": "t:1288157be39818"
+},
+"equipment|Iron Flask": {
+"2024": "t:bd52b67f3f499"
+},
+"equipment|Iron Horn of Valhalla": {
+"2024": "t:1e1e941608018b"
+},
+"equipment|Ivory Goats": {
+"2024": "t:773bf9c63cb28"
+},
+"equipment|Lamp": {
+"2024": "t:15e6b24465c965"
+},
+"equipment|Lantern of Revealing": {
+"2024": "t:19662d367b7b11"
+},
+"equipment|Lantern, Bullseye": {
+"2024": "t:175a57057b3fa6"
+},
+"equipment|Lantern, Hooded": {
+"2024": "t:c8e152b9083eb"
+},
+"equipment|Leather Armor": {
+"2014": "t:10e36de3950b4b"
+},
+"equipment|Leather Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Leather Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Leather Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Leather Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Mantle of Spell Resistance": {
+"2014": "t:1d5e3e6429db0f",
+"2024": "t:9fbbf91a43ed6"
+},
+"equipment|Manual of Bodily Health": {
+"2024": "t:196bbbdba7c182"
+},
+"equipment|Manual of Gainful Exercise": {
+"2024": "t:245c1ef27deaa"
+},
+"equipment|Manual of Golems": {
+"2024": "t:a83dd3e2dc3d"
+},
+"equipment|Manual of Quickness of Action": {
+"2024": "t:df29c887176a6"
+},
+"equipment|Marble Elephant": {
+"2024": "t:1f4f1dac6efd28"
+},
+"equipment|Marvelous Pigments": {
+"2024": "t:14842a0df196d3"
+},
+"equipment|Medallion of Thoughts": {
+"2014": "t:1b92e616834eca",
+"2024": "t:92bcecaa0d6a"
+},
+"equipment|Military Saddle": {
+"2014": "t:58534281dce9c"
+},
+"equipment|Mirror of Life Trapping": {
+"2024": "t:316fd173e2617"
+},
+"equipment|Mithral Armor": {
+"2024": "t:1435cacbf13cf9"
+},
+"equipment|Mithral Breastplate": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Chain Mail": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Chain Shirt": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Half Plate Armor": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Plate Armor": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Ring Mail": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Scale Mail": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mithral Splint Armor": {
+"2014": "t:1262ad87530894"
+},
+"equipment|Mysterious Deck": {
+"2024": "t:19bb05308183ee"
+},
+"equipment|Necklace of Adaptation": {
+"2014": "t:1fe05f277d3bc",
+"2024": "t:18509d72c7972f"
+},
+"equipment|Necklace of Fireballs": {
+"2024": "t:160e1abbd81697"
+},
+"equipment|Necklace of Prayer Beads": {
+"2014": "t:e1300a623624a",
+"2024": "t:30fa6b2152d4f"
+},
+"equipment|Net": {
+"2024": "t:d4dfc40c728c2"
+},
+"equipment|Obsidian Steed": {
+"2024": "t:101c96c3f50fce"
+},
+"equipment|Onyx Dog": {
+"2024": "t:7da67a8136b6e"
+},
+"equipment|Orb": {
+"2014": "t:ef0d78af763df",
+"2024": "t:157fed7d25e726"
+},
+"equipment|Orb of Dragonkind": {
+"2014": "t:1d059595070051"
+},
+"equipment|Pack Saddle": {
+"2014": "t:695d08c638aa9"
+},
+"equipment|Padded Armor": {
+"2014": "t:1d7545e3ce5b15"
+},
+"equipment|Padded Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Padded Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Padded Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Padded Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Pearl of Power": {
+"2024": "t:177a1533ab34ae"
+},
+"equipment|Periapt of Health": {
+"2014": "t:f3069b5968c29",
+"2024": "t:823e45d01b3d7"
+},
+"equipment|Periapt of Proof against Poison": {
+"2014": "t:145b4bdc1728bd",
+"2024": "t:5cdb06ff70bd4"
+},
+"equipment|Periapt of Wound Closure": {
+"2014": "t:168c3a37cda109",
+"2024": "t:131bf5e4a348a7"
+},
+"equipment|Pipe of Smoke Monsters": {
+"2024": "t:8d1c350049788"
+},
+"equipment|Pipes of Haunting": {
+"2024": "t:1f79e487e24396"
+},
+"equipment|Pipes of the Sewers": {
+"2024": "t:c357b53f7f50f"
+},
+"equipment|Plate Armor": {
+"2014": "t:18391b94a77df5"
+},
+"equipment|Plate Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Plate Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Plate Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Plate Armor of Etherealness": {
+"2014": "t:15a2cd9897b74e",
+"2024": "t:95f5540c93aa4"
+},
+"equipment|Plate Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Poisoned Darts": {
+"2024": "t:9f757acdd4155"
+},
+"equipment|Poisoned Needle": {
+"2024": "t:ff47b9bd33e6f"
+},
+"equipment|Portable Hole": {
+"2024": "t:d9f23843f043a"
+},
+"equipment|Reliquary": {
+"2014": "t:163db732ac97bb",
+"2024": "t:10c527dd3fa389"
+},
+"equipment|Riding Saddle": {
+"2014": "t:1b3564ad2d113f"
+},
+"equipment|Ring Mail": {
+"2014": "t:1ad48e73fe59bf"
+},
+"equipment|Ring Mail +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Ring Mail +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Ring Mail +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Ring Mail Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Ring of Acid Resistance": {
+"2014": "t:f4ba0b4525fa"
+},
+"equipment|Ring of Air Elemental Command": {
+"2014": "t:1667024233ef0c"
+},
+"equipment|Ring of Animal Influence": {
+"2014": "t:1c733ddda4c58a",
+"2024": "t:dccc2960917f6"
+},
+"equipment|Ring of Cold Resistance": {
+"2014": "t:cd73b80afc81f"
+},
+"equipment|Ring of Djinni Summoning": {
+"2014": "t:1e01110dc4360",
+"2024": "t:17bff7bb63d36c"
+},
+"equipment|Ring of Earth Elemental Command": {
+"2014": "t:b71e12c9d607d"
+},
+"equipment|Ring of Elemental Command": {
+"2024": "t:13d07d37afea68"
+},
+"equipment|Ring of Evasion": {
+"2014": "t:c9463ef688646",
+"2024": "t:38b23cc2360be"
+},
+"equipment|Ring of Feather Falling": {
+"2014": "t:de60ecaa2e927",
+"2024": "t:a5dd53642029d"
+},
+"equipment|Ring of Fire Elemental Command": {
+"2014": "t:9a219807e4e50"
+},
+"equipment|Ring of Fire Resistance": {
+"2014": "t:e1c699099d3b3"
+},
+"equipment|Ring of Force Resistance": {
+"2014": "t:cf5362a6c68a4"
+},
+"equipment|Ring of Free Action": {
+"2014": "t:1653d914bfa882",
+"2024": "t:bc5c855b0567a"
+},
+"equipment|Ring of Invisibility": {
+"2014": "t:1349f93c35dba0",
+"2024": "t:1c0e6a05c3d5e0"
+},
+"equipment|Ring of Jumping": {
+"2014": "t:1526e4df61ca00",
+"2024": "t:5dbe223330bac"
+},
+"equipment|Ring of Lightning Resistance": {
+"2014": "t:aea161c46a6a5"
+},
+"equipment|Ring of Mind Shielding": {
+"2014": "t:a5eb18f70ebf0",
+"2024": "t:dca56bc5ab599"
+},
+"equipment|Ring of Necrotic Resistance": {
+"2014": "t:bdb4d122f345"
+},
+"equipment|Ring of Poison Resistance": {
+"2014": "t:180c0bd0f19273"
+},
+"equipment|Ring of Protection": {
+"2014": "t:14f017fe3e8f30",
+"2024": "t:187c374f6fedd1"
+},
+"equipment|Ring of Psychic Resistance": {
+"2014": "t:1c13481b7ae275"
+},
+"equipment|Ring of Radiant Resistance": {
+"2014": "t:6fcef433c6441"
+},
+"equipment|Ring of Regeneration": {
+"2014": "t:117e97bf7669a",
+"2024": "t:579666f1c4088"
+},
+"equipment|Ring of Resistance": {
+"2024": "t:1d4475d335bd7d"
+},
+"equipment|Ring of Shooting Stars": {
+"2014": "t:1634e5929292ce",
+"2024": "t:107a6030c37e71"
+},
+"equipment|Ring of Spell Storing": {
+"2014": "t:1540c494189658",
+"2024": "t:3791e2e969ad1"
+},
+"equipment|Ring of Spell Turning": {
+"2014": "t:1f08d0d539cb7",
+"2024": "t:fe2149da36415"
+},
+"equipment|Ring of Swimming": {
+"2014": "t:6ffc27a226f6e",
+"2024": "t:c8c9b4c314cdd"
+},
+"equipment|Ring of Telekinesis": {
+"2014": "t:8a53c6719fc3",
+"2024": "t:19c6b7b071ea36"
+},
+"equipment|Ring of Three Wishes": {
+"2014": "t:12b16cfc8abcc4",
+"2024": "t:a816b86531881"
+},
+"equipment|Ring of Thunder Resistance": {
+"2014": "t:cfbe6a5ed07d4"
+},
+"equipment|Ring of Warmth": {
+"2014": "t:f8816194dcaf5",
+"2024": "t:16e6e791f3fdf4"
+},
+"equipment|Ring of Water Elemental Command": {
+"2014": "t:c3292399a64e7"
+},
+"equipment|Ring of Water Walking": {
+"2014": "t:1cf839c61d282",
+"2024": "t:1d7c29b09e5263"
+},
+"equipment|Ring of X-ray Vision": {
+"2014": "t:109f49725b9e8",
+"2024": "t:126edd39a62e65"
+},
+"equipment|Ring of the Ram": {
+"2014": "t:18c83a9f1bd8a7",
+"2024": "t:10423778af9880"
+},
+"equipment|Robe": {
+"2024": "t:1a08497a2a1456"
+},
+"equipment|Robe of Eyes": {
+"2014": "t:fcbb715742072",
+"2024": "t:197fb1a0759777"
+},
+"equipment|Robe of Scintillating Colors": {
+"2014": "t:4666e32223b44",
+"2024": "t:1fd7d9c77fb7df"
+},
+"equipment|Robe of Stars": {
+"2014": "t:19470a012fba5f",
+"2024": "t:10a75aec6b7e51"
+},
+"equipment|Robe of Useful Items": {
+"2014": "t:1ccd3ec3c0c3f8",
+"2024": "t:5dc767731b943"
+},
+"equipment|Robe of the Archmagi": {
+"2014": "t:bbeb531d237f3",
+"2024": "t:15854e85b6e018"
+},
+"equipment|Robes": {
+"2014": "t:194f4eaf843228"
+},
+"equipment|Rod": {
+"2014": "t:40fcefe03aa09",
+"2024": "t:157fed7d25e726"
+},
+"equipment|Rod of Absorption": {
+"2014": "t:1e92faa19302e6",
+"2024": "t:f8562c490d2d7"
+},
+"equipment|Rod of Alertness": {
+"2014": "t:2e0a289c9022e",
+"2024": "t:17a32f4a0289f7"
+},
+"equipment|Rod of Lordly Might": {
+"2014": "t:da497c7d2ae20"
+},
+"equipment|Rod of Resurrection": {
+"2024": "t:58ec1a6b3690a"
+},
+"equipment|Rod of Rulership": {
+"2014": "t:14bedb4189b114",
+"2024": "t:1a9d8c09e208f5"
+},
+"equipment|Rod of Security": {
+"2014": "t:175037245981e9",
+"2024": "t:7129d7db332ed"
+},
+"equipment|Rolling Stone": {
+"2024": "t:1749157c2b79ee"
+},
+"equipment|Rope of Climbing": {
+"2024": "t:1eb519ed517b8a"
+},
+"equipment|Rope of Entanglement": {
+"2024": "t:14250188365f9d"
+},
+"equipment|Rust Bag of Tricks": {
+"2024": "t:9a1edb3a2aec3"
+},
+"equipment|Scale Mail": {
+"2014": "t:1b492671eab7b2"
+},
+"equipment|Scale Mail +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Scale Mail +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Scale Mail +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Scale Mail Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Scarab of Protection": {
+"2024": "t:6fbb2d8cd862a"
+},
+"equipment|Sending Stones": {
+"2024": "t:40599a6f2b5bd"
+},
+"equipment|Sentinel Shield": {
+"2024": "t:def44d6c195f7"
+},
+"equipment|Serpentine Owl": {
+"2024": "t:5caea6b84736e"
+},
+"equipment|Shield": {
+"2014": "t:32595e55c441",
+"2024": "t:134aa020ce3dc7"
+},
+"equipment|Shield +1": {
+"2014": "t:1fa25d3f90d2db"
+},
+"equipment|Shield +2": {
+"2014": "t:42351054643d7"
+},
+"equipment|Shield +3": {
+"2014": "t:339dd96db74d1"
+},
+"equipment|Shield of Missile Attraction": {
+"2014": "t:14dbe7ce1850cf",
+"2024": "t:1aacee353005e9"
+},
+"equipment|Shield of the Cavalier": {
+"2024": "t:1e1ebe9c80f3a6"
+},
+"equipment|Shield, +1, +2, or +3": {
+"2024": "t:1f980582ab325b"
+},
+"equipment|Signal Whistle": {
+"2024": "t:125cddd21190b3"
+},
+"equipment|Silver Horn of Valhalla": {
+"2024": "t:ab034b2834472"
+},
+"equipment|Silver Raven": {
+"2024": "t:1768cc8e7ad29f"
+},
+"equipment|Slippers of Spider Climbing": {
+"2014": "t:1a842bb1952d6f",
+"2024": "t:a8131f6a846c8"
+},
+"equipment|Sovereign Glue": {
+"2024": "t:51132db8527d"
+},
+"equipment|Spellguard Shield": {
+"2014": "t:9324ec5864475",
+"2024": "t:166a71de9c3d88"
+},
+"equipment|Sphere of Annihilation": {
+"2024": "t:1cfa630778a199"
+},
+"equipment|Spiked Pit": {
+"2024": "t:187705469d87cc"
+},
+"equipment|Splint Armor": {
+"2014": "t:188b8275e84079"
+},
+"equipment|Splint Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Splint Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Splint Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Splint Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Sprig of Mistletoe": {
+"2014": "t:1b3babb3becd91"
+},
+"equipment|Sprig of mistletoe": {
+"2024": "t:3f9a69dbd5815"
+},
+"equipment|Stone of Controlling Earth Elementals": {
+"2024": "t:b6d677c0fe8b0"
+},
+"equipment|Stone of Good Luck (Luckstone)": {
+"2014": "t:759c185578e01",
+"2024": "t:4182ae9418a9"
+},
+"equipment|Studded Leather Armor": {
+"2014": "t:cebe7fb6e8de3"
+},
+"equipment|Studded Leather Armor +1": {
+"2014": "t:1364931341889f"
+},
+"equipment|Studded Leather Armor +2": {
+"2014": "t:1364931341889f"
+},
+"equipment|Studded Leather Armor +3": {
+"2014": "t:1364931341889f"
+},
+"equipment|Studded Leather Armor of Resistance": {
+"2014": "t:166d64431ab195"
+},
+"equipment|Talisman of Pure Good": {
+"2024": "t:159417f9fb3483"
+},
+"equipment|Talisman of Ultimate Evil": {
+"2024": "t:45c0d2e0b99bc"
+},
+"equipment|Talisman of the Sphere": {
+"2014": "t:109cb467676a61",
+"2024": "t:181f8cee881738"
+},
+"equipment|Tan Bag of Tricks": {
+"2024": "t:d52f1706d1db8"
+},
+"equipment|Tinderbox": {
+"2024": "t:1e6d5e52ec6f04"
+},
+"equipment|Tome of Clear Thought": {
+"2024": "t:f5cc48f57cf18"
+},
+"equipment|Tome of Leadership and Influence": {
+"2024": "t:109dd385f1da2a"
+},
+"equipment|Tome of Understanding": {
+"2024": "t:17ba585e980e6"
+},
+"equipment|Totem": {
+"2014": "t:122296b718e995"
+},
+"equipment|Traveler's Clothes": {
+"2014": "t:18f70deb29d884"
+},
+"equipment|Universal Solvent": {
+"2024": "t:123f44195381a3"
+},
+"equipment|Vestments": {
+"2014": "t:d4d6db38d64c2"
+},
+"equipment|Wand": {
+"2014": "t:c20d9dc53268d",
+"2024": "t:157fed7d25e726"
+},
+"equipment|Wand of Binding": {
+"2014": "t:ec3a7a42693a5",
+"2024": "t:1d3771a97b166f"
+},
+"equipment|Wand of Enemy Detection": {
+"2014": "t:1a855ddb584da",
+"2024": "t:14da831efdb813"
+},
+"equipment|Wand of Fear": {
+"2014": "t:b0b65a2b17f2e",
+"2024": "t:dd1c6639a7c54"
+},
+"equipment|Wand of Fireballs": {
+"2014": "t:42aef868d12db",
+"2024": "t:1c5dbc5d13c06f"
+},
+"equipment|Wand of Lightning Bolts": {
+"2014": "t:d532f4a6e4b77",
+"2024": "t:a3bb1e1a0e6e7"
+},
+"equipment|Wand of Magic Detection": {
+"2014": "t:10180fd36306c2",
+"2024": "t:b210b2a4b12d6"
+},
+"equipment|Wand of Magic Missiles": {
+"2014": "t:489c981bfaf7d",
+"2024": "t:b7d5154d850a1"
+},
+"equipment|Wand of Paralysis": {
+"2014": "t:e16247fafca34",
+"2024": "t:13b15a8bf05bed"
+},
+"equipment|Wand of Polymorph": {
+"2014": "t:1fa75b12ebec56",
+"2024": "t:9847903e71642"
+},
+"equipment|Wand of Secrets": {
+"2014": "t:1fc6a4907f250e",
+"2024": "t:5999dc11cb9af"
+},
+"equipment|Wand of Web": {
+"2014": "t:c9b5ec0425a77",
+"2024": "t:2ea49dd122b37"
+},
+"equipment|Wand of Wonder": {
+"2014": "t:6ced71c873f8d",
+"2024": "t:10498988c1b85a"
+},
+"equipment|Wand of the War Mage +1": {
+"2014": "t:17e1cbd7ca4c53"
+},
+"equipment|Wand of the War Mage +2": {
+"2014": "t:c2156032d5012"
+},
+"equipment|Wand of the War Mage +3": {
+"2014": "t:fad1685d885cc"
+},
+"equipment|Wand of the War Mage, +1, +2, or +3": {
+"2024": "t:1156721f865569"
+},
+"equipment|Water Ring of Elemental Command": {
+"2024": "t:1e2d2fc4d68303"
+},
+"equipment|Well of Many Worlds": {
+"2024": "t:eb52c1f78826f"
+},
+"equipment|Wind Fan": {
+"2024": "t:1635d590d41162"
+},
+"equipment|Winged Boots": {
+"2014": "t:1578911e2eb131",
+"2024": "t:2b5f9a2f13a7f"
+},
+"equipment|Wings of Flying": {
+"2014": "t:1220aba4f94fbe",
+"2024": "t:defce2fa52618"
+},
+"equipment|Yew Wand": {
+"2014": "t:f286b05d693b5"
+},
+"equipment|Yew wand": {
+"2024": "t:3f9a69dbd5815"
+},
+"feat|Abduct": {
+"2024": "t:1ac11ec048f051"
+},
+"feat|Aberrant Ground": {
+"2014": "t:cd44228857a39",
+"2024": "t:db963803c1d73"
+},
+"feat|Ability Score Improvement": {
+"2024": "t:780246dab1cb4"
+},
+"feat|Abjure Foes": {
+"2024": "t:3dd746b4e225a"
+},
+"feat|Abyssal": {
+"2024": "t:7776816f07998"
+},
+"feat|Acid Absorption": {
+"2014": "t:60c344e6b8cac",
+"2024": "t:17dc71d8d3c749"
+},
+"feat|Acid Breath": {
+"2014": "t:1a3b7b9b278ad5",
+"2024": "t:1c108d2178bc19"
+},
+"feat|Acid Spray": {
+"2014": "t:1db868dd56cab1",
+"2024": "t:12698bdafecbe5"
+},
+"feat|Acrobatic Movement": {
+"2024": "t:1672e2cb4e6e00"
+},
+"feat|Action Surge": {
+"2014": "t:110ed45e872760",
+"2024": "t:37562a2571af1"
+},
+"feat|Additional Fighting Style": {
+"2014": "t:1750b01157ed90",
+"2024": "t:1d8e9db332f67"
+},
+"feat|Additional Magical Secrets": {
+"2014": "t:58c617ed06f8a"
+},
+"feat|Adhesive": {
+"2014": "t:110f239327f949"
+},
+"feat|Adhesive (Object Form Only)": {
+"2024": "t:1e0fc43aabacf4"
+},
+"feat|Adrenaline Rush": {
+"2024": "t:87466ac449aaa"
+},
+"feat|Aggressive": {
+"2014": "t:8f957662cc125"
+},
+"feat|Agile": {
+"2024": "t:1974013e314e53"
+},
+"feat|Agonizing Blast": {
+"2014": "t:1fcee1675e086e",
+"2024": "t:1ea2dcf07e9367"
+},
+"feat|Air Form": {
+"2014": "t:fd45251c8d912",
+"2024": "t:4594517f8d796"
+},
+"feat|Alert": {
+"2024": "t:1ec566003d124b"
+},
+"feat|Ambusher": {
+"2014": "t:1560075ca29501"
+},
+"feat|Amorphous": {
+"2014": "t:7e6488238d45b",
+"2024": "t:1e8a2749718561"
+},
+"feat|Amphibious": {
+"2014": "t:145f3cf1050ea3",
+"2024": "t:1bcf9816cca164"
+},
+"feat|Angelic Weapons": {
+"2014": "t:18a3078a70eac0"
+},
+"feat|Animate Chains": {
+"2014": "t:d29030b626c14"
+},
+"feat|Animate Trees": {
+"2014": "t:c7f2eb8c4d428",
+"2024": "t:6b52e9ef14054"
+},
+"feat|Antennae": {
+"2014": "t:173569014cc724",
+"2024": "t:8edc805c72f88"
+},
+"feat|Antimagic Susceptibility": {
+"2014": "t:18f3ebba0ee1f8"
+},
+"feat|Aquatic Charge": {
+"2024": "t:ce38375d3e5ff"
+},
+"feat|Arcane Apotheosis": {
+"2024": "t:3eea49e7ed29b"
+},
+"feat|Arcane Prowl": {
+"2024": "t:b0e8dd0e99687"
+},
+"feat|Arcane Recovery": {
+"2014": "t:8fbf07f9e8e2b",
+"2024": "t:314cbf9eaac65"
+},
+"feat|Arcane Tradition": {
+"2014": "t:efec41cf750fd"
+},
+"feat|Archdruid": {
+"2014": "t:f04daa745955f",
+"2024": "t:4b4c380785e32"
+},
+"feat|Archery": {
+"2014": "t:f65ad7eab3b1a",
+"2024": "t:139da4317a82b2"
+},
+"feat|Arid Land": {
+"2024": "t:9e1bb2f539a49"
+},
+"feat|Armor of Shadows": {
+"2014": "t:818f1ec40f7df",
+"2024": "t:16979d50069c01"
+},
+"feat|Artificer's Lore": {
+"2014": "t:10ca54e138fdcd"
+},
+"feat|Ascendant Step": {
+"2014": "t:12bf283dc1c530",
+"2024": "t:1ecae48d811281"
+},
+"feat|Assassinate": {
+"2014": "t:197366a9c9ff54"
+},
+"feat|Aura Expansion": {
+"2024": "t:1170e9f9dd4c59"
+},
+"feat|Aura of Authority": {
+"2024": "t:fd7c756cd04a0"
+},
+"feat|Aura of Courage": {
+"2014": "t:430610963889a",
+"2024": "t:16ed935604e440"
+},
+"feat|Aura of Devotion": {
+"2014": "t:1cfecb327789c1",
+"2024": "t:c2538690bf221"
+},
+"feat|Aura of Protection": {
+"2014": "t:17ac8bd8f2c08",
+"2024": "t:2289b22a26449"
+},
+"feat|Aversion of Fire": {
+"2014": "t:188b0359d9cb40"
+},
+"feat|Aversion to Fire": {
+"2024": "t:a04643ac5af94"
+},
+"feat|Baleful Command": {
+"2024": "t:16f8b9402bc1b8"
+},
+"feat|Banish": {
+"2024": "t:173a8be55154ea"
+},
+"feat|Barbed Hide": {
+"2014": "t:d8cf5bb970623",
+"2024": "t:64c87dd5e0edc"
+},
+"feat|Bard College": {
+"2014": "t:1910e43040c97d"
+},
+"feat|Bardic Inspiration": {
+"2014": "t:d7765591af11b",
+"2024": "t:7a0d7cf3d3714"
+},
+"feat|Beast Speech": {
+"2014": "t:197ad5cecfb787"
+},
+"feat|Beast Spells": {
+"2014": "t:cb0ae429ac0a0",
+"2024": "t:147c30aa3e39ae"
+},
+"feat|Beast of Burden": {
+"2014": "t:1219573d98dbf1",
+"2024": "t:65b14c33c5b64"
+},
+"feat|Beguile": {
+"2024": "t:5867443d67710"
+},
+"feat|Beguiling Influence": {
+"2014": "t:1a2d382a3be675"
+},
+"feat|Berserk": {
+"2014": "t:1d612fe792fc19",
+"2024": "t:14ecb2a17484f2"
+},
+"feat|Bewitching Whispers": {
+"2014": "t:1bc46f6746e3bf"
+},
+"feat|Black Breath Weapon": {
+"2014": "t:320e0223fd7b7"
+},
+"feat|Blasphemous Word": {
+"2014": "t:b863c25be6a10"
+},
+"feat|Blazing Light": {
+"2024": "t:1787819bb82f1b"
+},
+"feat|Blessed Healer": {
+"2014": "t:86b170cefa93a",
+"2024": "t:32614921627d"
+},
+"feat|Blessed Strikes": {
+"2024": "t:25a9f2244ba89"
+},
+"feat|Blessed Strikes: Divine Strike": {
+"2024": "t:1b9a06837309aa"
+},
+"feat|Blessed Strikes: Potent Spellcasting": {
+"2024": "t:385115df6f2b3"
+},
+"feat|Blessed Warrior": {
+"2024": "t:124623e7d02169"
+},
+"feat|Blind Senses": {
+"2014": "t:2bea0f327017a"
+},
+"feat|Blinding Breath": {
+"2014": "t:11921d283b43a7",
+"2024": "t:1786f25bdfde5e"
+},
+"feat|Blinding Dust": {
+"2014": "t:bfc7225387d5f"
+},
+"feat|Blinding Gaze": {
+"2014": "t:8e27b00ff9205",
+"2024": "t:1a88132943b5b"
+},
+"feat|Blinding Spittle": {
+"2014": "t:76194c6ff1d08",
+"2024": "t:ecd84fb1cb51f"
+},
+"feat|Blindsense": {
+"2014": "t:1b5a4e684b466f"
+},
+"feat|Blood Frenzy": {
+"2014": "t:1a65c3caceb71e",
+"2024": "t:145480adbd1080"
+},
+"feat|Bloodied Frenzy": {
+"2024": "t:1f215a62acbaa9"
+},
+"feat|Bloodied Fury": {
+"2024": "t:1580842b00c01b"
+},
+"feat|Blue Breath Weapon": {
+"2014": "t:18e0da84f139a3"
+},
+"feat|Blurred Form": {
+"2024": "t:5d8bc37bf19eb"
+},
+"feat|Body and Mind": {
+"2024": "t:74313632cf99e"
+},
+"feat|Bonus Cantrip": {
+"2014": "t:197c8892c8caf1"
+},
+"feat|Bonus Proficiencies": {
+"2014": "t:8cde12d8f6d7d",
+"2024": "t:1f1ac9b6a0f087"
+},
+"feat|Bonus Proficiency": {
+"2014": "t:fe41d12e04aa9"
+},
+"feat|Book of Ancient Secrets": {
+"2014": "t:53dd6e75cb0a7"
+},
+"feat|Boon of Combat Prowess": {
+"2024": "t:1024edb48cd9d0"
+},
+"feat|Boon of Dimensional Travel": {
+"2024": "t:181498b7be019d"
+},
+"feat|Boon of Fate": {
+"2024": "t:121db6b90552b0"
+},
+"feat|Boon of Irresistible Offense": {
+"2024": "t:7439241fff7a6"
+},
+"feat|Boon of Spell Recall": {
+"2024": "t:13f0731d842138"
+},
+"feat|Boon of Truesight": {
+"2024": "t:1914ca5ec22de0"
+},
+"feat|Boon of the Night Spirit": {
+"2024": "t:163b36c5b8ad4e"
+},
+"feat|Boulder Toss": {
+"2024": "t:e04606795648b"
+},
+"feat|Bound": {
+"2014": "t:1c4516ea0e8638",
+"2024": "t:26e9e7d17ad3c"
+},
+"feat|Brass Breath Weapon": {
+"2014": "t:1e757b09158944"
+},
+"feat|Brave": {
+"2024": "t:1c0498fad921ca"
+},
+"feat|Breath Weapon": {
+"2024": "t:13750dd90e52f4"
+},
+"feat|Breath Weapons": {
+"2014": "t:12eb43d0451479"
+},
+"feat|Bronze Breath Weapon": {
+"2014": "t:139bfff7dabe75"
+},
+"feat|Brutal Critical": {
+"2014": "t:1a836d93ec9f36"
+},
+"feat|Brutal Strike": {
+"2024": "t:e7338d584236c"
+},
+"feat|Brute": {
+"2014": "t:a8ca28ecc4b6c"
+},
+"feat|Bubble Dash": {
+"2024": "t:e4c393278fca1"
+},
+"feat|Burst of Ingenuity": {
+"2024": "t:17bb080729ced9"
+},
+"feat|Cacophony": {
+"2024": "t:e56ba95941fbf"
+},
+"feat|Captain's Charm": {
+"2024": "t:130ed7c1b62dc"
+},
+"feat|Careful Spell": {
+"2014": "t:1267f577499ed7",
+"2024": "t:776c632e65576"
+},
+"feat|Cast a Spell": {
+"2014": "t:764d3b7568e5d"
+},
+"feat|Celestial Restoration": {
+"2024": "t:129b7f10058b8"
+},
+"feat|Chains of Carceri": {
+"2014": "t:1bf0d12e20b1db"
+},
+"feat|Change Shape": {
+"2014": "t:1e7df93b39ca44"
+},
+"feat|Channel Divinity: Preserve Life": {
+"2014": "t:169979499100d8"
+},
+"feat|Channel Divinity: Sacred Weapon": {
+"2014": "t:1baf9f1e9962de"
+},
+"feat|Channel Divinity: Turn Undead": {
+"2014": "t:18a8b13ac44bdf"
+},
+"feat|Channel Divinity: Turn the Unholy": {
+"2014": "t:c180987b80bf3"
+},
+"feat|Channel Negative Energy": {
+"2014": "t:950f25c7a53d0"
+},
+"feat|Charge": {
+"2014": "t:da58d906f2220",
+"2024": "t:16a1866f58d55"
+},
+"feat|Charging Horn": {
+"2024": "t:1dc63705576c57"
+},
+"feat|Charm": {
+"2014": "t:14e25cd4ae4d28",
+"2024": "t:14ff4b758f08ca"
+},
+"feat|Children of the Night": {
+"2014": "t:1e051fff8e8ed3"
+},
+"feat|Chill": {
+"2024": "t:18962b1f0b2a32"
+},
+"feat|Chomp": {
+"2014": "t:e05c6dcc99a92"
+},
+"feat|Chthonic": {
+"2024": "t:8f7b18a6fcb9b"
+},
+"feat|Circle Spells": {
+"2014": "t:f876b53ba8503"
+},
+"feat|Circle of the Land Spells": {
+"2024": "t:1d5e043a076c9e"
+},
+"feat|Claw Attack": {
+"2014": "t:21d8ed38798f7"
+},
+"feat|Cleansing Touch": {
+"2014": "t:138306b23ce605"
+},
+"feat|Cloaked Flight": {
+"2024": "t:1424d60bbc4df3"
+},
+"feat|Cloud of Insects": {
+"2024": "t:9127e3c7a0d1c"
+},
+"feat|Cloud's Jaunt (Cloud Giant)": {
+"2024": "t:391f4401a42f3"
+},
+"feat|Cold Breath": {
+"2014": "t:1320e894eff38a",
+"2024": "t:ac94f3f346447"
+},
+"feat|Cold Gale": {
+"2024": "t:d76390ad844b5"
+},
+"feat|Colossus Slayer": {
+"2014": "t:7ccdf170cbf65"
+},
+"feat|Commanding Presence": {
+"2024": "t:18deaa81c6913f"
+},
+"feat|Compression": {
+"2024": "t:a8e5955380a1c"
+},
+"feat|Confer Fire Resistance": {
+"2014": "t:8790b006e57ef",
+"2024": "t:91585d01f9625"
+},
+"feat|Conjure Infernal Chain": {
+"2024": "t:b2f74df556d7b"
+},
+"feat|Constrict": {
+"2024": "t:1a6368421995aa"
+},
+"feat|Consume Life": {
+"2014": "t:1fb709a4a0acca",
+"2024": "t:115255715630d4"
+},
+"feat|Consume Memories": {
+"2024": "t:194931c0e9d7b6"
+},
+"feat|Contact Patron": {
+"2024": "t:15fd2a24bf75f9"
+},
+"feat|Copper Breath Weapon": {
+"2014": "t:14711c3361c223"
+},
+"feat|Corrode Metal": {
+"2014": "t:1b52510b18f154"
+},
+"feat|Corrosive Form": {
+"2014": "t:17819a9126e693",
+"2024": "t:1140a702fe349"
+},
+"feat|Countercharm": {
+"2014": "t:1870fdc7362651",
+"2024": "t:5b5989648befe"
+},
+"feat|Coven Magic": {
+"2024": "t:1b02de249fb49a"
+},
+"feat|Create Specter": {
+"2014": "t:975475c43ecb2",
+"2024": "t:17da343cd393bc"
+},
+"feat|Create Whirlwind": {
+"2014": "t:12d776bb0abc5f",
+"2024": "t:19bb775addc605"
+},
+"feat|Cunning Strike": {
+"2024": "t:2066eb74bfdcd"
+},
+"feat|Cutting Words": {
+"2014": "t:4643427b20555",
+"2024": "t:6f9be519a1caa"
+},
+"feat|Damage Transfer": {
+"2014": "t:1f944084430700"
+},
+"feat|Danger Sense": {
+"2014": "t:1f4e85ccd14d6",
+"2024": "t:1ba762adcd3a0f"
+},
+"feat|Dark Devotion": {
+"2014": "t:16c4e80043c9"
+},
+"feat|Dark One's Blessing": {
+"2014": "t:2c4ad27746fdd",
+"2024": "t:adaed4e41edf0"
+},
+"feat|Dark One's Own Luck": {
+"2014": "t:18591aa0e2adfc",
+"2024": "t:503c6197f9687"
+},
+"feat|Darkness Aura": {
+"2014": "t:82f3f8e14adc2",
+"2024": "t:17abf5d3f6b5f3"
+},
+"feat|Deadly Leap": {
+"2024": "t:117cff8c56aa07"
+},
+"feat|Deadly leap": {
+"2014": "t:38d63e83f2c7a"
+},
+"feat|Death Burst": {
+"2014": "t:bc494955bf876",
+"2024": "t:e9183f32482f1"
+},
+"feat|Death Glare": {
+"2014": "t:1ed759eed410c4",
+"2024": "t:c3b30577dbd8f"
+},
+"feat|Death Throes": {
+"2014": "t:193604ba90dc51",
+"2024": "t:763a7e2bbb159"
+},
+"feat|Deathless Agility": {
+"2024": "t:11147929af3c8b"
+},
+"feat|Deathless Strike": {
+"2024": "t:36235fc240dd"
+},
+"feat|Deathly Teleport": {
+"2024": "t:145cd4c4e6b31c"
+},
+"feat|Defense": {
+"2014": "t:1d9f10ddaa4b62",
+"2024": "t:8a678e24ce676"
+},
+"feat|Defensive Tactics": {
+"2014": "t:1cc242f42d64d9",
+"2024": "t:44b3f55b86c19"
+},
+"feat|Deflect Attacks": {
+"2024": "t:1fc968825a083c"
+},
+"feat|Deflect Energy": {
+"2024": "t:1b70f0356b1a50"
+},
+"feat|Deflect Missile": {
+"2024": "t:e418b0055cb74"
+},
+"feat|Deflect Missiles": {
+"2014": "t:b1f17328489b2"
+},
+"feat|Deft Explorer": {
+"2024": "t:1b576fbcbf24a7"
+},
+"feat|Demonic Restoration": {
+"2024": "t:c427450487c5f"
+},
+"feat|Destroy Metal": {
+"2024": "t:dbead73bc1625"
+},
+"feat|Destroy Undead": {
+"2014": "t:1abec6bf13bd93"
+},
+"feat|Detect (Legendary)": {
+"2014": "t:2d8012a65a13f"
+},
+"feat|Devil Sight": {
+"2014": "t:d985799dcc3d"
+},
+"feat|Devil's Sight": {
+"2014": "t:a083f47a053fc",
+"2024": "t:13012724da946c"
+},
+"feat|Devious Strikes": {
+"2024": "t:1c9b5ed1cf9b3"
+},
+"feat|Devouring Blade": {
+"2024": "t:118efad019bae2"
+},
+"feat|Diabolical Restoration": {
+"2024": "t:15cb6c994a3f64"
+},
+"feat|Diamond Soul": {
+"2014": "t:173cd1142c0608"
+},
+"feat|Disciple of Life": {
+"2014": "t:b911e95a86d39",
+"2024": "t:1fa0c42c019f6f"
+},
+"feat|Disciplined Survivor": {
+"2024": "t:1fa38c55613eb8"
+},
+"feat|Disrupt Life": {
+"2014": "t:7fe4eb1b6f2b3",
+"2024": "t:a88615deeeb44"
+},
+"feat|Distant Spell": {
+"2014": "t:1d3fa2052da2fd",
+"2024": "t:12de744cc1f893"
+},
+"feat|Divine Aid": {
+"2024": "t:697fb96a82b2b"
+},
+"feat|Divine Awareness": {
+"2014": "t:14ff592c22f0cb",
+"2024": "t:48443b0f7678c"
+},
+"feat|Divine Domain": {
+"2014": "t:dedab70f45df2"
+},
+"feat|Divine Eminence": {
+"2014": "t:1d6f242325b191"
+},
+"feat|Divine Health": {
+"2014": "t:177611a867ee08"
+},
+"feat|Divine Intervention": {
+"2014": "t:10c7b9716042df",
+"2024": "t:1bfeaa1c2ca3d5"
+},
+"feat|Divine Order": {
+"2024": "t:87002e6b376d9"
+},
+"feat|Divine Order: Protector": {
+"2024": "t:1fc81085068d4e"
+},
+"feat|Divine Order: Thaumaturge": {
+"2024": "t:b91e56fa17cd2"
+},
+"feat|Divine Sense": {
+"2014": "t:1b7a02d8f69544"
+},
+"feat|Divine Smite": {
+"2014": "t:f7ba0f42ffc2f"
+},
+"feat|Divine Strike": {
+"2014": "t:517c395ffd23a"
+},
+"feat|Dominate Mind": {
+"2024": "t:d869142d31d04"
+},
+"feat|Draconic Ancestry": {
+"2024": "t:a0c7f5ed406a4"
+},
+"feat|Draconic Flight": {
+"2024": "t:1cd080819e5295"
+},
+"feat|Draconic Origin": {
+"2024": "t:8d35dc3102ed3"
+},
+"feat|Draconic Presence": {
+"2014": "t:1d22552f12d0b1"
+},
+"feat|Draconic Resilience": {
+"2014": "t:8d4d77fe7cb65",
+"2024": "t:1b8b06441451e3"
+},
+"feat|Draconic Spells": {
+"2024": "t:102810fb894007"
+},
+"feat|Dragon Ancestor": {
+"2014": "t:19ab0832e9ab91"
+},
+"feat|Dragon Companion": {
+"2024": "t:14ca818fc1df1"
+},
+"feat|Dragon Wings": {
+"2014": "t:1f734908921ded",
+"2024": "t:14cbb059584c96"
+},
+"feat|Dragon's Breath": {
+"2024": "t:19d61866a86215"
+},
+"feat|Draining Kiss": {
+"2014": "t:d3f3205191b7b",
+"2024": "t:1195421b8a5114"
+},
+"feat|Dread Command": {
+"2024": "t:876fe51f3ee1a"
+},
+"feat|Dreadful Glare": {
+"2014": "t:96fc9c6ec2856",
+"2024": "t:1f6e09fe54c2f4"
+},
+"feat|Dreadful Word": {
+"2014": "t:3e9eb9658fd50"
+},
+"feat|Drow": {
+"2024": "t:1f132d21da5b17"
+},
+"feat|Druid Circle": {
+"2014": "t:1bbf4b964204b2"
+},
+"feat|Druidic": {
+"2014": "t:1183980c2c2a50",
+"2024": "t:ff218f0c9e95"
+},
+"feat|Druidic Warrior": {
+"2024": "t:2ddd85b405a3a"
+},
+"feat|Dueling": {
+"2014": "t:f8ad0768f6f3"
+},
+"feat|Duergar Resilience": {
+"2014": "t:d9fe1957776ae"
+},
+"feat|Dwarven Resilience": {
+"2014": "t:1805499b97b6a7",
+"2024": "t:639e417cd8738"
+},
+"feat|Dwarven Toughness": {
+"2014": "t:be7c6a54a380a",
+"2024": "t:3fcce5dfb5dda"
+},
+"feat|Earth Glide": {
+"2014": "t:e326a32b6c2aa",
+"2024": "t:1085d6c2e779a4"
+},
+"feat|Echolocation": {
+"2014": "t:e56b47142f14c"
+},
+"feat|Eldritch Invocations": {
+"2014": "t:64d7218061bd9",
+"2024": "t:4b24377abb335"
+},
+"feat|Eldritch Master": {
+"2014": "t:13eafcd62b216c",
+"2024": "t:1a0f1c8d19039b"
+},
+"feat|Eldritch Mind": {
+"2024": "t:fba3d4b2f127e"
+},
+"feat|Eldritch Restoration": {
+"2024": "t:8818a4eceef67"
+},
+"feat|Eldritch Sight": {
+"2014": "t:1c34e55fbbb53d"
+},
+"feat|Eldritch Smite": {
+"2024": "t:7e58d8690cd9"
+},
+"feat|Eldritch Spear": {
+"2014": "t:79350f781db48",
+"2024": "t:d29ee557fdffe"
+},
+"feat|Elemental Affinity": {
+"2014": "t:703f15db66dc2",
+"2024": "t:1f827a0d587bd7"
+},
+"feat|Elemental Affinity: Acid": {
+"2024": "t:ea89370c0296a"
+},
+"feat|Elemental Affinity: Cold": {
+"2024": "t:1915c4ffe1b171"
+},
+"feat|Elemental Affinity: Fire": {
+"2024": "t:18a342382c2ba1"
+},
+"feat|Elemental Affinity: Lightning": {
+"2024": "t:12058493818d9e"
+},
+"feat|Elemental Affinity: Poison": {
+"2024": "t:1920ca90e59b8f"
+},
+"feat|Elemental Demise": {
+"2014": "t:1a059d5a20f2b1"
+},
+"feat|Elemental Fury": {
+"2024": "t:17f83bc5fb9783"
+},
+"feat|Elemental Fury: Potent Spellcasting": {
+"2024": "t:9706c14c749e"
+},
+"feat|Elemental Fury: Primal Strike": {
+"2024": "t:4d69d5e53619a"
+},
+"feat|Elemental Restoration": {
+"2024": "t:bf584b74723ba"
+},
+"feat|Elusive": {
+"2014": "t:edcd051486bfe",
+"2024": "t:567b64c4235ac"
+},
+"feat|Elven Lineage": {
+"2024": "t:d31c7f1fd6f76"
+},
+"feat|Empowered Evocation": {
+"2014": "t:580560c448147",
+"2024": "t:1e7a84de0525b"
+},
+"feat|Empowered Spell": {
+"2014": "t:a6d402f89b4aa",
+"2024": "t:7f4cdc543df60"
+},
+"feat|Empowered Strikes": {
+"2024": "t:1b96f89f5ed8b1"
+},
+"feat|Empty Body": {
+"2014": "t:18ec51d9d3095d"
+},
+"feat|Engulf": {
+"2014": "t:eae8761d3a03e",
+"2024": "t:11bd79853303f8"
+},
+"feat|Enlarge": {
+"2014": "t:15c9a72041754e"
+},
+"feat|Enslave": {
+"2014": "t:1ee67296bcb1a"
+},
+"feat|Entangling Rope": {
+"2024": "t:1711f58ac7c282"
+},
+"feat|Enthralling Panache": {
+"2024": "t:aff96e58d6c74"
+},
+"feat|Ephemeral": {
+"2014": "t:203b4365a3edb",
+"2024": "t:58b6c1257c4c1"
+},
+"feat|Escape the Horde": {
+"2014": "t:c263f70181d8a"
+},
+"feat|Ethereal Jaunt": {
+"2014": "t:b8e33d7acde0c",
+"2024": "t:e822481baba79"
+},
+"feat|Ethereal Sight": {
+"2014": "t:80b6eca7e6b33",
+"2024": "t:17720e0b011b38"
+},
+"feat|Ethereal Stride": {
+"2014": "t:167ba7f707ddcb",
+"2024": "t:54cdf509858c6"
+},
+"feat|Etherealness": {
+"2014": "t:5e46be7dc5f7c",
+"2024": "t:1924f990f5ad71"
+},
+"feat|Evocation Savant": {
+"2014": "t:655cbee236ac4",
+"2024": "t:1654f25aa6938d"
+},
+"feat|Exalted Restoration": {
+"2024": "t:1effb171d776ad"
+},
+"feat|Expanded Spell List": {
+"2014": "t:9f180377727e1"
+},
+"feat|Extended Spell": {
+"2014": "t:1e58c51060a9db",
+"2024": "t:c63e962a59cd"
+},
+"feat|Eyes of the Rune Keeper": {
+"2014": "t:c57f6c67d5857"
+},
+"feat|Faithful Steed": {
+"2024": "t:1f5dd7148706c6"
+},
+"feat|False Appearance": {
+"2014": "t:94caaaa66045"
+},
+"feat|Fast Hands": {
+"2014": "t:4e9804ce93db4",
+"2024": "t:f5674eef1bd0f"
+},
+"feat|Fast Movement": {
+"2014": "t:1b8f5e6dd4b16b",
+"2024": "t:c14f16cdf19e0"
+},
+"feat|Faultless Tracker": {
+"2014": "t:b90d1880c0731"
+},
+"feat|Favored Enemy": {
+"2014": "t:1cdb65385ac52b",
+"2024": "t:41ff7dbfdc5ae"
+},
+"feat|Fear Aura": {
+"2014": "t:1ff3d927e35bf4",
+"2024": "t:b9ab0761c8472"
+},
+"feat|Feral Instinct": {
+"2014": "t:d370ab6186fbd",
+"2024": "t:1600389be5e8e7"
+},
+"feat|Feral Senses": {
+"2014": "t:58de53b131c69",
+"2024": "t:89546ad15e470"
+},
+"feat|Fetid Cloud": {
+"2014": "t:c7cd285684ad2",
+"2024": "t:2d9ddc5cdf782"
+},
+"feat|Fey Ancestry": {
+"2024": "t:1d4604deb88329"
+},
+"feat|Fey Charm": {
+"2014": "t:59a0dd74862b"
+},
+"feat|Fiend Spells": {
+"2024": "t:11971d683f8732"
+},
+"feat|Fiendish Legacy": {
+"2024": "t:818dfa3dd1bba"
+},
+"feat|Fiendish Resilience": {
+"2014": "t:1d62de1102da5b",
+"2024": "t:139a44c17ca67b"
+},
+"feat|Fiendish Restoration": {
+"2024": "t:1fd78ddce5ad03"
+},
+"feat|Fiendish Vigor": {
+"2014": "t:1907c862260ef1",
+"2024": "t:10108764c590d6"
+},
+"feat|Fiery Rays": {
+"2024": "t:135845220b97e4"
+},
+"feat|Fire Absorption": {
+"2014": "t:1a2d015a480298",
+"2024": "t:cd889d567b882"
+},
+"feat|Fire Aura": {
+"2014": "t:178ea8378f688",
+"2024": "t:54d28c89e44ba"
+},
+"feat|Fire Breath": {
+"2014": "t:158bf4d3f68c09",
+"2024": "t:18abe75900499d"
+},
+"feat|Fire Form": {
+"2014": "t:191949c7fed484",
+"2024": "t:1d3776c729cd15"
+},
+"feat|Fire's Burn (Fire Giant)": {
+"2024": "t:12b2a2f0998591"
+},
+"feat|First Roar": {
+"2014": "t:17a37ac7c40d22"
+},
+"feat|Fleet Step": {
+"2024": "t:17be8822967bff"
+},
+"feat|Fling": {
+"2014": "t:912875a172df8",
+"2024": "t:99cc1d4ce3dc9"
+},
+"feat|Flurry of Blows": {
+"2014": "t:1c32287f0329b0"
+},
+"feat|Flyby": {
+"2014": "t:152174a7b3b45d",
+"2024": "t:2e8b9457b5b3a"
+},
+"feat|Flying Sword": {
+"2014": "t:1c4b9beb500314"
+},
+"feat|Foe Slayer": {
+"2014": "t:6ee78439a1b98",
+"2024": "t:12d7cbfd9b5cf2"
+},
+"feat|Fog Cloud": {
+"2024": "t:8fcf0dde089e1"
+},
+"feat|Font of Inspiration": {
+"2014": "t:e3a92f9669deb",
+"2024": "t:102acf88c91109"
+},
+"feat|Font of Magic": {
+"2014": "t:1cd05502a7a628",
+"2024": "t:15519aab73638b"
+},
+"feat|Forest Gnome": {
+"2024": "t:1273435896245a"
+},
+"feat|Freedom of Movement": {
+"2014": "t:140fd1db32a514"
+},
+"feat|Freeze": {
+"2014": "t:1b81448fe5d15f",
+"2024": "t:a312d9da5386a"
+},
+"feat|Freezing Burst": {
+"2024": "t:6094ecea548ef"
+},
+"feat|Frenzy": {
+"2014": "t:95b2e6bda7692",
+"2024": "t:106785673b6dab"
+},
+"feat|Frightening Gaze": {
+"2014": "t:12a051186159a8",
+"2024": "t:179ae682cba005"
+},
+"feat|Frightful Presence": {
+"2014": "t:1f4a3618631961",
+"2024": "t:abc80fcbb1fa4"
+},
+"feat|Frost Breath": {
+"2014": "t:7f08d6bacb074",
+"2024": "t:545d66cc091c6"
+},
+"feat|Frost's Chill (Frost Giant)": {
+"2024": "t:165ad900da2b9e"
+},
+"feat|Gaze of Two Minds": {
+"2014": "t:11d6976c435f6a",
+"2024": "t:20f8a9efa1cdc"
+},
+"feat|Giant Ancestry": {
+"2024": "t:18e5d312abbb56"
+},
+"feat|Giant Killer": {
+"2014": "t:f792d674784f9"
+},
+"feat|Gibbering": {
+"2014": "t:1e2b8028d43ba7",
+"2024": "t:1bf1ac41daae55"
+},
+"feat|Gift of the Depths": {
+"2024": "t:a1f09052dd2aa"
+},
+"feat|Gift of the Protectors": {
+"2024": "t:5ecbc2c847555"
+},
+"feat|Giggling Magic": {
+"2024": "t:3384684c2c223"
+},
+"feat|Glare": {
+"2024": "t:13a35d43d2767c"
+},
+"feat|Gnomish Cunning": {
+"2024": "t:e12b8e848645c"
+},
+"feat|Gnomish Lineage": {
+"2024": "t:103a578a1b1bcf"
+},
+"feat|Gold Breath Weapon": {
+"2014": "t:d111e0e37cfa6"
+},
+"feat|Grappler": {
+"2024": "t:1c5435a0c2573e"
+},
+"feat|Grasping Tendrils": {
+"2014": "t:1d320a3d4e1a08"
+},
+"feat|Great Weapon Fighting": {
+"2014": "t:8c2fc1f250669",
+"2024": "t:13f7fe4e6ec331"
+},
+"feat|Greater Divine Intervention": {
+"2024": "t:179bca7cce95e2"
+},
+"feat|Greater Magic Resistance": {
+"2024": "t:16edb75b10fab1"
+},
+"feat|Green Breath Weapon": {
+"2014": "t:46517d448ecc9"
+},
+"feat|Guiding Light": {
+"2024": "t:b0402ff03e697"
+},
+"feat|Halfling Nimbleness": {
+"2014": "t:128712542a1d7b",
+"2024": "t:95f64e5c68ef1"
+},
+"feat|Haste": {
+"2014": "t:eaf26bfd73c9a"
+},
+"feat|Hasten": {
+"2024": "t:4cdccdc8a3869"
+},
+"feat|Heal Self": {
+"2014": "t:1f17a9acf7743d"
+},
+"feat|Healing Touch": {
+"2014": "t:c0b33f9dd103d"
+},
+"feat|Heart Sight": {
+"2014": "t:1d5397907e707d",
+"2024": "t:f30dc04b8dd7d"
+},
+"feat|Heat Aura": {
+"2024": "t:716bfb42f8a9"
+},
+"feat|Heated Body": {
+"2014": "t:26c23bf45d017"
+},
+"feat|Heated Weapons": {
+"2014": "t:7a1ae5ded3f5"
+},
+"feat|Heightened Focus": {
+"2024": "t:13a01dfc4cf7be"
+},
+"feat|Heightened Spell": {
+"2014": "t:49d103a955f84",
+"2024": "t:99839a28ab966"
+},
+"feat|Hellfire Spellcasting": {
+"2024": "t:49397dd84f20b"
+},
+"feat|Hellish Rejuvenation": {
+"2014": "t:17b1f6dfd92bfe"
+},
+"feat|Hellish Resistance": {
+"2014": "t:1b11f7d9bf2f12"
+},
+"feat|Hellish Restoration": {
+"2024": "t:4cf6b23b651ab"
+},
+"feat|Hellish Weapons": {
+"2014": "t:1c2a00a67a4184"
+},
+"feat|Heroic Warrior": {
+"2024": "t:160d2f8497aec0"
+},
+"feat|Hide in Plain Sight": {
+"2014": "t:ebe250d84fe64"
+},
+"feat|High Elf": {
+"2024": "t:b3bd1d0ae2863"
+},
+"feat|Hill's Tumble (Hill Giant)": {
+"2024": "t:19a5a2b361a84a"
+},
+"feat|Hold Breath": {
+"2014": "t:3a8b8eb1afddd",
+"2024": "t:6fdd16b2e2462"
+},
+"feat|Holy Burst": {
+"2024": "t:18f78e97b8e205"
+},
+"feat|Holy Nimbus": {
+"2014": "t:92679ffbce6b6",
+"2024": "t:7fca5a83e17e3"
+},
+"feat|Hooves": {
+"2014": "t:3a37ee3def2d0"
+},
+"feat|Horde Breaker": {
+"2014": "t:179f45cf5d87aa"
+},
+"feat|Horrific Appearance": {
+"2014": "t:a586f94e67a39"
+},
+"feat|Horrific Visage": {
+"2024": "t:c9f03dc1cd37"
+},
+"feat|Horrifying Visage": {
+"2014": "t:39fdbf306489f"
+},
+"feat|Horror Nimbus": {
+"2014": "t:21fd9ebe5ed96",
+"2024": "t:1e56c46e5f4fb6"
+},
+"feat|Hunter's Lore": {
+"2024": "t:105f99f7153964"
+},
+"feat|Hunter's Prey": {
+"2014": "t:ad7e7dab1c358",
+"2024": "t:fca40fe350afa"
+},
+"feat|Hurl Through Hell": {
+"2014": "t:112a94a7b92979",
+"2024": "t:18f3087821a66d"
+},
+"feat|Ice Walk": {
+"2014": "t:159669ea988c66",
+"2024": "t:1c730e3b466a58"
+},
+"feat|Ice Wall": {
+"2024": "t:5d0f307beec4a"
+},
+"feat|Ignited Illumination": {
+"2014": "t:cf6f78bb229a4",
+"2024": "t:7aad263a1a2ba"
+},
+"feat|Illumination": {
+"2014": "t:149bf9008ec6f5",
+"2024": "t:463af7abc4bdf"
+},
+"feat|Illusory Appearance": {
+"2014": "t:18f0b4e1e6adec",
+"2024": "t:1687751ae6bbcc"
+},
+"feat|Immutable Form": {
+"2014": "t:1befb07aea9589",
+"2024": "t:2605e1dd3cf2f"
+},
+"feat|Improved Blessed Strikes": {
+"2024": "t:188ca893659cf9"
+},
+"feat|Improved Brutal Strike": {
+"2024": "t:4f8e8be29fe74"
+},
+"feat|Improved Brutal Strike (2)": {
+"2024": "t:15fc5d0323a04e"
+},
+"feat|Improved Critical": {
+"2014": "t:1c914d7526fa15",
+"2024": "t:6dc98b380cdd7"
+},
+"feat|Improved Cunning Strike": {
+"2024": "t:2e712cc141e89"
+},
+"feat|Improved Divine Smite": {
+"2014": "t:1b293dbe3e1bcf"
+},
+"feat|Improved Elemental Fury": {
+"2024": "t:404c81c7697f0"
+},
+"feat|Incorporeal Movement": {
+"2014": "t:16fe2355e1ff0f",
+"2024": "t:a0d5a70ee244e"
+},
+"feat|Incubus Form": {
+"2024": "t:e9b82709e3eaa"
+},
+"feat|Indomitable": {
+"2014": "t:1c2c2943da87c",
+"2024": "t:168623b78b2612"
+},
+"feat|Indomitable Might": {
+"2014": "t:1caff32298ff06",
+"2024": "t:156fc318bcff59"
+},
+"feat|Infernal": {
+"2024": "t:d35bd2f04213c"
+},
+"feat|Infernal Legacy": {
+"2014": "t:1833ee1bf005d5"
+},
+"feat|Infernal Tail": {
+"2024": "t:346f2a901b621"
+},
+"feat|Ink Cloud": {
+"2014": "t:1c64444d0a15ca",
+"2024": "t:b4bc451e815c4"
+},
+"feat|Innate Sorcery": {
+"2024": "t:189eb8f6ba61f3"
+},
+"feat|Innate Spellcasting": {
+"2014": "t:105e986812a931"
+},
+"feat|Inscrutable": {
+"2014": "t:1b4a46dbdd94ca",
+"2024": "t:d77af90c95651"
+},
+"feat|Instinctive Pounce": {
+"2024": "t:1b55e56c98ec30"
+},
+"feat|Intimidating Presence": {
+"2014": "t:61763c0c723d",
+"2024": "t:923bf6dc7cac0"
+},
+"feat|Intoxicating Touch": {
+"2014": "t:18b95ef6748214"
+},
+"feat|Investment of the Chain Master": {
+"2024": "t:12cc2c77a9f2e2"
+},
+"feat|Invisibility": {
+"2014": "t:1b34c475ef5f1d",
+"2024": "t:db9ce079019b8"
+},
+"feat|Invisible Passage": {
+"2014": "t:1d8cb3d1389b7f"
+},
+"feat|Iron Scent": {
+"2014": "t:1b548c966cbd0d",
+"2024": "t:1656865ac9e36a"
+},
+"feat|Jack of All Trades": {
+"2014": "t:248c1683af51d",
+"2024": "t:1420d859feef4b"
+},
+"feat|Jumper": {
+"2024": "t:1629d9493844b3"
+},
+"feat|Keen Senses": {
+"2014": "t:10d3856753a743",
+"2024": "t:13b264e631e007"
+},
+"feat|Ki": {
+"2014": "t:19534b3cefb10a"
+},
+"feat|Ki-Empowered Strikes": {
+"2014": "t:10a870a2c49df6"
+},
+"feat|Labyrinthine Recall": {
+"2014": "t:1d1979df0db5d1"
+},
+"feat|Lair Actions": {
+"2014": "t:b4a53f8bb1ed0"
+},
+"feat|Land's Aid": {
+"2024": "t:147a858641af0e"
+},
+"feat|Large Form": {
+"2024": "t:b433778e96006"
+},
+"feat|Lash": {
+"2024": "t:107b88723dd782"
+},
+"feat|Lay on Hands": {
+"2014": "t:123ae464b9e5e0",
+"2024": "t:1da45ef53d68e9"
+},
+"feat|Leadership": {
+"2014": "t:305505c4bb8de"
+},
+"feat|Leap": {
+"2024": "t:1210469dc97273"
+},
+"feat|Legendary Actions": {
+"2014": "t:87494a401dac0"
+},
+"feat|Legendary Resistance": {
+"2014": "t:111dab8df3400",
+"2024": "t:1ab03122446f12"
+},
+"feat|Lessons of the First Ones": {
+"2024": "t:12345a5770fb65"
+},
+"feat|Life Domain Spells": {
+"2024": "t:19bd2fd67aa343"
+},
+"feat|Life Drain": {
+"2024": "t:1049a04436e8f7"
+},
+"feat|Lifedrinker": {
+"2014": "t:19def0154aea1c",
+"2024": "t:1a68bb6c526743"
+},
+"feat|Light Sensitivity": {
+"2014": "t:72a4f3ae77d3f",
+"2024": "t:1b629a97d5c14a"
+},
+"feat|Lightning Absorption": {
+"2014": "t:4006df0fdb035",
+"2024": "t:26369c493e1ae"
+},
+"feat|Lightning Breath": {
+"2014": "t:90ce4012ce4b2",
+"2024": "t:54f48682112a6"
+},
+"feat|Lightning Storm": {
+"2014": "t:43a5ebb6cd0f4",
+"2024": "t:1ab11eaa9a28ef"
+},
+"feat|Lightning Strike": {
+"2024": "t:67d635f0e91af"
+},
+"feat|Limited Amphibiousness": {
+"2014": "t:1f30857b355ad2",
+"2024": "t:4f2aa858a47a2"
+},
+"feat|Limited Magic Immunity": {
+"2014": "t:7b0cfb3418329"
+},
+"feat|Limited Telepathy": {
+"2014": "t:18aec6a4e1405d"
+},
+"feat|Loathsome Limbs": {
+"2024": "t:1cc45295d4a91c"
+},
+"feat|Luck": {
+"2024": "t:17a0eb3f0ee688"
+},
+"feat|Lucky": {
+"2014": "t:ea8400d37c80e"
+},
+"feat|Luring Song": {
+"2014": "t:17353cba5b2afa",
+"2024": "t:53f8fecdf8fc1"
+},
+"feat|Magic Initiate": {
+"2024": "t:bc875aa7effde"
+},
+"feat|Magic Resistance": {
+"2014": "t:cae5c1fe20c9b",
+"2024": "t:44547ffd43926"
+},
+"feat|Magic Rope": {
+"2024": "t:323d73ea20477"
+},
+"feat|Magic Weapons": {
+"2014": "t:16efc1ef447a2f"
+},
+"feat|Magic of the Spider Queen": {
+"2024": "t:fcc897bac29ad"
+},
+"feat|Magical Cunning": {
+"2024": "t:141741e5c77abe"
+},
+"feat|Magical Discoveries": {
+"2024": "t:1986f96bad8476"
+},
+"feat|Magical Secrets": {
+"2014": "t:e03381cc97509",
+"2024": "t:137155635127d0"
+},
+"feat|Martial Advantage": {
+"2014": "t:1230e70c5fc598"
+},
+"feat|Martial Archetype": {
+"2014": "t:949708fe07f69"
+},
+"feat|Martial Arts": {
+"2014": "t:1a7f185a5faaa5",
+"2024": "t:1eb41f98720dc0"
+},
+"feat|Mask of Many Faces": {
+"2014": "t:1791a30923ab2e",
+"2024": "t:61daff8cca429"
+},
+"feat|Master of Myriad Forms": {
+"2014": "t:1d125c9e9f2ba5",
+"2024": "t:e5fb0b8d78790"
+},
+"feat|Memorize Spell": {
+"2024": "t:519dd4d347eea"
+},
+"feat|Metamagic": {
+"2014": "t:17a0409bb1b978",
+"2024": "t:14de962ba32a98"
+},
+"feat|Mimicry": {
+"2014": "t:9bf732ff4ea2f",
+"2024": "t:12e5c51459d10e"
+},
+"feat|Mind Invasion": {
+"2024": "t:1484f21668b17c"
+},
+"feat|Mind Jolt": {
+"2024": "t:d96e51d7d3f8e"
+},
+"feat|Mind-Rending Roar": {
+"2024": "t:653cdd73cbe5a"
+},
+"feat|Mindless Rage": {
+"2014": "t:86c5163297bf4",
+"2024": "t:91ac9d7e408f8"
+},
+"feat|Minions of Chaos": {
+"2014": "t:1f321103e10eac"
+},
+"feat|Mire the Mind": {
+"2014": "t:19aab2a663c6e0"
+},
+"feat|Misty Escape": {
+"2014": "t:21552cc2d8cfb",
+"2024": "t:18c1f67a4a2351"
+},
+"feat|Misty Step": {
+"2024": "t:1e48f49aa84f00"
+},
+"feat|Misty Visions": {
+"2014": "t:15d70fff7a5aab",
+"2024": "t:b493f97daea5d"
+},
+"feat|Moan": {
+"2014": "t:1c103d129684b8",
+"2024": "t:140174f9bfbcb3"
+},
+"feat|Mockery": {
+"2024": "t:5f209d76f75cb"
+},
+"feat|Monastic Tradition": {
+"2014": "t:caea2e3460586"
+},
+"feat|Monk's Focus": {
+"2024": "t:f36fca18fa5a6"
+},
+"feat|Move (legendary)": {
+"2014": "t:1040da67f0aa9"
+},
+"feat|Mucous Cloud": {
+"2014": "t:1a2a6485e7dae5"
+},
+"feat|Mucus Cloud": {
+"2024": "t:1c5aa6dc434f8"
+},
+"feat|Multiattack": {
+"2024": "t:2a1f61469cfcc"
+},
+"feat|Multiattack Defense": {
+"2014": "t:dd3be63125e79"
+},
+"feat|Multiple Heads": {
+"2014": "t:188e929d9c537",
+"2024": "t:10ade5fa619826"
+},
+"feat|Mystic Arcanum": {
+"2014": "t:ce4626168a517",
+"2024": "t:1867990946fbbf"
+},
+"feat|Natural Explorer": {
+"2014": "t:1026d124bdf63a"
+},
+"feat|Natural Recovery": {
+"2014": "t:12f499a300b267",
+"2024": "t:1e688d215d0a24"
+},
+"feat|Naturally Stealthy": {
+"2014": "t:6cb0645efb217",
+"2024": "t:da14a4cd3f81"
+},
+"feat|Nature's Sanctuary": {
+"2014": "t:33978533a72dd",
+"2024": "t:b6a6b16db2b43"
+},
+"feat|Nature's Veil": {
+"2024": "t:176920b3771a57"
+},
+"feat|Nature's Ward": {
+"2014": "t:110441e323945f",
+"2024": "t:1f9c7327a5f39b"
+},
+"feat|Necrotic Strike": {
+"2024": "t:1ae72a00816205"
+},
+"feat|Nightmare": {
+"2024": "t:a99be604fafdc"
+},
+"feat|Nightmare Haunting": {
+"2014": "t:18c24ddd9aff40",
+"2024": "t:172b8fd393ccfe"
+},
+"feat|Nimble Escape": {
+"2014": "t:8fc7e19c28",
+"2024": "t:1314953e23cbfe"
+},
+"feat|Noxious Miasma": {
+"2024": "t:1d97fad4169fec"
+},
+"feat|Oath of Devotion Spells": {
+"2024": "t:15906fe27117c0"
+},
+"feat|One With Shadows": {
+"2014": "t:1eaa29eb84eee8"
+},
+"feat|One with Shadows": {
+"2024": "t:39f95f3ae77a"
+},
+"feat|Onslaught": {
+"2024": "t:54a219d898976"
+},
+"feat|Ooze Cube": {
+"2014": "t:120d1ce6197a22",
+"2024": "t:122c2ba3d3c56a"
+},
+"feat|Open Hand Technique": {
+"2014": "t:92f79a60e94cf",
+"2024": "t:1e84cc4ecbcde2"
+},
+"feat|Otherworldly Leap": {
+"2014": "t:1590682a2fb4b",
+"2024": "t:14ed12a1033d45"
+},
+"feat|Otherworldly Patron": {
+"2014": "t:1fc5ec3e9ec659"
+},
+"feat|Otherworldly Presence": {
+"2024": "t:a04a2415b4c68"
+},
+"feat|Overchannel": {
+"2014": "t:6d07916450ca5",
+"2024": "t:ea6fce93599fc"
+},
+"feat|Pack Tactics": {
+"2014": "t:16aae72daf67b2",
+"2024": "t:92827a2ef0ce3"
+},
+"feat|Pact Boon": {
+"2014": "t:35c2fa5d1b872"
+},
+"feat|Pact Magic": {
+"2014": "t:187813f2ea6506",
+"2024": "t:70224d7c533ac"
+},
+"feat|Pact of the Blade": {
+"2014": "t:19d6a4356f2bf7",
+"2024": "t:631818e989039"
+},
+"feat|Pact of the Chain": {
+"2014": "t:1336622bea5ec8",
+"2024": "t:dfa9967e907e"
+},
+"feat|Pact of the Tome": {
+"2014": "t:1eb4926b4a46be",
+"2024": "t:1c598ffd779dde"
+},
+"feat|Paladin's Smite": {
+"2024": "t:16ea294fa30952"
+},
+"feat|Paralyzing Breath": {
+"2014": "t:78c4ca6eb6008",
+"2024": "t:1196d1106b197d"
+},
+"feat|Paralyzing Tentacles": {
+"2024": "t:8f1cbf8008ae7"
+},
+"feat|Paralyzing Touch": {
+"2014": "t:1cbf5b79db176d"
+},
+"feat|Parry": {
+"2014": "t:143e1dbcdd07b5",
+"2024": "t:1c2b4aa2ba24da"
+},
+"feat|Patient Defense": {
+"2014": "t:9ed48222b3e0b"
+},
+"feat|Peerless Skill": {
+"2014": "t:1532fb38921dfd",
+"2024": "t:1c0a72b6914331"
+},
+"feat|Perfect Focus": {
+"2024": "t:182e7a6fd022a3"
+},
+"feat|Perfect Self": {
+"2014": "t:a16abe10b58e4"
+},
+"feat|Persistent Rage": {
+"2014": "t:3e2c62e1a85b7",
+"2024": "t:1bb7de1045584d"
+},
+"feat|Petrifying Breath": {
+"2014": "t:1c6bf4bf847060",
+"2024": "t:19059516f59ba2"
+},
+"feat|Petrifying Gaze": {
+"2014": "t:14fe8f0492daa7",
+"2024": "t:d69ede58b8b34"
+},
+"feat|Phantasms": {
+"2014": "t:acccb9b98b417",
+"2024": "t:eb055f6fb79d6"
+},
+"feat|Poison Breath": {
+"2014": "t:1bc4c634d8410e",
+"2024": "t:147519fad47b10"
+},
+"feat|Poisonous Spittle": {
+"2024": "t:51a1f45ae51a6"
+},
+"feat|Polar Land": {
+"2024": "t:17e78e130c169f"
+},
+"feat|Possession": {
+"2014": "t:b259b8216c4ae",
+"2024": "t:1f019178d711ad"
+},
+"feat|Potent Cantrip": {
+"2014": "t:3ceb30bca6fd7",
+"2024": "t:645aa6c57059c"
+},
+"feat|Pounce": {
+"2014": "t:1ce705d061f372",
+"2024": "t:443a1e3d80589"
+},
+"feat|Powerful Build": {
+"2024": "t:1720f99bbdae0e"
+},
+"feat|Precise Hunter": {
+"2024": "t:1e67a408a44238"
+},
+"feat|Preserve Life": {
+"2024": "t:171aae952c51d8"
+},
+"feat|Primal Champion": {
+"2014": "t:1928a3ea8cbb4e",
+"2024": "t:16a48ecadaed50"
+},
+"feat|Primal Knowledge": {
+"2024": "t:a32cbaab501ed"
+},
+"feat|Primal Order": {
+"2024": "t:ab6840b18cd49"
+},
+"feat|Primal Order: Magician": {
+"2024": "t:7865bf9917935"
+},
+"feat|Primal Order: Warden": {
+"2024": "t:cb2ea2f32ab59"
+},
+"feat|Primal Path": {
+"2014": "t:8146cc7a498b3"
+},
+"feat|Primeval Awareness": {
+"2014": "t:167425a7bd5490"
+},
+"feat|Probing Telepathy": {
+"2014": "t:20c07c577a04c",
+"2024": "t:1735b8103630ff"
+},
+"feat|Protection": {
+"2014": "t:114f67df18b887",
+"2024": "t:d4fdf466cccb9"
+},
+"feat|Protective Magic": {
+"2024": "t:f52df9850be3b"
+},
+"feat|Prowl (Tiger or Hybrid Form Only)": {
+"2024": "t:ca5ef993ec4eb"
+},
+"feat|Psychic Drain": {
+"2014": "t:8a5b5b3bc4005",
+"2024": "t:19f689105c0dc3"
+},
+"feat|Pummel": {
+"2024": "t:d810f11d4196f"
+},
+"feat|Purity of Body": {
+"2014": "t:1195b85dc7782e"
+},
+"feat|Purity of Spirit": {
+"2014": "t:14c26709e1085a"
+},
+"feat|Pursuit": {
+"2024": "t:23a4dd7190c12"
+},
+"feat|Quick Grapple": {
+"2024": "t:685bd940dc1f6"
+},
+"feat|Quickened Spell": {
+"2014": "t:414dcb731473d",
+"2024": "t:eefdc69bd52cf"
+},
+"feat|Quivering Palm": {
+"2014": "t:632826c94462c",
+"2024": "t:e5243c7dbd0c8"
+},
+"feat|Radiant Strikes": {
+"2024": "t:12ca2194ec028"
+},
+"feat|Radiant Teleport": {
+"2024": "t:18c1368e388a85"
+},
+"feat|Rage": {
+"2014": "t:189dc112725bba",
+"2024": "t:385d885c00810"
+},
+"feat|Rampage": {
+"2014": "t:ac37ceb454803",
+"2024": "t:1adcf34375b813"
+},
+"feat|Ranger Archetype": {
+"2014": "t:16ae36abcd5699"
+},
+"feat|Reactive": {
+"2014": "t:16a5336cca1b11",
+"2024": "t:45a517b556871"
+},
+"feat|Reactive Heads": {
+"2014": "t:a68e71fee0deb",
+"2024": "t:1ac9b0c8f9c1b5"
+},
+"feat|Read Thoughts": {
+"2014": "t:982a8b881ddfa",
+"2024": "t:1a90e42730d888"
+},
+"feat|Reaping Scythe": {
+"2014": "t:190bf9dba13281"
+},
+"feat|Reckless": {
+"2014": "t:12aaafd9b2dd8e"
+},
+"feat|Reckless Attack": {
+"2014": "t:139e6d001630b5",
+"2024": "t:1559a17fcbf46"
+},
+"feat|Red Breath Weapon": {
+"2014": "t:4bba75758a5d"
+},
+"feat|Redirect Attack": {
+"2024": "t:1dbd32aba50431"
+},
+"feat|Reel": {
+"2014": "t:4c9fb6291bd04",
+"2024": "t:b9e4c705b3126"
+},
+"feat|Reflective Carapace": {
+"2014": "t:ef4c928bd7b09",
+"2024": "t:3acdd387612c0"
+},
+"feat|Reflexive Antennae": {
+"2024": "t:5167b0f710fe7"
+},
+"feat|Regeneration": {
+"2014": "t:fb7075248d40c",
+"2024": "t:76a17f9f0c29b"
+},
+"feat|Regional Effects": {
+"2014": "t:191914425975c8"
+},
+"feat|Rejuvenation": {
+"2014": "t:10870793114acd"
+},
+"feat|Relentless": {
+"2014": "t:814d5857e16d9"
+},
+"feat|Relentless Endurance": {
+"2014": "t:1e223d005d1cee",
+"2024": "t:1c6c93d24acc7e"
+},
+"feat|Relentless Hunter": {
+"2024": "t:1908edc36b744"
+},
+"feat|Relentless Rage": {
+"2014": "t:8fa127e4b19b6",
+"2024": "t:7f1acda1b35a8"
+},
+"feat|Reliable Talent": {
+"2014": "t:10c93b16a187f2",
+"2024": "t:c0fda0b9394d4"
+},
+"feat|Remarkable Athlete": {
+"2014": "t:623cae57c981c",
+"2024": "t:1bc609b07eeaa3"
+},
+"feat|Repelling Blast": {
+"2014": "t:125332abbbff39",
+"2024": "t:15edbc2d06872b"
+},
+"feat|Repulsion Breath": {
+"2014": "t:15a8f883f43c6f",
+"2024": "t:150b42818c13eb"
+},
+"feat|Resourceful": {
+"2024": "t:12b30b20c29c10"
+},
+"feat|Restoring Touch": {
+"2024": "t:1c1a0930abf608"
+},
+"feat|Retaliation": {
+"2014": "t:1446da830f8e24",
+"2024": "t:c252415042fab"
+},
+"feat|Riposte": {
+"2024": "t:26e95187f1121"
+},
+"feat|Ritual Adept": {
+"2024": "t:1fea95801a9521"
+},
+"feat|Roar": {
+"2014": "t:12e3424f64aaed",
+"2024": "t:1e28afcfca9c48"
+},
+"feat|Rock Catching": {
+"2014": "t:104be8f66f7894"
+},
+"feat|Rock Gnome": {
+"2024": "t:1cde4d6f3959dd"
+},
+"feat|Roguish Archetype": {
+"2014": "t:dac42d1364795"
+},
+"feat|Roving": {
+"2024": "t:88ee7b9c00dfa"
+},
+"feat|Running Leap": {
+"2014": "t:3645ac1e42e26",
+"2024": "t:1181068bda6254"
+},
+"feat|Rust Metal": {
+"2014": "t:179356e6b0e567"
+},
+"feat|Sacred Oath": {
+"2014": "t:8b3184537fbc1"
+},
+"feat|Sacred Weapon": {
+"2024": "t:a5c3f368022f5"
+},
+"feat|Savage Attacker": {
+"2024": "t:e2a4e5e2b9f9"
+},
+"feat|Savage Attacks": {
+"2014": "t:137684a5c11a68"
+},
+"feat|Scare": {
+"2014": "t:dc4889b6a72ff",
+"2024": "t:ad2c113e57fd2"
+},
+"feat|Scholar": {
+"2024": "t:19ddb9a5818576"
+},
+"feat|Scorching Sands": {
+"2024": "t:4a4a802b60b16"
+},
+"feat|Sculpt Spells": {
+"2014": "t:7afbef36236b",
+"2024": "t:bd9bd0705bd41"
+},
+"feat|Sculptor of Flesh": {
+"2014": "t:18e97c43066261"
+},
+"feat|Sear Undead": {
+"2024": "t:cfac57e7ef608"
+},
+"feat|Searing Burst": {
+"2014": "t:180261def6a165"
+},
+"feat|Second Roar": {
+"2014": "t:cefa49f52129c"
+},
+"feat|Second Wind": {
+"2014": "t:988ea4336c7d8",
+"2024": "t:636344e1b79f3"
+},
+"feat|Second-Story Work": {
+"2014": "t:1cd8c03fb6e142",
+"2024": "t:1f32d8d6d6bc0e"
+},
+"feat|Seeking Spell": {
+"2024": "t:46e191833802d"
+},
+"feat|Self-Restoration": {
+"2024": "t:2c774a17a0e41"
+},
+"feat|Sense Magic": {
+"2014": "t:ce2e5f689dc41",
+"2024": "t:1e9d374d82abc0"
+},
+"feat|Shadow Stealth": {
+"2014": "t:1041b636489391",
+"2024": "t:180319efaf21af"
+},
+"feat|Shape-Shift": {
+"2024": "t:bd72a221c82"
+},
+"feat|Shapechanger": {
+"2014": "t:1febd679e9fa9b"
+},
+"feat|Shark Telepathy": {
+"2014": "t:b6a41efefed52",
+"2024": "t:10e0361b6f92dc"
+},
+"feat|Shelter of the Faithful": {
+"2014": "t:1ef4f6b2ae0774"
+},
+"feat|Shield": {
+"2014": "t:1992b0bc804824"
+},
+"feat|Shield Bash": {
+"2024": "t:16b0aa052f5f9c"
+},
+"feat|Shielded Mind": {
+"2014": "t:f33da8ed8f001",
+"2024": "t:1f0fd4deda09eb"
+},
+"feat|Shimmering Shield": {
+"2014": "t:b8cc3ccb3a97e",
+"2024": "t:163820081b7600"
+},
+"feat|Shriek": {
+"2014": "t:43a9b2ca3f1e1",
+"2024": "t:1be96935b5e48b"
+},
+"feat|Siege Monster": {
+"2014": "t:12af9509354a35",
+"2024": "t:4200e7b5390c5"
+},
+"feat|Sign of Ill Omen": {
+"2014": "t:17d0ea67ff5ec8"
+},
+"feat|Signature Spells": {
+"2014": "t:230bd530dedc6",
+"2024": "t:1174e854931b02"
+},
+"feat|Silver Breath Weapon": {
+"2014": "t:1911a8b27b9f7b"
+},
+"feat|Skilled": {
+"2024": "t:1b04c7b0d77596"
+},
+"feat|Skillful": {
+"2024": "t:1157f32d394dd0"
+},
+"feat|Slaying Bow": {
+"2024": "t:11b1f537314fb1"
+},
+"feat|Sleep": {
+"2024": "t:d85232dca1406"
+},
+"feat|Sleep Breath": {
+"2014": "t:1b7647b22eab22",
+"2024": "t:9aa0b184887f0"
+},
+"feat|Slippery Mind": {
+"2014": "t:68c304ed87820",
+"2024": "t:ad63f27f429c4"
+},
+"feat|Slow": {
+"2024": "t:61cee3d34537f"
+},
+"feat|Slow Fall": {
+"2014": "t:7497aa64d7350",
+"2024": "t:225902cc84f19"
+},
+"feat|Slowing Breath": {
+"2014": "t:f998aad44c2e4",
+"2024": "t:6c767472f49db"
+},
+"feat|Smite of Protection": {
+"2024": "t:10f2ce0c28e3a4"
+},
+"feat|Sneak Attack": {
+"2024": "t:1136f06293caac"
+},
+"feat|Snow Camouflage": {
+"2014": "t:887c97d9998ea"
+},
+"feat|Song of Rest": {
+"2014": "t:9ba158ef4ea4f"
+},
+"feat|Sonic Boom": {
+"2024": "t:120f0fbeab0e1"
+},
+"feat|Sorcerous Origins": {
+"2014": "t:1480e2af7b3aff"
+},
+"feat|Sorcerous Restoration": {
+"2014": "t:143b644ca07ba6",
+"2024": "t:136d516c674b02"
+},
+"feat|Sorcery Incarnate": {
+"2024": "t:1199ce697a84b8"
+},
+"feat|Soul Bag": {
+"2024": "t:5dd525c50c98d"
+},
+"feat|Speak with Beasts and Plants": {
+"2014": "t:1b137659a79b04",
+"2024": "t:9a5ab09fff37c"
+},
+"feat|Spell Mastery": {
+"2014": "t:9fdc4c377ba38",
+"2024": "t:171543443b15e6"
+},
+"feat|Spell Storing": {
+"2014": "t:1b51be8b76a6c1",
+"2024": "t:2daadd9d23592"
+},
+"feat|Spider Climb": {
+"2014": "t:b0cf64b07fd08",
+"2024": "t:1445d945c812ae"
+},
+"feat|Spirit Jar": {
+"2024": "t:4558389a6edcc"
+},
+"feat|Spiritual Weapon": {
+"2024": "t:131510016cba7e"
+},
+"feat|Split": {
+"2014": "t:c7b47e032e429",
+"2024": "t:1d90ad5bbc5b03"
+},
+"feat|Spores": {
+"2014": "t:b95168fb66274",
+"2024": "t:1035cc421c050"
+},
+"feat|Stand Against the Tide": {
+"2014": "t:17062b3ddedd04"
+},
+"feat|Standing Leap": {
+"2014": "t:16e61dc2c246aa",
+"2024": "t:1cc73d2fa6df4"
+},
+"feat|Steadfast": {
+"2014": "t:382af639a9e09"
+},
+"feat|Steady Aim": {
+"2024": "t:a25b1140a68b2"
+},
+"feat|Steam Breath": {
+"2014": "t:f82cfe1cb57bb",
+"2024": "t:b6e0114685271"
+},
+"feat|Steel Will": {
+"2014": "t:7fcfe8d93b95f"
+},
+"feat|Stench": {
+"2014": "t:5c86be55c609e",
+"2024": "t:182ab233d9c8cf"
+},
+"feat|Step of the Wind": {
+"2014": "t:189d266c0ba0c4"
+},
+"feat|Stillness of Mind": {
+"2014": "t:172b1ddb6df6c"
+},
+"feat|Stone Camouflage": {
+"2014": "t:1c1fe68f6d5bc8"
+},
+"feat|Stone Golem - Slow": {
+"2014": "t:36f73e55ebc96"
+},
+"feat|Stone's Endurance (Stone Giant)": {
+"2024": "t:ff7288a3f5770"
+},
+"feat|Stonecunning": {
+"2014": "t:d8d9a081e4658",
+"2024": "t:2a47822988a08"
+},
+"feat|Storm Bolt": {
+"2024": "t:a44f434a859d5"
+},
+"feat|Storm's Thunder (Storm Giant)": {
+"2024": "t:b7a6c6908229f"
+},
+"feat|Stroke of Luck": {
+"2014": "t:1f83ea1d03ed7f",
+"2024": "t:1d8ee4ab168efd"
+},
+"feat|Studied Attacks": {
+"2024": "t:1152e445832f38"
+},
+"feat|Stunning Screech": {
+"2014": "t:3c8cd8f144015",
+"2024": "t:5480b9579b5a8"
+},
+"feat|Stunning Strike": {
+"2014": "t:b54a38e5133a4",
+"2024": "t:159b23221bad07"
+},
+"feat|Subtle Spell": {
+"2014": "t:10b199a8ff2389",
+"2024": "t:1103e11f65fcef"
+},
+"feat|Succubus Form": {
+"2024": "t:5a678dab4be94"
+},
+"feat|Sunlight Sensitivity": {
+"2014": "t:f236d90ac39ed",
+"2024": "t:c8774bfce55da"
+},
+"feat|Sunlight Weakness": {
+"2014": "t:1c34f0f9f9c30c",
+"2024": "t:b4a7caca012c1"
+},
+"feat|Superior Critical": {
+"2014": "t:1b50bac11ed186",
+"2024": "t:d2f79b8dc1662"
+},
+"feat|Superior Defense": {
+"2024": "t:1571ab9ff5ba93"
+},
+"feat|Superior Hunter's Defense": {
+"2014": "t:1a54a1520c1fa8",
+"2024": "t:f1c8a60bb48d1"
+},
+"feat|Superior Hunter's Prey": {
+"2024": "t:5b27c8737afc0"
+},
+"feat|Superior Inspiration": {
+"2014": "t:1e5f9526c82873",
+"2024": "t:b560bc25d8d8f"
+},
+"feat|Supreme Healing": {
+"2014": "t:16912584305d92",
+"2024": "t:67b38f06b1530"
+},
+"feat|Supreme Sneak": {
+"2014": "t:b641e53855cf0",
+"2024": "t:121dde4bf1fc91"
+},
+"feat|Sure-Footed": {
+"2014": "t:e8b21a24911"
+},
+"feat|Surprise Attack": {
+"2014": "t:2bee2391ab203"
+},
+"feat|Survivor": {
+"2014": "t:1bf2b032c6ef49",
+"2024": "t:70a681b6dfa03"
+},
+"feat|Swallow": {
+"2014": "t:18e12f9eab80d8",
+"2024": "t:15a34fb443beac"
+},
+"feat|Swarm": {
+"2014": "t:1ee9e224561ff4",
+"2024": "t:15e5537230924b"
+},
+"feat|Swoop": {
+"2024": "t:19921a6cfd5e99"
+},
+"feat|Tactical Master": {
+"2024": "t:14076655ccacbd"
+},
+"feat|Tactical Mind": {
+"2024": "t:f316c39f4d697"
+},
+"feat|Tactical Shift": {
+"2024": "t:1f2bba6072248c"
+},
+"feat|Tail Spike Regrowth": {
+"2014": "t:1a8099a5f00f37"
+},
+"feat|Tail Swipe": {
+"2024": "t:13317cd578d521"
+},
+"feat|Tail Swipe (Legendary)": {
+"2014": "t:12f57a33d2ed00"
+},
+"feat|Telepathic Bond": {
+"2014": "t:1131151ee95cf5",
+"2024": "t:1238ecc505e19b"
+},
+"feat|Teleport": {
+"2014": "t:1407e4b3accbdf",
+"2024": "t:136d0947823491"
+},
+"feat|Temperate Land": {
+"2024": "t:1cbe15b03fc2cd"
+},
+"feat|Tentacle Attack or Fling": {
+"2014": "t:762ddeb57b2f4"
+},
+"feat|Tentacle Disease": {
+"2014": "t:1ae70be7cca349"
+},
+"feat|Tentacle Slam": {
+"2014": "t:20fef256cd96e",
+"2024": "t:ae8786594a3ae"
+},
+"feat|Tentacles": {
+"2014": "t:16099305202878"
+},
+"feat|Thief of Five Fates": {
+"2014": "t:1ec3997d0b386f"
+},
+"feat|Thief's Reflexes": {
+"2014": "t:f11786d5f0188",
+"2024": "t:191489df1d1ca3"
+},
+"feat|Thieves' Cant": {
+"2014": "t:95b15a56ec50f",
+"2024": "t:1133f587d45677"
+},
+"feat|Third Roar": {
+"2014": "t:135ce852f8f391"
+},
+"feat|Thirsting Blade": {
+"2014": "t:19104b1a4c6e92",
+"2024": "t:cad27a9122e90"
+},
+"feat|Three Extra Attacks": {
+"2024": "t:15afc3755c8edc"
+},
+"feat|Thunderclap": {
+"2024": "t:a01a7526f6435"
+},
+"feat|Thunderous Bellow": {
+"2024": "t:7b8c45289918c"
+},
+"feat|Tinker": {
+"2014": "t:10236d4a489b84"
+},
+"feat|Tireless": {
+"2024": "t:15ebcfba30bb2f"
+},
+"feat|Tongue of the Sun and Moon": {
+"2014": "t:18417a0b9e73b6"
+},
+"feat|Toxic Ink": {
+"2024": "t:5cb0799694865"
+},
+"feat|Training": {
+"2024": "t:175ea1b61ec5e8"
+},
+"feat|Trample": {
+"2024": "t:102af96d67bc13"
+},
+"feat|Trampling Charge": {
+"2014": "t:cc6995f80c1e9",
+"2024": "t:a27821a052b8b"
+},
+"feat|Trance": {
+"2014": "t:1ab7456b2f246b",
+"2024": "t:1ec25e85100130"
+},
+"feat|Tranquility": {
+"2014": "t:eaf78d5ae5f6"
+},
+"feat|Transmuted Spell": {
+"2024": "t:1a104dacba0e8d"
+},
+"feat|Transparent": {
+"2014": "t:1f777b9f842f8e",
+"2024": "t:eac68d532d9e0"
+},
+"feat|Treasure Sense": {
+"2014": "t:1ec3c6d71c606b",
+"2024": "t:b53a0bfb46786"
+},
+"feat|Tree Stride": {
+"2014": "t:6b430cc06cf62",
+"2024": "t:1c07b625034d8c"
+},
+"feat|Troll Spawn": {
+"2024": "t:493d45f7f3121"
+},
+"feat|Tropical Land": {
+"2024": "t:11871de205a31a"
+},
+"feat|Tunneler": {
+"2014": "t:b67595d6f1bbd",
+"2024": "t:1426610d1521ce"
+},
+"feat|Turn Defiance": {
+"2014": "t:c49c01dbc5230"
+},
+"feat|Turn Immunity": {
+"2014": "t:19ef60f82fc46b"
+},
+"feat|Turn Resistance": {
+"2014": "t:17fb0f7eb7db52"
+},
+"feat|Twinned Spell": {
+"2014": "t:a971a45b24a5e",
+"2024": "t:1ed4f29f4258f4"
+},
+"feat|Two Extra Attacks": {
+"2024": "t:1fa3a059ae54af"
+},
+"feat|Two Heads": {
+"2014": "t:dd09ac866e0c2"
+},
+"feat|Two-Headed": {
+"2014": "t:e590a57fd811a"
+},
+"feat|Two-Weapon Fighting": {
+"2014": "t:15d76639cb8baa",
+"2024": "t:f240958fca174"
+},
+"feat|Unarmed Strike (Legendary)": {
+"2014": "t:19ca6a1b7cdf7f"
+},
+"feat|Unarmored Defense": {
+"2014": "t:2e3e407616dc0"
+},
+"feat|Unarmored Defense (Barbarian)": {
+"2014": "t:48e84429af294"
+},
+"feat|Unarmored Movement": {
+"2014": "t:1be5356ed11010",
+"2024": "t:11533978a65af3"
+},
+"feat|Uncanny Dodge": {
+"2024": "t:18a6154419b755"
+},
+"feat|Uncanny Metabolism": {
+"2024": "t:957a11a9823a"
+},
+"feat|Undead Fortitude": {
+"2014": "t:f35e611d2a8fb",
+"2024": "t:37abf511dadf6"
+},
+"feat|Undead Restoration": {
+"2024": "t:1e2480ac5ba249"
+},
+"feat|Underwater Camouflage": {
+"2014": "t:79708e09e0150"
+},
+"feat|Unicorn's Blessing": {
+"2024": "t:1dbee7313bbfe0"
+},
+"feat|Unnerving Gaze": {
+"2024": "t:12001efef7dc22"
+},
+"feat|Unnerving Mask": {
+"2014": "t:1b00dcde0fe2b"
+},
+"feat|Unsettling Visage": {
+"2024": "t:6a14591408914"
+},
+"feat|Use Magic Device": {
+"2014": "t:66f06c837cfc7",
+"2024": "t:36e0ad3fc7132"
+},
+"feat|Vampire Weakness": {
+"2024": "t:13479f14806787"
+},
+"feat|Vampire Weaknesses": {
+"2014": "t:11b6b6262bb737"
+},
+"feat|Vampiric Connection": {
+"2024": "t:52b55ae45ec3f"
+},
+"feat|Vanish": {
+"2014": "t:1a497fcfa6ad20",
+"2024": "t:18e99b43053831"
+},
+"feat|Variable Illumination": {
+"2014": "t:f3fd501985447"
+},
+"feat|Versatile": {
+"2024": "t:13d4bcf121a928"
+},
+"feat|Vile Appearance": {
+"2024": "t:6cc4393a8aef9"
+},
+"feat|Visions of Distant Realms": {
+"2014": "t:cbf631f64d9e1",
+"2024": "t:54b61e757e000"
+},
+"feat|Voice of the Chain Master": {
+"2014": "t:ea27184c59eda"
+},
+"feat|Volley": {
+"2014": "t:b5e8a7828329"
+},
+"feat|Vortex": {
+"2024": "t:1774a49376b0a7"
+},
+"feat|Wakeful": {
+"2014": "t:8dbd40db3d45e"
+},
+"feat|Wall of Ice": {
+"2014": "t:1fc2d0a94cf940"
+},
+"feat|War Cry": {
+"2024": "t:5456ded00328a"
+},
+"feat|Water Breathing": {
+"2014": "t:1b5a4f7fb39c0f",
+"2024": "t:ff031ce03e012"
+},
+"feat|Water Form": {
+"2014": "t:fd45251c8d912",
+"2024": "t:896e98b655ca3"
+},
+"feat|Water Susceptibility": {
+"2014": "t:6ba4815b98c6f",
+"2024": "t:1a66a9bda4391a"
+},
+"feat|Weakening Breath": {
+"2014": "t:19f0c18396e864",
+"2024": "t:9303e604e0b64"
+},
+"feat|Web": {
+"2014": "t:2d9c565bd152f",
+"2024": "t:116f36d4b49e96"
+},
+"feat|Web Sense": {
+"2014": "t:2d482c0a33924"
+},
+"feat|Web Strand": {
+"2024": "t:822825909fc0e"
+},
+"feat|Web Walker": {
+"2014": "t:145b9f864246d7",
+"2024": "t:1b6dc5efffb08f"
+},
+"feat|Weight of Years": {
+"2024": "t:c402ace68f992"
+},
+"feat|Whelm": {
+"2014": "t:10cd38ecfa6118",
+"2024": "t:177cced1abf230"
+},
+"feat|Whirlwind": {
+"2014": "t:19cc3388db1fbc",
+"2024": "t:1e4cbd55214a16"
+},
+"feat|Whirlwind Attack": {
+"2014": "t:12c1cb53e051dc"
+},
+"feat|Whirlwind of Sand": {
+"2014": "t:108b68b84acafa",
+"2024": "t:8948d85ec073c"
+},
+"feat|Whispers of the Grave": {
+"2014": "t:16942ca9666b7",
+"2024": "t:53c840bd4fe"
+},
+"feat|White Breath Weapon": {
+"2014": "t:1db335f329a731"
+},
+"feat|Wholeness of Body": {
+"2014": "t:1c1077acd1710e",
+"2024": "t:b8912a6d1dc5e"
+},
+"feat|Wild Companion": {
+"2024": "t:1071ebe79d71ca"
+},
+"feat|Wild Resurgence": {
+"2024": "t:1880ea704d6204"
+},
+"feat|Wild Shape": {
+"2014": "t:e1b4bcc4914c1",
+"2024": "t:1482b93bf7bf59"
+},
+"feat|Wishes": {
+"2024": "t:3e8c99e2cea9f"
+},
+"feat|Witch Sight": {
+"2014": "t:16c8684182bc1d",
+"2024": "t:929221aac2c6c"
+},
+"feat|Wood Elf": {
+"2024": "t:18c43d393ef8a6"
+},
+"feat|Words of Creation": {
+"2024": "t:de91447342517"
+},
+"feat|World-Shaking Movement": {
+"2024": "t:1dc29ed6794fc7"
+},
+"loot|Abacus": {
+"2014": "t:13bfaa77bf72a1"
+},
+"loot|Ammunition (Varies)": {
+"2024": "t:fd8470cf0a1ae"
+},
+"loot|Arcane Focus (Varies)": {
+"2024": "t:125a76c1547b27"
+},
+"loot|Bag of Sand": {
+"2014": "t:16d972e229ee6a"
+},
+"loot|Bedroll": {
+"2014": "t:10042668f303ed"
+},
+"loot|Bell": {
+"2014": "t:fa9fad269965b"
+},
+"loot|Blanket": {
+"2014": "t:2d5a2f7c0632f",
+"2024": "t:3f4fdabe31047"
+},
+"loot|Block and Tackle": {
+"2024": "t:1831759512fe9a"
+},
+"loot|Block of Incense": {
+"2014": "t:134f7c78840a58"
+},
+"loot|Book": {
+"2014": "t:3d735ea085d85",
+"2024": "t:139ce6b8eedd8"
+},
+"loot|Book of Lore": {
+"2014": "t:f4831cf48563d"
+},
+"loot|Book of Shadows": {
+"2014": "t:1a034f4c29709f"
+},
+"loot|Censer": {
+"2014": "t:13ba03b18a3656"
+},
+"loot|Chalk": {
+"2014": "t:115fe482f248b1"
+},
+"loot|Crowbar": {
+"2014": "t:1a06a8f7f50a53",
+"2024": "t:2851231a4e46c"
+},
+"loot|Druidic Focus (Varies)": {
+"2024": "t:121bffdd7be4c4"
+},
+"loot|Fishing Tackle": {
+"2014": "t:63b64d33fa73b"
+},
+"loot|Grappling Hook": {
+"2014": "t:1d57483fc5b3c5"
+},
+"loot|Hammer": {
+"2014": "t:20be21b5b9924"
+},
+"loot|Holy Symbol (Varies)": {
+"2024": "t:12c7af2d5e84c"
+},
+"loot|Hourglass": {
+"2014": "t:1ddf954961901d"
+},
+"loot|Ink Bottle": {
+"2014": "t:9a1c3cf82f58c"
+},
+"loot|Ink Pen": {
+"2014": "t:3785a7751083a"
+},
+"loot|Ladder": {
+"2024": "t:166c06d4459d04"
+},
+"loot|Ladder (10-foot)": {
+"2014": "t:c1f8672ae1316"
+},
+"loot|Lock": {
+"2024": "t:18ef07949e7b21"
+},
+"loot|Magnifying Glass": {
+"2014": "t:16b5cd137f157f",
+"2024": "t:45ea4b4939254"
+},
+"loot|Map": {
+"2024": "t:2b581f12fd530"
+},
+"loot|Merchant's Scale": {
+"2014": "t:e028a59601506"
+},
+"loot|Mess Kit": {
+"2014": "t:1eb2eb1baae526"
+},
+"loot|Miner's Pick": {
+"2014": "t:1088fcb7bee1a2"
+},
+"loot|Mirror": {
+"2024": "t:bf7f78c58d983"
+},
+"loot|Paper": {
+"2014": "t:1b871ef7fe67d7",
+"2024": "t:1263bb603ea58a"
+},
+"loot|Parchment": {
+"2014": "t:19fc3c706ce20c",
+"2024": "t:1d9e606c9f254f"
+},
+"loot|Perfume": {
+"2014": "t:1346c38499db0e",
+"2024": "t:5f47038c588da"
+},
+"loot|Pole": {
+"2014": "t:1c17f40064a74c",
+"2024": "t:15001ecde1431b"
+},
+"loot|Prayer Book": {
+"2014": "t:b87d91d6bcd1d"
+},
+"loot|Prayer Wheel": {
+"2014": "t:ad04541f15ff0"
+},
+"loot|Ram, Portable": {
+"2024": "t:198c5373ace344"
+},
+"loot|Sealing Wax": {
+"2014": "t:11161d75ea4e41"
+},
+"loot|Shovel": {
+"2014": "t:1ef2fea2464583",
+"2024": "t:677e9adc2147"
+},
+"loot|Signal Whistle": {
+"2014": "t:16dd12b1b176e"
+},
+"loot|Signet Ring": {
+"2014": "t:194357f2707978"
+},
+"loot|Sledgehammer": {
+"2014": "t:11d24ba59c1d91"
+},
+"loot|Small Knife": {
+"2014": "t:1b47ba3ac58364"
+},
+"loot|Soap": {
+"2014": "t:1af31424ae3f57"
+},
+"loot|Spellbook": {
+"2014": "t:3072b5ca43794"
+},
+"loot|Spikes, Iron": {
+"2024": "t:1b0bf9cdc1a5fd"
+},
+"loot|Spyglass": {
+"2014": "t:dca90746f1d33",
+"2024": "t:17e0e167671967"
+},
+"loot|Steel Mirror": {
+"2014": "t:e95faf714ddda"
+},
+"loot|Stick of Incense": {
+"2014": "t:1a0dd096d79726"
+},
+"loot|String": {
+"2024": "t:1d0af83191618"
+},
+"loot|Tent": {
+"2024": "t:117480e7e3d2b4"
+},
+"loot|Tinderbox": {
+"2014": "t:138e076674989f"
+},
+"loot|Trinket": {
+"2014": "t:f5d261b0f7eae"
+},
+"loot|Two-Person Tent": {
+"2014": "t:11b7d4baff8f00"
+},
+"loot|Whetstone": {
+"2014": "t:58f7deb07436"
+},
+"race|Dragonborn": {
+"2014": "t:16300f8cf13337",
+"2024": "t:6542a2b026e20"
+},
+"race|Dwarf": {
+"2024": "t:103a359bc80420"
+},
+"race|Elf": {
+"2024": "t:f8ade3413a56e"
+},
+"race|Gnome": {
+"2024": "t:851c0e709dfa5"
+},
+"race|Goliath": {
+"2024": "t:c6b3621bac761"
+},
+"race|Half-Elf": {
+"2014": "t:7402e6e8948de"
+},
+"race|Half-Orc": {
+"2014": "t:ad9afa7e5f2c8"
+},
+"race|Halfling": {
+"2024": "t:1ce3d22b86c136"
+},
+"race|High Elf": {
+"2014": "t:51cd52f0cf87d"
+},
+"race|Hill Dwarf": {
+"2014": "t:f06dc1afcee2d"
+},
+"race|Human": {
+"2014": "t:a37f09f10ee58",
+"2024": "t:7f6242c2625ae"
+},
+"race|Lightfoot Halfling": {
+"2014": "t:17f3c07d539f75"
+},
+"race|Orc": {
+"2024": "t:1ca2626087f2fa"
+},
+"race|Rock Gnome": {
+"2014": "t:bf9732b5e01d8"
+},
+"race|Tiefling": {
+"2014": "t:15e4042b7bbd7a",
+"2024": "t:1a888099d6b342"
+},
+"spell|Acid Arrow": {
+"2014": "s:4H6YgYdKgnX6ZQ8M",
+"2024": "t:c1aa53467b36a"
+},
+"spell|Acid Splash": {
+"2014": "s:JLTQyqXEaJDrTXyW",
+"2024": "t:44114ede88b72"
+},
+"spell|Aid": {
+"2014": "s:Opwh2PdX4runSBlm",
+"2024": "t:1124af8e56ff92"
+},
+"spell|Alarm": {
+"2014": "s:7p9IuWrSWFgfyQo2",
+"2024": "t:8773201acb3a1"
+},
+"spell|Alter Self": {
+"2014": "s:8RTDOt80u8aBv9qx",
+"2024": "t:1a734519f63a3e"
+},
+"spell|Animal Friendship": {
+"2014": "s:hDOENzjuj5WpLq7B",
+"2024": "t:183757ec357ea4"
+},
+"spell|Animal Messenger": {
+"2014": "s:X8w9EzYLGc4vQ1H2",
+"2024": "t:116c0cbfde9e05"
+},
+"spell|Animal Shapes": {
+"2014": "s:ohqAIBg6de989CIo",
+"2024": "t:b427818c6ab95"
+},
+"spell|Animate Dead": {
+"2014": "s:oyE5nVppa5mde5gT",
+"2024": "t:13f556730342b4"
+},
+"spell|Animate Objects": {
+"2014": "s:ATo0Eb63TDtnu6iA",
+"2024": "t:b946ae7a0c157"
+},
+"spell|Antilife Shell": {
+"2014": "s:wXzkqpeFP8eWgJzK",
+"2024": "t:94966e9180485"
+},
+"spell|Antimagic Field": {
+"2014": "s:Eon0jzGzQRNluTPQ",
+"2024": "t:19d42288692ce9"
+},
+"spell|Antipathy/Sympathy": {
+"2014": "s:GJ2WYm3SQFR0winH",
+"2024": "t:1ddedd6eb5f9bf"
+},
+"spell|Arcane Eye": {
+"2014": "s:ImlCJQwR1VL40Qem",
+"2024": "t:1511dd1c60cfb6"
+},
+"spell|Arcane Hand": {
+"2014": "s:a2KJHCIbY5Mi4Dmn",
+"2024": "t:15122e890a9c77"
+},
+"spell|Arcane Lock": {
+"2014": "s:8cse7rit0oswRPUP",
+"2024": "t:82e428b73a255"
+},
+"spell|Arcane Sword": {
+"2014": "s:LTDNWoFVJNLjiiNa",
+"2024": "t:d616f34c9c88b"
+},
+"spell|Arcane Vigor": {
+"2024": "t:eb2a204e6cb1f"
+},
+"spell|Arcanist's Magic Aura": {
+"2014": "s:RvEqsD89Zvd5yex4",
+"2024": "t:92c161165dd03"
+},
+"spell|Astral Projection": {
+"2014": "s:TIoadMIsUKD4edXi",
+"2024": "t:75c711098db5b"
+},
+"spell|Augury": {
+"2014": "s:4v2H3hHb3Ph9XLNd",
+"2024": "t:1e3f857b291136"
+},
+"spell|Aura of Life": {
+"2024": "t:1fcec8fb9d14e2"
+},
+"spell|Awaken": {
+"2014": "s:MCEpGpvovcXagwQS",
+"2024": "t:38c2128a82173"
+},
+"spell|Bane": {
+"2014": "s:95K2aUhAGV9qXjnf",
+"2024": "t:30b9d996e0cac"
+},
+"spell|Banishment": {
+"2014": "s:pxpb2eOB6bv4phAf",
+"2024": "t:ce99c5ec12734"
+},
+"spell|Barkskin": {
+"2014": "s:JPwIEfgUPVebr5AH",
+"2024": "t:1aed6c0f6f4d92"
+},
+"spell|Beacon of Hope": {
+"2014": "s:ZU9d6woBdUP8pIPt",
+"2024": "t:12d3a2d9db8c66"
+},
+"spell|Befuddlement": {
+"2024": "t:2a945314db271"
+},
+"spell|Bestow Curse": {
+"2014": "s:pO4zGe5LmFIYqJiL",
+"2024": "t:3885b70a20e31"
+},
+"spell|Black Tentacles": {
+"2014": "s:DGONTFbk5eORs5qv",
+"2024": "t:1cb73ab9d64315"
+},
+"spell|Blade Barrier": {
+"2014": "s:dLJhxDfeyOsc3zsY",
+"2024": "t:14f3d840b4d6d4"
+},
+"spell|Bless": {
+"2014": "s:8dzaICjGy6mTUaUr",
+"2024": "t:17366805a861ec"
+},
+"spell|Blight": {
+"2014": "s:pybg5MNc3lkerH4Y",
+"2024": "t:177378a70f3e8b"
+},
+"spell|Blindness/Deafness": {
+"2014": "s:zwGsAv6kmwzYGhh3",
+"2024": "t:ecf0d195a899d"
+},
+"spell|Blink": {
+"2014": "s:GSvLWcdCZLQkilXT",
+"2024": "t:1ec61212f85e27"
+},
+"spell|Blur": {
+"2014": "s:UDUnlfPsOAbq2RSE",
+"2024": "t:26b06887206b8"
+},
+"spell|Branding Smite": {
+"2014": "s:7UwUjJ6owIQkEPrs"
+},
+"spell|Burning Hands": {
+"2014": "s:5SuJewoa1CRWaj1F",
+"2024": "t:12d10da164125f"
+},
+"spell|Call Lightning": {
+"2014": "s:ehvmg9U9fcMEhE4z",
+"2024": "t:137c6d251bee05"
+},
+"spell|Calm Emotions": {
+"2014": "s:3MYDjS6k9IYL0aTj",
+"2024": "t:660c0d545a0ec"
+},
+"spell|Chain Lightning": {
+"2014": "s:QbTxN5dWIbYZ4jLU",
+"2024": "t:3b1a939ff62a6"
+},
+"spell|Charm Monster": {
+"2024": "t:186c9b0ecbde1c"
+},
+"spell|Charm Person": {
+"2014": "s:eS7XnnApoxRxYXPs",
+"2024": "t:5951904942e85"
+},
+"spell|Chill Touch": {
+"2014": "s:vrN18tbTw7io5MWd",
+"2024": "t:12801af6f819a4"
+},
+"spell|Chromatic Orb": {
+"2024": "t:1a9fa92e15965f"
+},
+"spell|Circle of Death": {
+"2014": "s:KeunEkg1JYbOCOhV",
+"2024": "t:1102e108790758"
+},
+"spell|Clairvoyance": {
+"2014": "s:cg50KpBkBdPK6vPL",
+"2024": "t:18823cb4d314cd"
+},
+"spell|Clone": {
+"2014": "s:h830iyqParFleNqR",
+"2024": "t:1b10bb24b3e6dc"
+},
+"spell|Cloudkill": {
+"2014": "s:LkvI11Uue774QBKZ",
+"2024": "t:42d996cc553bc"
+},
+"spell|Color Spray": {
+"2014": "s:LWTUqKkUQdMAmOe0",
+"2024": "t:163e104b7db97b"
+},
+"spell|Command": {
+"2014": "s:arzCrMRgcNiQuh43",
+"2024": "t:1cd191df2d8272"
+},
+"spell|Commune": {
+"2014": "s:d54VDyFulD9xxY7J",
+"2024": "t:19a49eadbfda09"
+},
+"spell|Commune with Nature": {
+"2014": "s:dp6xny4v8PDoIGjh",
+"2024": "t:81b1df686d7cd"
+},
+"spell|Comprehend Languages": {
+"2014": "s:4dSvfvTy2ZIJ3K4k",
+"2024": "t:18aefe26f750ef"
+},
+"spell|Compulsion": {
+"2014": "s:P6f1PPKPd9BCb742",
+"2024": "t:7bb8c15a28eab"
+},
+"spell|Cone of Cold": {
+"2014": "s:RpKjTlYASrfqUPVA",
+"2024": "t:1d8b380ac62e97"
+},
+"spell|Confusion": {
+"2014": "s:9hQXdMSmerkTsHDe",
+"2024": "t:131b124f57b636"
+},
+"spell|Conjure Animals": {
+"2014": "s:1Drt0SHxbEAHxprN",
+"2024": "t:2617581ca1ca1"
+},
+"spell|Conjure Celestial": {
+"2014": "s:XT7nzJmVGgv73uaf",
+"2024": "t:36b7989516cfd"
+},
+"spell|Conjure Elemental": {
+"2014": "s:1LkZvINag7KqBmDR",
+"2024": "t:d397e206ecd32"
+},
+"spell|Conjure Fey": {
+"2014": "s:yN3XZZujhR4aVvPa",
+"2024": "t:13851660cc2a93"
+},
+"spell|Conjure Minor Elementals": {
+"2014": "s:KgEw3sDr39C6g8nY",
+"2024": "t:131c01917cf616"
+},
+"spell|Conjure Woodland Beings": {
+"2014": "s:dEfSELiY1eO3cpX9",
+"2024": "t:864bec9f608c2"
+},
+"spell|Contact Other Plane": {
+"2014": "s:dSTu1MaPhBqPITwM",
+"2024": "t:3442724587b5"
+},
+"spell|Contagion": {
+"2014": "s:CjIq8Ed7bu3vVwT1",
+"2024": "t:8d59a72aa9f81"
+},
+"spell|Contingency": {
+"2014": "s:4smlOvpF5AQHcyg1",
+"2024": "t:18303e5a9fd408"
+},
+"spell|Continual Flame": {
+"2014": "s:MK6gpQMeDFo0cP9f",
+"2024": "t:1084823f6f8fe6"
+},
+"spell|Control Water": {
+"2014": "s:7fFHlBk3UNX8gPKL",
+"2024": "t:17baba00ca91bc"
+},
+"spell|Control Weather": {
+"2014": "s:ZPd73HtKF3At11jh",
+"2024": "t:2ffafccdf8c1c"
+},
+"spell|Counterspell": {
+"2014": "s:Ek45cBpVXvJdv1Qy",
+"2024": "t:15a39a8f4bfb8f"
+},
+"spell|Create Food and Water": {
+"2014": "s:BV0mpbHh29IbbIj5",
+"2024": "t:8a97101e2e899"
+},
+"spell|Create Undead": {
+"2014": "s:E4NXux0RHvME1XgP",
+"2024": "t:97eecb47fffd1"
+},
+"spell|Create or Destroy Water": {
+"2014": "s:a3XtAO5n2GrqiAh5",
+"2024": "t:f37bd12428cae"
+},
+"spell|Creation": {
+"2014": "s:lnaGnxMzpYnbw1uU",
+"2024": "t:e8e0851aaf142"
+},
+"spell|Cure Wounds": {
+"2014": "s:uUWb1wZgtMou0TVP",
+"2024": "t:46ffd8416e742"
+},
+"spell|Dancing Lights": {
+"2014": "s:CAxSzHWizrafT033",
+"2024": "t:124847f42faf5a"
+},
+"spell|Darkness": {
+"2014": "s:S7VbUetIfVT7B6Eq",
+"2024": "t:10a6f1c4804486"
+},
+"spell|Darkvision": {
+"2014": "s:hJ6ZiA3fpoY8v9cp",
+"2024": "t:1e3dde5fbd2c64"
+},
+"spell|Daylight": {
+"2014": "s:BP3GCwa66IAw1yTG",
+"2024": "t:45575b94f348a"
+},
+"spell|Death Ward": {
+"2014": "s:VtCXMdyM6mAdIJZb",
+"2024": "t:c9ebff97fbce8"
+},
+"spell|Delayed Blast Fireball": {
+"2014": "s:AoTTjapz1FsGOIZz",
+"2024": "t:8ba9ba407891a"
+},
+"spell|Demiplane": {
+"2014": "s:xNM9CzQQr2CieM4B",
+"2024": "t:c8dde8a8cd0d"
+},
+"spell|Detect Evil and Good": {
+"2014": "s:Mzh95utKDPIrjiH8",
+"2024": "t:1a72685e0055f8"
+},
+"spell|Detect Magic": {
+"2014": "s:ghXTfe7sgCbgf1Q8",
+"2024": "t:18e947ea3ae0bd"
+},
+"spell|Detect Poison and Disease": {
+"2014": "s:2skfDtglk1mGrb3l",
+"2024": "t:552ccc72508d6"
+},
+"spell|Detect Thoughts": {
+"2014": "s:ppWAAEul0QHtm4er",
+"2024": "t:4cda3eaaf1dab"
+},
+"spell|Dimension Door": {
+"2014": "s:A4RsPuSvB9wFtz1j",
+"2024": "t:17632a0086e66d"
+},
+"spell|Disguise Self": {
+"2014": "s:A3q2gTNqG6fvNGrv",
+"2024": "t:1f317ee0a0d432"
+},
+"spell|Disintegrate": {
+"2014": "s:HBHbOGKNVVprSlwn",
+"2024": "t:e23748e8ad7cb"
+},
+"spell|Dispel Evil and Good": {
+"2014": "s:TkJ8Wtg1L7TZtspm",
+"2024": "t:c23d0242fa5de"
+},
+"spell|Dispel Magic": {
+"2014": "s:15Fa6q1nH27XfbR8",
+"2024": "t:16a2e6bf1b7280"
+},
+"spell|Dissonant Whispers": {
+"2024": "t:15c78f70dae69f"
+},
+"spell|Divination": {
+"2014": "s:XqzXSKNR75ZdYTA9",
+"2024": "t:1911f1a6efe8b"
+},
+"spell|Divine Favor": {
+"2014": "s:8MICCMeOXT3aJUy9",
+"2024": "t:7998be09a3cbe"
+},
+"spell|Divine Smite": {
+"2024": "t:2de4996b1f7cd"
+},
+"spell|Divine Word": {
+"2014": "s:T1vpZLam7LezjToj",
+"2024": "t:185f1e3a805427"
+},
+"spell|Dominate Beast": {
+"2014": "s:LrPvWHBPmiMQQsKB",
+"2024": "t:adc9c285ea1b0"
+},
+"spell|Dominate Monster": {
+"2014": "s:eEpy1ONlXumKS1mp",
+"2024": "t:9c461f0f50bee"
+},
+"spell|Dominate Person": {
+"2014": "s:91Sw6vOIaO7U8DvM",
+"2024": "t:1091609fce2bbc"
+},
+"spell|Dragon's Breath": {
+"2024": "t:193cd1963abcb9"
+},
+"spell|Dream": {
+"2014": "s:kSPRpeIx3w3nihrF",
+"2024": "t:195e94357c8574"
+},
+"spell|Druidcraft": {
+"2014": "s:SbSvZKkJASyk8jKo",
+"2024": "t:2c5fa3c7a988"
+},
+"spell|Earthquake": {
+"2014": "s:x5JNBSyIBBZsjcGT",
+"2024": "t:1fa72c9ad713af"
+},
+"spell|Eldritch Blast": {
+"2014": "s:Z9p1vezIn95jw1Yw",
+"2024": "t:de6377c6d38d"
+},
+"spell|Elementalism": {
+"2024": "t:783fe1b143a50"
+},
+"spell|Enhance Ability": {
+"2014": "s:9eOZDBImVKxbeOyZ",
+"2024": "t:19fc468d926136"
+},
+"spell|Enlarge/Reduce": {
+"2014": "s:WahI41a3goVUg0x1",
+"2024": "t:d129a7decb871"
+},
+"spell|Ensnaring Strike": {
+"2024": "t:7080428bba37"
+},
+"spell|Entangle": {
+"2014": "s:gMrWeG8fMDPRFiVe",
+"2024": "t:17efeae5fcdbc2"
+},
+"spell|Enthrall": {
+"2014": "s:30ZgXtijJVCxQk5N",
+"2024": "t:1ba9e28abd817e"
+},
+"spell|Etherealness": {
+"2014": "s:PQuEgKyCdovOvhqN",
+"2024": "t:58a68b5639f38"
+},
+"spell|Expeditious Retreat": {
+"2014": "s:zPGohqJRir6MyQ3U",
+"2024": "t:270fd44cbdd29"
+},
+"spell|Eyebite": {
+"2014": "s:ZRqu3Xh9FmlBCZGy",
+"2024": "t:ffd4fb421523f"
+},
+"spell|Fabricate": {
+"2014": "s:7Fw7Bf1k3xxDVr5L",
+"2024": "t:7ea41216485ee"
+},
+"spell|Faerie Fire": {
+"2014": "s:nqBDWkVOfcGZt4YU",
+"2024": "t:1945bb5fac4ea9"
+},
+"spell|Faithful Hound": {
+"2014": "s:SAj03P2WBDiWu7zu",
+"2024": "t:ffa3db3a528c6"
+},
+"spell|False Life": {
+"2014": "s:7e3QXF10hLNDEdr6",
+"2024": "t:b1298c4a1c4f"
+},
+"spell|Fear": {
+"2014": "s:XXUDGFELgoskdOD0",
+"2024": "t:6bf41b8a41dd1"
+},
+"spell|Feather Fall": {
+"2014": "s:pub0OWVEB71XQx1n",
+"2024": "t:550f4c3c3b76e"
+},
+"spell|Feeblemind": {
+"2014": "s:hYCrN82dMJFuJODB"
+},
+"spell|Find Familiar": {
+"2014": "s:JGT5bNqu9REL7Fuz",
+"2024": "t:12a445ced22604"
+},
+"spell|Find Steed": {
+"2014": "s:5eh2HFbS13078Y3H",
+"2024": "t:18e253ad00b66c"
+},
+"spell|Find Traps": {
+"2014": "s:KrM3oHVv13RAALrS",
+"2024": "t:1a44304ae72824"
+},
+"spell|Find the Path": {
+"2014": "s:cYI4RNNjI5GAmLhy",
+"2024": "t:97e5cc0e7107b"
+},
+"spell|Finger of Death": {
+"2014": "s:HPvZm8YJO91k6Qdg",
+"2024": "t:11b8ef35dfdef1"
+},
+"spell|Fire Bolt": {
+"2014": "s:EOmsUcFQJTfG2oio",
+"2024": "t:d8d1b1ed6be6"
+},
+"spell|Fire Shield": {
+"2014": "s:avD5XUtkBPQQR97c",
+"2024": "t:1cd39e252ef26a"
+},
+"spell|Fire Storm": {
+"2014": "s:J3uILDYS7MiOfmTJ",
+"2024": "t:42f9d2b813ab2"
+},
+"spell|Fireball": {
+"2014": "s:ztgcdrWPshKRpFd0",
+"2024": "t:131f47b4f8fb13"
+},
+"spell|Flame Blade": {
+"2014": "s:Advtckpz1B733bu9",
+"2024": "t:79344f756ba52"
+},
+"spell|Flame Strike": {
+"2014": "s:5e1xTohkzqFqbYH4",
+"2024": "t:13771296b033cf"
+},
+"spell|Flaming Sphere": {
+"2014": "s:FjYE214HTERCRZNm",
+"2024": "t:a1697c87b2ebe"
+},
+"spell|Flesh to Stone": {
+"2014": "s:kozNy29b0X6exFhY",
+"2024": "t:18b3523fb8bfc2"
+},
+"spell|Floating Disk": {
+"2014": "s:bnjXlk13ZRJuf5d0",
+"2024": "t:cdd2d3672dfb8"
+},
+"spell|Fly": {
+"2014": "s:yfbK8gZqESlaoY5t",
+"2024": "t:1e508b3df6eb0f"
+},
+"spell|Fog Cloud": {
+"2014": "s:IBJmWjzbQGu7M4UX",
+"2024": "t:7d097f5efd873"
+},
+"spell|Forbiddance": {
+"2014": "s:64D1gNZ4hx7SWG2x",
+"2024": "t:cec510689b7d4"
+},
+"spell|Forcecage": {
+"2014": "s:Y7uWUO4yqUN0JKl0",
+"2024": "t:89b3978ce6c57"
+},
+"spell|Foresight": {
+"2014": "s:6HEEhLdJz32TL4Js",
+"2024": "t:14cf41dde3d53b"
+},
+"spell|Freedom of Movement": {
+"2014": "s:da0a1t2FqaTjRZGT",
+"2024": "t:120f3ee033ce97"
+},
+"spell|Freezing Sphere": {
+"2014": "s:MImfWCzEPRMYD3Xp",
+"2024": "t:13abb8abc9db00"
+},
+"spell|Gaseous Form": {
+"2014": "s:2IWiZAJtOGDoKjiz",
+"2024": "t:614235ab5d738"
+},
+"spell|Gate": {
+"2014": "s:XbwGq5kDJNvAxNXV",
+"2024": "t:6af9e27f18e11"
+},
+"spell|Geas": {
+"2014": "s:JQyigMNPiDnGI18b",
+"2024": "t:d77a842f6629"
+},
+"spell|Gentle Repose": {
+"2014": "s:n4JDcFKe5ikzYmAc",
+"2024": "t:1eb8d2ceec8557"
+},
+"spell|Giant Insect": {
+"2014": "s:czXrVRx6XYRWsHAi",
+"2024": "t:1294c217dc7643"
+},
+"spell|Glibness": {
+"2014": "s:1RzxKZzkQOoioxPj",
+"2024": "t:868caa85d9961"
+},
+"spell|Globe of Invulnerability": {
+"2014": "s:WmQpxfjZwF3MGUby",
+"2024": "t:1aa8fac0396e57"
+},
+"spell|Glyph of Warding": {
+"2014": "s:pB7XVYwdGNcUG935",
+"2024": "t:15f38aed55e530"
+},
+"spell|Goodberry": {
+"2014": "s:Qf6CAZkc7ms4ZY3e",
+"2024": "t:15c1742c34fcc3"
+},
+"spell|Grease": {
+"2014": "s:etgcR9wqmrhyZ0tx",
+"2024": "t:e4804104eb4fc"
+},
+"spell|Greater Invisibility": {
+"2014": "s:tEpDmYZNGc9f5OhJ",
+"2024": "t:426a4046486e2"
+},
+"spell|Greater Restoration": {
+"2014": "s:WzvJ7G3cqvIubsLk",
+"2024": "t:453c3a9761bb2"
+},
+"spell|Guardian of Faith": {
+"2014": "s:TgHsuhNasPbhu8MO",
+"2024": "t:1561da5ff905ad"
+},
+"spell|Guards and Wards": {
+"2014": "s:yw0tYQkOMCgKZ8Ur",
+"2024": "t:1b5a8687594402"
+},
+"spell|Guidance": {
+"2014": "s:P7mF2MxSuVJwHRRY",
+"2024": "t:1a7401c7a0572a"
+},
+"spell|Guiding Bolt": {
+"2014": "s:7buEm5KhI5lP8m1z",
+"2024": "t:126b3940992177"
+},
+"spell|Gust of Wind": {
+"2014": "s:FSMy6VAjDnXY9vWz",
+"2024": "t:12ec8fee4e211e"
+},
+"spell|Hallow": {
+"2014": "s:SLxA9QhrggTz0taU",
+"2024": "t:1ca3b388fb2a09"
+},
+"spell|Hallucinatory Terrain": {
+"2014": "s:sTIkQK7KuQNOyY0C",
+"2024": "t:18684ae4ae134e"
+},
+"spell|Harm": {
+"2014": "s:tMH6Ivn4GmE1naMj",
+"2024": "t:1b20aafb3fb3ab"
+},
+"spell|Haste": {
+"2014": "s:Szvk5FEVQW3uhJi5",
+"2024": "t:1d3dd36244b621"
+},
+"spell|Heal": {
+"2014": "s:qcYitWoSMTnKkzM1",
+"2024": "t:7d469186d56"
+},
+"spell|Healing Word": {
+"2014": "s:o8Dh7fblk1d16tnO",
+"2024": "t:97f333ec2d6f6"
+},
+"spell|Heat Metal": {
+"2014": "s:2yHXEcrRbadZDr5M",
+"2024": "t:1c929e196147eb"
+},
+"spell|Hellish Rebuke": {
+"2014": "s:22dPoeXfaaAv4K3h",
+"2024": "t:385d5cea34981"
+},
+"spell|Heroes' Feast": {
+"2014": "s:mgFqi0ev8f7Ut19y",
+"2024": "t:d17033dfdc0c6"
+},
+"spell|Heroism": {
+"2014": "s:ge3Saet9zPTDyaoL",
+"2024": "t:a9fd17b44f3e5"
+},
+"spell|Hex": {
+"2024": "t:17549a7783dca1"
+},
+"spell|Hideous Laughter": {
+"2014": "s:BQk5Row4NymMnUQl",
+"2024": "t:fd2056b7f2e1"
+},
+"spell|Hold Monster": {
+"2014": "s:l9Ju5KE7bbn3WpTm",
+"2024": "t:32d960aecbeca"
+},
+"spell|Hold Person": {
+"2014": "s:3Lo9boi7P2ro6QV4",
+"2024": "t:15bf162dc378db"
+},
+"spell|Holy Aura": {
+"2014": "s:j8S49Rea8b1640Zi",
+"2024": "t:357ade8b5f1fe"
+},
+"spell|Hunter's Mark": {
+"2014": "s:0xmXiPiuYws1OGcX",
+"2024": "t:11e1e575f2360d"
+},
+"spell|Hypnotic Pattern": {
+"2014": "s:6g3WLOZ2u0EbaLAd",
+"2024": "t:551275a3c37e4"
+},
+"spell|Ice Knife": {
+"2024": "t:194fce2905f89"
+},
+"spell|Ice Storm": {
+"2014": "s:WN2LWEljYU6QqnRH",
+"2024": "t:142b87bd6e06f7"
+},
+"spell|Identify": {
+"2014": "s:3OZnNhunvRtPOQmH",
+"2024": "t:1bdd2e115f058f"
+},
+"spell|Illusory Script": {
+"2014": "s:82jM6qD9axLJsTrH",
+"2024": "t:3e17693f7731"
+},
+"spell|Imprisonment": {
+"2014": "s:ZVnL9L8v1KC9TBF4",
+"2024": "t:11a6ec12f57b0"
+},
+"spell|Incendiary Cloud": {
+"2014": "s:pV04y1iXoWiom6bp",
+"2024": "t:46f4101626dce"
+},
+"spell|Inflict Wounds": {
+"2014": "s:ksaaTxIbKx2sJfia",
+"2024": "t:a519f641ea592"
+},
+"spell|Insect Plague": {
+"2014": "s:OVikYmSdHliAG2YD",
+"2024": "t:10450ff6021b33"
+},
+"spell|Instant Summons": {
+"2014": "s:SgrEKiC6dAtvy6Pz",
+"2024": "t:122ae060cc7a38"
+},
+"spell|Invisibility": {
+"2014": "s:1N8dDMMgZ1h1YJ3B",
+"2024": "t:a91ea7fdbe2a3"
+},
+"spell|Irresistible Dance": {
+"2014": "s:TfRzwEgBHHkCc6Ql",
+"2024": "t:b03dfeb18ce2"
+},
+"spell|Jump": {
+"2014": "s:ZrTc23tToJ0JpH2h",
+"2024": "t:19ef546e2a9775"
+},
+"spell|Knock": {
+"2014": "s:1nhIxh0DsJsntCfj",
+"2024": "t:1f0aa50b45a502"
+},
+"spell|Legend Lore": {
+"2014": "s:W4Qx5z0id6da0vqg",
+"2024": "t:2af395ce3062c"
+},
+"spell|Lesser Restoration": {
+"2014": "s:F0GsG0SJzsIOacwV",
+"2024": "t:1dba330240d550"
+},
+"spell|Levitate": {
+"2014": "s:MRxldJd6C4bsBo3O",
+"2024": "t:27fb0d9fa474a"
+},
+"spell|Light": {
+"2014": "s:Bnn9Nzajixvow9xi",
+"2024": "t:1ddc7beb0adfc3"
+},
+"spell|Lightning Bolt": {
+"2014": "s:IyikgTEOTv701jgQ",
+"2024": "t:b9eb3a94e44cf"
+},
+"spell|Locate Animals or Plants": {
+"2014": "s:Iv2qqSAT7OkXKPFx",
+"2024": "t:18138ecc78d74e"
+},
+"spell|Locate Creature": {
+"2014": "s:gXtzz9t1DTzJeLr4",
+"2024": "t:1f132a67e1f6f6"
+},
+"spell|Locate Object": {
+"2014": "s:SleYkHovQ8NagmeV",
+"2024": "t:134f793d6f42c3"
+},
+"spell|Longstrider": {
+"2014": "s:B0pnIcc52O6G8hi8",
+"2024": "t:86ed875c5de63"
+},
+"spell|Mage Armor": {
+"2014": "s:CKZTpZlxj7hjjo2H",
+"2024": "t:3207496c16d62"
+},
+"spell|Mage Hand": {
+"2014": "s:Utk1OQRwYkMkFRD3",
+"2024": "t:1ebe2578f0b5a3"
+},
+"spell|Magic Circle": {
+"2014": "s:y8A4HfTwd93ypdEz",
+"2024": "t:1e509d8794a65e"
+},
+"spell|Magic Jar": {
+"2014": "s:ej6wyY4G1gOcb1U6",
+"2024": "t:114c5131980eff"
+},
+"spell|Magic Missile": {
+"2014": "s:41JIhpDyM9Anm7cs",
+"2024": "t:12d8feb0ee2afc"
+},
+"spell|Magic Mouth": {
+"2014": "s:7v06rdmUakoTk1LQ",
+"2024": "t:173e7c2010a1d0"
+},
+"spell|Magic Weapon": {
+"2014": "s:Sgjrf8qqv97CCWM4",
+"2024": "t:1658a1a8d1c5bf"
+},
+"spell|Magnificent Mansion": {
+"2014": "s:pn4SnsFDvYDiE6rC",
+"2024": "t:9806a0621a172"
+},
+"spell|Major Image": {
+"2014": "s:nslx2nT3p4lNkmdp",
+"2024": "t:1d1d2d7a2af8e7"
+},
+"spell|Mass Cure Wounds": {
+"2014": "s:Pyzmm8R7rVsNAPsd",
+"2024": "t:1bed48b7b73b4f"
+},
+"spell|Mass Heal": {
+"2014": "s:Y6oItIuhOJZ0i0FC",
+"2024": "t:13e9bfef52f97e"
+},
+"spell|Mass Healing Word": {
+"2014": "s:34ddoYIrnOZ2GFYi",
+"2024": "t:15b507828cdf4"
+},
+"spell|Mass Suggestion": {
+"2014": "s:5OGFdJw35QXp6mh6",
+"2024": "t:104145d9e5df27"
+},
+"spell|Maze": {
+"2014": "s:clwv2PWOcT822hlr",
+"2024": "t:96debb567ca83"
+},
+"spell|Meld into Stone": {
+"2014": "s:64uo4fHriHLjRUrX",
+"2024": "t:f8cc7e0dbf173"
+},
+"spell|Mending": {
+"2014": "s:kjmjY0zlE6IEiQVL",
+"2024": "t:18eccf7bb99f94"
+},
+"spell|Message": {
+"2014": "s:icZokbgV1jIMpNCv",
+"2024": "t:35bf707421f02"
+},
+"spell|Meteor Swarm": {
+"2014": "s:mF52ldF79Cr7wfQo",
+"2024": "t:1936ad8368d135"
+},
+"spell|Mind Blank": {
+"2014": "s:bllEWfm9xfEKynhv",
+"2024": "t:43ed3fe0e6fc3"
+},
+"spell|Mind Spike": {
+"2024": "t:9840a15507443"
+},
+"spell|Minor Illusion": {
+"2014": "s:oIzA2MEHwxhtQneU",
+"2024": "t:1c703f649e8be2"
+},
+"spell|Mirage Arcane": {
+"2014": "s:f38w5rd9SgdmWc6F",
+"2024": "t:2ddec65bc07bd"
+},
+"spell|Mirror Image": {
+"2014": "s:X4c8xCkmF8U9HUMz",
+"2024": "t:1abc7cb38f0004"
+},
+"spell|Mislead": {
+"2014": "s:MBMaQLwoy05qzMJ3",
+"2024": "t:88dbfdacec127"
+},
+"spell|Misty Step": {
+"2014": "s:wqfAVANuQonNBgnL",
+"2024": "t:17834a77dc2b60"
+},
+"spell|Modify Memory": {
+"2014": "s:r3243JU4AyQJyfX4",
+"2024": "t:1bdf5ec1252dd1"
+},
+"spell|Moonbeam": {
+"2014": "s:bV3yun6MIuFj71Er",
+"2024": "t:25c598b484e13"
+},
+"spell|Move Earth": {
+"2014": "s:yI0XWIgI0IGGsR3R",
+"2024": "t:6368e327a5153"
+},
+"spell|Nondetection": {
+"2014": "s:aU62xVUBYkAQWIHv",
+"2024": "t:1f3d1672ec57b2"
+},
+"spell|Pass without Trace": {
+"2014": "s:pRMvmknwLf2tdMTj",
+"2024": "t:17512e4d565d78"
+},
+"spell|Passwall": {
+"2014": "s:d9MwcXi7Il3HROXd",
+"2024": "t:1a6145ef6197fa"
+},
+"spell|Phantasmal Force": {
+"2024": "t:f7afeac31c08b"
+},
+"spell|Phantasmal Killer": {
+"2014": "s:BYNvBJzHcF5VJhXw",
+"2024": "t:193e89467015fc"
+},
+"spell|Phantom Steed": {
+"2014": "s:wpx42mtoZ5BmXRs1",
+"2024": "t:b450e2c10a6ee"
+},
+"spell|Planar Ally": {
+"2014": "s:fkREcytuZ8sngWtC",
+"2024": "t:10d92d0eb1276d"
+},
+"spell|Planar Binding": {
+"2014": "s:42O2aNBW7vK90gTL",
+"2024": "t:ad26a78729e49"
+},
+"spell|Plane Shift": {
+"2014": "s:J6Jpw5XzB5aTeqnz",
+"2024": "t:3b4b573f8cc9a"
+},
+"spell|Plant Growth": {
+"2014": "s:YWtwzp6ZnQJMEmVW",
+"2024": "t:c0f01a13bc30d"
+},
+"spell|Poison Spray": {
+"2014": "s:g2u9PYfqWQAyg9OI",
+"2024": "t:13ad32aa614971"
+},
+"spell|Polymorph": {
+"2014": "s:04nMsTWkIFvkbXlY",
+"2024": "t:a72b39424ef3c"
+},
+"spell|Power Word Heal": {
+"2024": "t:4ed7e0ead97d7"
+},
+"spell|Power Word Kill": {
+"2014": "s:dmvaMLFWFtv0qx0S",
+"2024": "t:684e425d10b99"
+},
+"spell|Power Word Stun": {
+"2014": "s:35j2QIMmIk6aEdxj",
+"2024": "t:b696f0e76c5ce"
+},
+"spell|Prayer of Healing": {
+"2014": "s:MOEmz9N0j0QPkKEE",
+"2024": "t:1aab37a7ebc777"
+},
+"spell|Prestidigitation": {
+"2014": "s:udsLtG0BugXHR2JQ",
+"2024": "t:d6059959eaa1e"
+},
+"spell|Prismatic Spray": {
+"2014": "s:eGMhwmuleAM46C6L",
+"2024": "t:1f1e95f862e5a9"
+},
+"spell|Prismatic Wall": {
+"2014": "s:jmfu8zj4zjjzUbeh",
+"2024": "t:4dfdbae8d7924"
+},
+"spell|Private Sanctum": {
+"2014": "s:NJgxf7pmSsBArIG7",
+"2024": "t:e087b98489f4a"
+},
+"spell|Produce Flame": {
+"2014": "s:eCPQuQkIabFKTl9u",
+"2024": "t:a3b454450a0eb"
+},
+"spell|Programmed Illusion": {
+"2014": "s:bA2sk9eMKBeY7EPD",
+"2024": "t:17d6a43a8c0cc8"
+},
+"spell|Project Image": {
+"2014": "s:ePhRKHXRE7l1sEoQ",
+"2024": "t:17ff2cae6e2d2f"
+},
+"spell|Protection from Energy": {
+"2014": "s:j8NtLXOOJ3GAKF8I",
+"2024": "t:1fa60a0f7621d0"
+},
+"spell|Protection from Evil and Good": {
+"2014": "s:xmDBqZhRVrtLP8h2",
+"2024": "t:19c190f8bfbf0d"
+},
+"spell|Protection from Poison": {
+"2014": "s:MAxM77CDUu8dgIRQ",
+"2024": "t:3cfaf00eb6e82"
+},
+"spell|Purify Food and Drink": {
+"2014": "s:Kn7K5PtYUJAKZTTp",
+"2024": "t:f1aab9cfa8827"
+},
+"spell|Raise Dead": {
+"2014": "s:AGFMPAmuzwWO6Dfz",
+"2024": "t:16060844eec03"
+},
+"spell|Ray of Enfeeblement": {
+"2014": "s:ODhLKBxLnvvLOnw1",
+"2024": "t:19169453b7f951"
+},
+"spell|Ray of Frost": {
+"2014": "s:ctW81uiX56xZR2c5",
+"2024": "t:697904ccbc535"
+},
+"spell|Ray of Sickness": {
+"2024": "t:95d59e022252c"
+},
+"spell|Regenerate": {
+"2014": "s:9kGrFXnLiRg3Xnbo",
+"2024": "t:c6bca275bb2ba"
+},
+"spell|Reincarnate": {
+"2014": "s:zMEo5DKK8uxsuWnq",
+"2024": "t:1504725084ae06"
+},
+"spell|Remove Curse": {
+"2014": "s:XZhdgVK3cLoxNCQl",
+"2024": "t:12b0bd90054a40"
+},
+"spell|Resilient Sphere": {
+"2014": "s:1ADstb0Xec6HHRcU",
+"2024": "t:1f4c605e94aeae"
+},
+"spell|Resistance": {
+"2014": "s:dl8YwvMboBqX2OC4",
+"2024": "t:69e3eeb834e59"
+},
+"spell|Resurrection": {
+"2014": "s:jhhT9PsHy5A7EojO",
+"2024": "t:13ff754978fc94"
+},
+"spell|Reverse Gravity": {
+"2014": "s:ERCv7yuRkQ0YjGx6",
+"2024": "t:1ea42d4ba045ae"
+},
+"spell|Revivify": {
+"2014": "s:LmRHHMtplpxr9fX6",
+"2024": "t:11d91b32f4fff8"
+},
+"spell|Rope Trick": {
+"2014": "s:ap4dmtshjEbwU3Ts",
+"2024": "t:1677397df82da7"
+},
+"spell|Sacred Flame": {
+"2014": "s:n9pJzTDsAwQxJVRl",
+"2024": "t:1f10620c21ca23"
+},
+"spell|Sanctuary": {
+"2014": "s:gvdA9nPuWLck4tBl",
+"2024": "t:1b2ddd97381512"
+},
+"spell|Scorching Ray": {
+"2014": "s:7u2obDvuvtZBkTfq",
+"2024": "t:1b323a2f7c518b"
+},
+"spell|Scrying": {
+"2014": "s:fVbCxFRaORalHB20",
+"2024": "t:19f4c4ba7f86e0"
+},
+"spell|Searing Smite": {
+"2024": "t:1bd87e1d9ea1bf"
+},
+"spell|Secret Chest": {
+"2014": "s:8sgwRh8NUNkn9Vi0",
+"2024": "t:3878362517bb3"
+},
+"spell|See Invisibility": {
+"2014": "s:DQzlB5Y3k791W5bH",
+"2024": "t:12da69fbee9122"
+},
+"spell|Seeming": {
+"2014": "s:mbFw57uyfLkyiw5k",
+"2024": "t:16e222b90122a2"
+},
+"spell|Sending": {
+"2014": "s:GtGjNjPBgUHxGYAD",
+"2024": "t:2e8b5620c691c"
+},
+"spell|Sequester": {
+"2014": "s:wvLbtemkH8gyBpdc",
+"2024": "t:187667762fa053"
+},
+"spell|Shapechange": {
+"2014": "s:N2UEFq8X5LRsLcOZ",
+"2024": "t:1e1f6d28dbe83f"
+},
+"spell|Shatter": {
+"2014": "s:wJKpSvSTbSkTjqyb",
+"2024": "t:ee1f3003855c5"
+},
+"spell|Shield": {
+"2014": "s:z1mx84ONwkXKUZd7",
+"2024": "t:52ae6cd819c89"
+},
+"spell|Shield of Faith": {
+"2014": "s:jZ6JNykRtdQ90MOo",
+"2024": "t:19f06f2b28f2a4"
+},
+"spell|Shillelagh": {
+"2014": "s:VzgFzcmocr1X1cp4",
+"2024": "t:157f89ba406899"
+},
+"spell|Shining Smite": {
+"2024": "t:c37c5c57da3b"
+},
+"spell|Shocking Grasp": {
+"2014": "s:XvbiNhNqXXIFisIy",
+"2024": "t:1f4863eecad907"
+},
+"spell|Silence": {
+"2014": "s:5VhqFROQYjr1P9lp",
+"2024": "t:15f757efa7655b"
+},
+"spell|Silent Image": {
+"2014": "s:BrBZdCCrJRIVg7YX",
+"2024": "t:1e44ac0f41b1ff"
+},
+"spell|Simulacrum": {
+"2014": "s:jccbeBIfLrqEZnDP",
+"2024": "t:10095cc41a22a6"
+},
+"spell|Sleep": {
+"2014": "s:KhwiSi9fwVfUPtku",
+"2024": "t:16237e4b97f345"
+},
+"spell|Sleet Storm": {
+"2014": "s:dhqBY4TvVjxVmOZd",
+"2024": "t:c1d471d88ae3d"
+},
+"spell|Slow": {
+"2014": "s:yqUDoxk4x0NWG5Bz",
+"2024": "t:16333b4db0020e"
+},
+"spell|Sorcerous Burst": {
+"2024": "t:97a761ac95044"
+},
+"spell|Spare the Dying": {
+"2014": "s:8zT7njvqbpXs4Cel",
+"2024": "t:1a01d7c7e6c449"
+},
+"spell|Speak with Animals": {
+"2014": "s:aL1F8fvYLtNzUbKu",
+"2024": "t:16f269405da515"
+},
+"spell|Speak with Dead": {
+"2014": "s:I2LUSF5ogc7Bj62e",
+"2024": "t:11169376ee183d"
+},
+"spell|Speak with Plants": {
+"2014": "s:2VXGS206tuChoeXy",
+"2024": "t:16f24ea9d6f904"
+},
+"spell|Spider Climb": {
+"2014": "s:KJRVzeMQXPj8Gtyx",
+"2024": "t:535208a2bb5d3"
+},
+"spell|Spike Growth": {
+"2014": "s:9gYGkrL6qFTsE6fw",
+"2024": "t:930b26673f068"
+},
+"spell|Spirit Guardians": {
+"2014": "s:uCud2s4TjMfjiXUb",
+"2024": "t:1cce2a5ae85da6"
+},
+"spell|Spiritual Weapon": {
+"2014": "s:JbxsYXxSOTZbf9I0",
+"2024": "t:17725153124dd"
+},
+"spell|Starry Wisp": {
+"2024": "t:b763367a69f3d"
+},
+"spell|Stinking Cloud": {
+"2014": "s:TwlD4PLcltv7Xh7j",
+"2024": "t:dd4ee2a54eaca"
+},
+"spell|Stone Shape": {
+"2014": "s:QvGcdRUSNRKEQJlK",
+"2024": "t:2cbe18cca525f"
+},
+"spell|Stoneskin": {
+"2014": "s:ReMbjfeOKoSj3O79",
+"2024": "t:1f2956aeb6bff6"
+},
+"spell|Storm of Vengeance": {
+"2014": "s:7KjExw0kmuqERa7C",
+"2024": "t:1f9359764c889a"
+},
+"spell|Suggestion": {
+"2014": "s:zMAWdyc8UVb37BK4",
+"2024": "t:7a78787e39c0e"
+},
+"spell|Summon Dragon": {
+"2024": "t:178bf9d4d623fb"
+},
+"spell|Sunbeam": {
+"2014": "s:2RC0EyvBLPH88PZF",
+"2024": "t:bd9da95dfe1fe"
+},
+"spell|Sunburst": {
+"2014": "s:hzK7FQya0BDjSmLE",
+"2024": "t:1f4e0e2e1ccddc"
+},
+"spell|Symbol": {
+"2014": "s:B2kbmgbA2WQR00kx",
+"2024": "t:cb18abd1af20a"
+},
+"spell|Telekinesis": {
+"2014": "s:HQfd7jJyULIoGxrZ",
+"2024": "t:dd77807b824f9"
+},
+"spell|Telepathic Bond": {
+"2014": "s:uAwtVZkiSTyP6ORB",
+"2024": "t:16c9b54b87c817"
+},
+"spell|Teleport": {
+"2014": "s:L4J89JXqbKs6puEV",
+"2024": "t:9090666871ef"
+},
+"spell|Teleportation Circle": {
+"2014": "s:8aWtP5hcrmcEesBW",
+"2024": "t:1d4a29eaf3acd6"
+},
+"spell|Thaumaturgy": {
+"2014": "s:MUO1uYN7JR1hm4dR",
+"2024": "t:60826183934ca"
+},
+"spell|Thunderwave": {
+"2014": "s:WTbOQBsarsL1LuXJ",
+"2024": "t:9326aad6ec3be"
+},
+"spell|Time Stop": {
+"2014": "s:JYuRBwxpoFhXduvD",
+"2024": "t:c0658f0eb51c1"
+},
+"spell|Tiny Hut": {
+"2014": "s:NXWWWgHtWb7Nv21F",
+"2024": "t:11c2a04518be10"
+},
+"spell|Tongues": {
+"2014": "s:gopnZvS0c2jD5FP8",
+"2024": "t:3798e513a5656"
+},
+"spell|Transport via Plants": {
+"2014": "s:s7nXgot5gGZVcMrv",
+"2024": "t:bbd619310538d"
+},
+"spell|Tree Stride": {
+"2014": "s:DUBgwHPakcLDkB6W",
+"2024": "t:3f6d191e0c6c1"
+},
+"spell|True Polymorph": {
+"2014": "s:QbQZKoXOgHWN06aa",
+"2024": "t:161d54a0ac58ca"
+},
+"spell|True Resurrection": {
+"2014": "s:qLeEXZDbW5y4bmLY",
+"2024": "t:a9907f759e068"
+},
+"spell|True Seeing": {
+"2014": "s:XzkJpE6XpZfKjODD",
+"2024": "t:1386b25f074e6b"
+},
+"spell|True Strike": {
+"2014": "s:mGGlcLdggHwcL7MG",
+"2024": "t:47d4b2bcdeea8"
+},
+"spell|Tsunami": {
+"2024": "t:2ec51a370caf2"
+},
+"spell|Unseen Servant": {
+"2014": "s:ccduLIvutyNqvkgv",
+"2024": "t:18aa770c3bd4db"
+},
+"spell|Vampiric Touch": {
+"2014": "s:UfHQhA54M4323gVO",
+"2024": "t:15a726be37c524"
+},
+"spell|Vicious Mockery": {
+"2014": "s:cdrYKaFi98YWaBMw",
+"2024": "t:15390b663a0082"
+},
+"spell|Vitriolic Sphere": {
+"2024": "t:1a50e9ed39385c"
+},
+"spell|Wall of Fire": {
+"2014": "s:X3DrXgxjwI2dvkD6",
+"2024": "t:5c3220e0f4754"
+},
+"spell|Wall of Force": {
+"2014": "s:o9ZCvuD2B1OTcubb",
+"2024": "t:3b07ba33c72e0"
+},
+"spell|Wall of Ice": {
+"2014": "s:fzZnVKLmBMo2f5up",
+"2024": "t:158a02a2ea5aed"
+},
+"spell|Wall of Stone": {
+"2014": "s:NmoRmM1mhuM3pqnY",
+"2024": "t:7dff76dc1a66d"
+},
+"spell|Wall of Thorns": {
+"2014": "s:AQsBc94ES7W7s7iG",
+"2024": "t:19c80d63d286e"
+},
+"spell|Warding Bond": {
+"2014": "s:JVhKeanAXZH62DrF",
+"2024": "t:51d67d57d0eef"
+},
+"spell|Water Breathing": {
+"2014": "s:13uVuBQP6VaiSPvC",
+"2024": "t:1d5b5c9ffb62fc"
+},
+"spell|Water Walk": {
+"2014": "s:YBda6nLKjxdT1LbS",
+"2024": "t:8f7fc28d86907"
+},
+"spell|Web": {
+"2014": "s:UJJu9c2UvCzVljiP",
+"2024": "t:c21ac432a4ad9"
+},
+"spell|Weird": {
+"2014": "s:Wl2vtJ4hCt2tpWfR",
+"2024": "t:1c09d34529cee6"
+},
+"spell|Wind Walk": {
+"2014": "s:8PJAsHmbu6UgDHC0",
+"2024": "t:10ffdb97b841ee"
+},
+"spell|Wind Wall": {
+"2014": "s:ew6GA8dJy2spQmFW",
+"2024": "t:4c9c7cafbe661"
+},
+"spell|Wish": {
+"2014": "s:3okM6Gn63zzEULkz",
+"2024": "t:59b1efe8d23ea"
+},
+"spell|Word of Recall": {
+"2014": "s:76C0FdcxlU8F9Rl2",
+"2024": "t:542a4e4580438"
+},
+"spell|Zone of Truth": {
+"2014": "s:CylBa7jR8DSbo8Z3",
+"2024": "t:322180d764ea5"
+},
+"subclass|Champion": {
+"2014": "t:e797a191cbc51",
+"2024": "t:70b1462d65ad2"
+},
+"subclass|Circle of the Land": {
+"2014": "t:1733547c64966e",
+"2024": "t:1eedc43e2fe015"
+},
+"subclass|College of Lore": {
+"2014": "t:668b5a6d4ff7f",
+"2024": "t:14d9c5038f5674"
+},
+"subclass|Draconic Bloodline": {
+"2014": "t:12b0d9075349ed"
+},
+"subclass|Draconic Sorcery": {
+"2024": "t:1c950dee304bc9"
+},
+"subclass|Evoker": {
+"2024": "t:11264c9b690a7f"
+},
+"subclass|Fiend Patron": {
+"2024": "t:1b30f9ea51d262"
+},
+"subclass|Hunter": {
+"2014": "t:61f6382dceb86",
+"2024": "t:4f1d3b6ff66b3"
+},
+"subclass|Life Domain": {
+"2014": "t:81c0fb346b0a4",
+"2024": "t:3c2e87d171bf8"
+},
+"subclass|Oath of Devotion": {
+"2014": "t:1f8ef01eb79e10",
+"2024": "t:55e288078e1f7"
+},
+"subclass|Path of the Berserker": {
+"2014": "t:77afeca1e43e4",
+"2024": "t:1b96343e94959a"
+},
+"subclass|School of Evocation": {
+"2014": "t:14c2cdda1b51d3"
+},
+"subclass|The Fiend": {
+"2014": "t:19cb8d4ec75ecc"
+},
+"subclass|Thief": {
+"2014": "t:655273e969727",
+"2024": "t:6cc80f3e1756d"
+},
+"subclass|Warrior of the Open Hand": {
+"2024": "t:b174dc39b80f8"
+},
+"subclass|Way of the Open Hand": {
+"2014": "t:17b972fe575176"
+},
+"tool|Alchemist's Supplies": {
+"2014": "t:291ea5ff3d717",
+"2024": "t:1948ebfc208428"
+},
+"tool|Bagpipes": {
+"2014": "t:5341e93f8caed",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Brewer's Supplies": {
+"2014": "t:2e4142e1a885c",
+"2024": "t:112fe1f4c18214"
+},
+"tool|Calligrapher's Supplies": {
+"2014": "t:149b7953b87b0f",
+"2024": "t:bd42a7ff9c344"
+},
+"tool|Carpenter's Tools": {
+"2014": "t:1c0eef51d511d6",
+"2024": "t:1eed30cbb0980f"
+},
+"tool|Cartographer's Tools": {
+"2014": "t:5970a1fe05aab",
+"2024": "t:70e0bd44c5477"
+},
+"tool|Chess Set": {
+"2014": "t:111f514fabd679"
+},
+"tool|Cobbler's Tools": {
+"2014": "t:5532d7e08b71e",
+"2024": "t:387599d1fcd29"
+},
+"tool|Cook's Utensils": {
+"2014": "t:13feff6ef0255d",
+"2024": "t:1c93d2567c65e2"
+},
+"tool|Dice": {
+"2024": "t:1d86e035c300a9"
+},
+"tool|Dice Set": {
+"2014": "t:13563b7c606c40"
+},
+"tool|Disguise Kit": {
+"2014": "t:78c996c401db7",
+"2024": "t:2c3f41d31e221"
+},
+"tool|Dragonchess": {
+"2024": "t:1d86e035c300a9"
+},
+"tool|Drum": {
+"2014": "t:1c2254fd212eeb",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Dulcimer": {
+"2014": "t:a8ec2d5699b11",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Flute": {
+"2014": "t:45ea551abb0ad",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Forgery Kit": {
+"2014": "t:19ce379d331777",
+"2024": "t:15e623edda2e2"
+},
+"tool|Glassblower's Tools": {
+"2014": "t:1bd4c96d8f7fb6",
+"2024": "t:ac9110f123987"
+},
+"tool|Herbalism Kit": {
+"2014": "t:6a5a14f2dcb5",
+"2024": "t:a854af022b5e6"
+},
+"tool|Horn": {
+"2014": "t:db90131e8b083",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Jeweler's Tools": {
+"2014": "t:1a31dc0e72b0dc",
+"2024": "t:1f8f003bdecf"
+},
+"tool|Leatherworker's Tools": {
+"2014": "t:c76bf28cba0ce",
+"2024": "t:2595878f6547f"
+},
+"tool|Lute": {
+"2014": "t:144d7741d606c4",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Lyre": {
+"2014": "t:d68147e095e62",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Mason's Tools": {
+"2014": "t:5f88b3396e318",
+"2024": "t:1fbd477b21416e"
+},
+"tool|Navigator's Tools": {
+"2014": "t:12e8b20938c124",
+"2024": "t:1c588d8a684a47"
+},
+"tool|Painter's Supplies": {
+"2014": "t:31dba3937d992",
+"2024": "t:2844220c98482"
+},
+"tool|Pan Flute": {
+"2014": "t:a79ce3a3a7404",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Playing Cards": {
+"2024": "t:1d86e035c300a9"
+},
+"tool|Playing Cards Set": {
+"2014": "t:160768ddd5b9f7"
+},
+"tool|Poisoner's Kit": {
+"2014": "t:ae73406c2cabd",
+"2024": "t:4af27b1e469ee"
+},
+"tool|Potter's Tools": {
+"2014": "t:781916d8cfff2",
+"2024": "t:1223300e591eb3"
+},
+"tool|Shawm": {
+"2014": "t:aa11f36045a30",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Smith's Tools": {
+"2014": "t:183ac73b9e1d5b",
+"2024": "t:b0e7791f0fda7"
+},
+"tool|Thieves' Tools": {
+"2014": "t:157c5b8dd5b4d0",
+"2024": "t:8fb1a31e46041"
+},
+"tool|Three-dragon ante": {
+"2024": "t:1d86e035c300a9"
+},
+"tool|Tinker's Tools": {
+"2014": "t:3941434ff682c",
+"2024": "t:b4a21300fed67"
+},
+"tool|Viol": {
+"2014": "t:fd78a18752240",
+"2024": "t:e951a3dd8c6f3"
+},
+"tool|Weaver's Tools": {
+"2014": "t:129b63e2f4100b",
+"2024": "t:410df291c94f7"
+},
+"tool|Woodcarver's Tools": {
+"2014": "t:1cd5f1ab0fa532",
+"2024": "t:f81e313d1640c"
+},
+"weapon|Abyssal Glaive": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Arcane Burst": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Attach": {
+"2024": "t:14f48ff7921705"
+},
+"weapon|Battleaxe": {
+"2014": "t:16e00ceba27e06"
+},
+"weapon|Battleaxe +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Battleaxe +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Battleaxe +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Beak": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Beaks": {
+"2024": "t:3914c4ae9271a"
+},
+"weapon|Beard": {
+"2024": "t:127953853c013c"
+},
+"weapon|Berserker Axe": {
+"2024": "t:19a7a30a9e280b"
+},
+"weapon|Berserker Battleaxe": {
+"2014": "t:17b3d6219bfc07"
+},
+"weapon|Berserker Greataxe": {
+"2014": "t:17b3d6219bfc07"
+},
+"weapon|Berserker Handaxe": {
+"2014": "t:17b3d6219bfc07"
+},
+"weapon|Bite": {
+"2014": "t:6843ebc1ffd0a",
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Bites": {
+"2024": "t:112e5768cda7a9"
+},
+"weapon|Bladed Arm": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Blowgun": {
+"2014": "t:e6c357cbbc684"
+},
+"weapon|Blowgun +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Blowgun +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Blowgun +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Bone Bow": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Bone Cudgel": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Boulder": {
+"2024": "t:1eed936548fd9c"
+},
+"weapon|Burn": {
+"2024": "t:a155329b22db5"
+},
+"weapon|Burning Hammer": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Chain": {
+"2024": "t:12b2f35c9de3ff"
+},
+"weapon|Channel Negative Energy": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Charged Tendril": {
+"2024": "t:15283d2332e256"
+},
+"weapon|Claw": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Clawed Gauntlet": {
+"2024": "t:1548cf8922d452"
+},
+"weapon|Claws": {
+"2024": "t:ab0271ecb06b2"
+},
+"weapon|Club": {
+"2014": "t:156a87ef17a2f8"
+},
+"weapon|Club +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Club +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Club +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Conjured Flame Blade": {
+"2014": "t:157f7b87e92e7a"
+},
+"weapon|Corrupting Touch": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Crush": {
+"2024": "t:107d854013bcb7"
+},
+"weapon|Cursed Touch": {
+"2024": "t:2cc66e908523"
+},
+"weapon|Dagger": {
+"2014": "t:1eaafb46aaf4e1"
+},
+"weapon|Dagger +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Dagger +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Dagger +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Dagger of Venom": {
+"2014": "t:1d1024c26deeca",
+"2024": "t:1da4c80f1f8e8e"
+},
+"weapon|Dancing Greatsword": {
+"2014": "t:1ebf1cd26af023"
+},
+"weapon|Dancing Longsword": {
+"2014": "t:1ebf1cd26af023"
+},
+"weapon|Dancing Rapier": {
+"2014": "t:1ebf1cd26af023"
+},
+"weapon|Dancing Scimitar": {
+"2014": "t:1ebf1cd26af023"
+},
+"weapon|Dancing Shortsword": {
+"2014": "t:1ebf1cd26af023"
+},
+"weapon|Dancing Sword": {
+"2024": "t:3f68bdccb15dc"
+},
+"weapon|Dart": {
+"2014": "t:a224511a38848"
+},
+"weapon|Dart +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Dart +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Dart +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Defender": {
+"2024": "t:14d80a6aef2b00"
+},
+"weapon|Defender Greatsword": {
+"2014": "t:dce6d12e930d6"
+},
+"weapon|Defender Longsword": {
+"2014": "t:e514b85806f98"
+},
+"weapon|Defender Rapier": {
+"2014": "t:11f5ad3b2edcb"
+},
+"weapon|Defender Scimitar": {
+"2014": "t:1fd35265f1c7bf"
+},
+"weapon|Defender Shortsword": {
+"2014": "t:cf038948b6971"
+},
+"weapon|Devilish Claw": {
+"2024": "t:9f95810959351"
+},
+"weapon|Dissolving Pseudopod": {
+"2024": "t:cae1e7aae42c1"
+},
+"weapon|Dragon Slayer": {
+"2024": "t:1c0edf3f3b0650"
+},
+"weapon|Dragon Slayer Greatsword": {
+"2014": "t:178c2048a805c7"
+},
+"weapon|Dragon Slayer Longsword": {
+"2014": "t:178c2048a805c7"
+},
+"weapon|Dragon Slayer Rapier": {
+"2014": "t:178c2048a805c7"
+},
+"weapon|Dragon Slayer Scimitar": {
+"2014": "t:178c2048a805c7"
+},
+"weapon|Dragon Slayer Shortsword": {
+"2014": "t:178c2048a805c7"
+},
+"weapon|Draining Swipe": {
+"2024": "t:1e640682b15b74"
+},
+"weapon|Dwarven Thrower": {
+"2014": "t:1e01e1a7a860f",
+"2024": "t:4739d3c363927"
+},
+"weapon|Eldritch Burst": {
+"2024": "t:9f95810959351"
+},
+"weapon|Enchanting Bow": {
+"2024": "t:18e90d3dff4b4e"
+},
+"weapon|Energy Bow": {
+"2024": "t:1653e596a76789"
+},
+"weapon|Fiendish Touch": {
+"2024": "t:9f95810959351"
+},
+"weapon|Fiery Bolt": {
+"2024": "t:9f95810959351"
+},
+"weapon|Fiery Mace": {
+"2024": "t:9f95810959351"
+},
+"weapon|Fist": {
+"2024": "t:9f95810959351"
+},
+"weapon|Flail": {
+"2014": "t:1764717d73d8"
+},
+"weapon|Flail +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Flail +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Flail +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Flame Spear": {
+"2024": "t:190ff18da68386"
+},
+"weapon|Flame Sword": {
+"2024": "t:9f95810959351"
+},
+"weapon|Flame Tongue": {
+"2024": "t:1d77063e885c72"
+},
+"weapon|Flame Tongue Greatsword": {
+"2014": "t:9b8d8bfadf4f7"
+},
+"weapon|Flame Tongue Longsword": {
+"2014": "t:9b8d8bfadf4f7"
+},
+"weapon|Flame Tongue Rapier": {
+"2014": "t:9b8d8bfadf4f7"
+},
+"weapon|Flame Tongue Scimitar": {
+"2014": "t:9b8d8bfadf4f7"
+},
+"weapon|Flame Tongue Shortsword": {
+"2014": "t:9b8d8bfadf4f7"
+},
+"weapon|Flame Whip": {
+"2024": "t:f46f949143212"
+},
+"weapon|Flying Sword": {
+"2024": "t:39456a188fefd"
+},
+"weapon|Force Bolt": {
+"2024": "t:9f95810959351"
+},
+"weapon|Foreleg": {
+"2024": "t:9f95810959351"
+},
+"weapon|Frost Axe": {
+"2024": "t:9f95810959351"
+},
+"weapon|Frost Brand": {
+"2024": "t:11fb3ec6ea4f78"
+},
+"weapon|Frost Brand Greatsword": {
+"2014": "t:254ffbf444094"
+},
+"weapon|Frost Brand Longsword": {
+"2014": "t:254ffbf444094"
+},
+"weapon|Frost Brand Rapier": {
+"2014": "t:254ffbf444094"
+},
+"weapon|Frost Brand Scimitar": {
+"2014": "t:254ffbf444094"
+},
+"weapon|Frost Brand Shortsword": {
+"2014": "t:254ffbf444094"
+},
+"weapon|Giant Slayer": {
+"2024": "t:10ea0b1f7329da"
+},
+"weapon|Giant Slayer Battleaxe": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Greataxe": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Greatsword": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Handaxe": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Longsword": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Rapier": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Scimitar": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Giant Slayer Shortsword": {
+"2014": "t:badd62430c15d"
+},
+"weapon|Glaive": {
+"2014": "t:1aef5bfe438b96"
+},
+"weapon|Glaive +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Glaive +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Glaive +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Gore": {
+"2024": "t:12dabeabe2d7ce"
+},
+"weapon|Gouge": {
+"2024": "t:1629a056e10ed5"
+},
+"weapon|Grab": {
+"2024": "t:1d51be01e68a95"
+},
+"weapon|Great Bow": {
+"2024": "t:b57c6008f7430"
+},
+"weapon|Greataxe": {
+"2014": "t:14ae6c4ef273cf"
+},
+"weapon|Greataxe +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greataxe +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greataxe +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatclub": {
+"2014": "t:bad6a96264f63"
+},
+"weapon|Greatclub +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatclub +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatclub +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatsword": {
+"2014": "t:1783e8c0ebefad"
+},
+"weapon|Greatsword +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatsword +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatsword +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Greatsword of Life Stealing": {
+"2014": "t:96b1816083a58"
+},
+"weapon|Greatsword of Sharpness": {
+"2014": "t:1d088c74e35249"
+},
+"weapon|Greatsword of Wounding": {
+"2014": "t:77a0fb55a174"
+},
+"weapon|Hail of Bark": {
+"2024": "t:9f95810959351"
+},
+"weapon|Halberd": {
+"2014": "t:94ddba46d37f8"
+},
+"weapon|Halberd +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Halberd +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Halberd +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Hammer Throw": {
+"2024": "t:6c1676467b0ca"
+},
+"weapon|Hammer of Thunderbolts": {
+"2014": "t:19654cbb3490be",
+"2024": "t:b29c08aee5d59"
+},
+"weapon|Hand Crossbow": {
+"2014": "t:1d8ec8c0962fbd"
+},
+"weapon|Hand Crossbow +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Hand Crossbow +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Hand Crossbow +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Handaxe": {
+"2014": "t:1bf23724791819"
+},
+"weapon|Handaxe +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Handaxe +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Handaxe +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Harpoon": {
+"2024": "t:1daa273c842330"
+},
+"weapon|Heated Blade": {
+"2024": "t:9f95810959351"
+},
+"weapon|Heavy Crossbow": {
+"2014": "t:fa2f7281bcf24"
+},
+"weapon|Heavy Crossbow +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Heavy Crossbow +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Heavy Crossbow +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Holy Avenger": {
+"2024": "t:17dcb673155251"
+},
+"weapon|Holy Avenger Greatsword": {
+"2014": "t:fc933e4a7edec"
+},
+"weapon|Holy Avenger Longsword": {
+"2014": "t:fc933e4a7edec"
+},
+"weapon|Holy Avenger Rapier": {
+"2014": "t:fc933e4a7edec"
+},
+"weapon|Holy Avenger Scimitar": {
+"2014": "t:fc933e4a7edec"
+},
+"weapon|Holy Avenger Shortsword": {
+"2014": "t:fc933e4a7edec"
+},
+"weapon|Holy Mace": {
+"2024": "t:9f95810959351"
+},
+"weapon|Hooves": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Hurl Flame": {
+"2024": "t:d2707cf38e586"
+},
+"weapon|Ice Spear": {
+"2024": "t:7579507d0192b"
+},
+"weapon|Infernal Glaive": {
+"2024": "t:924c1a8817ba8"
+},
+"weapon|Infernal Sting": {
+"2024": "t:f1baf71f65e3d"
+},
+"weapon|Javelin": {
+"2014": "t:bb56eba5e6a8d",
+"2024": "t:a4e602f647cd6"
+},
+"weapon|Javelin +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Javelin +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Javelin +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Javelin of Lightning": {
+"2014": "t:1600e1d61329ae",
+"2024": "t:4c7fac436ecdc"
+},
+"weapon|Lance": {
+"2014": "t:fe45c2cd9a6a7"
+},
+"weapon|Lance +1": {
+"2014": "t:64dcae63712f6"
+},
+"weapon|Lance +2": {
+"2014": "t:64dcae63712f6"
+},
+"weapon|Lance +3": {
+"2014": "t:64dcae63712f6"
+},
+"weapon|Light Crossbow": {
+"2014": "t:dd2eeb929e3ab"
+},
+"weapon|Light Crossbow +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Light Crossbow +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Light Crossbow +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Light Hammer": {
+"2014": "t:1bbb34b608555f"
+},
+"weapon|Light Hammer +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Light Hammer +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Light Hammer +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Lightning Blade": {
+"2024": "t:3fb77535cacbb"
+},
+"weapon|Longbow": {
+"2014": "t:b6e9491099132"
+},
+"weapon|Longbow +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longbow +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longbow +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longsword": {
+"2014": "t:e4c6522784e47"
+},
+"weapon|Longsword +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longsword +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longsword +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Longsword of Life Stealing": {
+"2014": "t:96b1816083a58"
+},
+"weapon|Longsword of Sharpness": {
+"2014": "t:1d088c74e35249"
+},
+"weapon|Longsword of Wounding": {
+"2014": "t:77a0fb55a174"
+},
+"weapon|Luck Blade": {
+"2024": "t:876a575b8a571"
+},
+"weapon|Luck Blade Greatsword": {
+"2014": "t:4168c10554196"
+},
+"weapon|Luck Blade Longsword": {
+"2014": "t:4168c10554196"
+},
+"weapon|Luck Blade Rapier": {
+"2014": "t:4168c10554196"
+},
+"weapon|Luck Blade Scimitar": {
+"2014": "t:4168c10554196"
+},
+"weapon|Luck Blade Shortsword": {
+"2014": "t:4168c10554196"
+},
+"weapon|Mace": {
+"2014": "t:1f31fea6f4e9de"
+},
+"weapon|Mace +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Mace +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Mace +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Mace of Disruption": {
+"2014": "t:5b2285c615e1e",
+"2024": "t:2754b4ab42ba7"
+},
+"weapon|Mace of Smiting": {
+"2014": "t:172a4a02e6ccd1",
+"2024": "t:1f93ee53d64fe5"
+},
+"weapon|Mace of Terror": {
+"2014": "t:1b1f1276853471",
+"2024": "t:a2d456445e124"
+},
+"weapon|Maul": {
+"2014": "t:1bde002ff9fd8"
+},
+"weapon|Maul +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Maul +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Maul +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Morningstar": {
+"2014": "t:454af3bc73c96"
+},
+"weapon|Morningstar +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Morningstar +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Morningstar +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Necrotic Bow": {
+"2024": "t:9f95810959351"
+},
+"weapon|Necrotic Ray": {
+"2024": "t:9f95810959351"
+},
+"weapon|Necrotic Sword": {
+"2024": "t:9f95810959351"
+},
+"weapon|Needle Sword": {
+"2024": "t:9f95810959351"
+},
+"weapon|Net": {
+"2014": "t:c261a22225ca4"
+},
+"weapon|Net +1": {
+"2014": "t:1a9085ffff8f9"
+},
+"weapon|Net +2": {
+"2014": "t:1a9085ffff8f9"
+},
+"weapon|Net +3": {
+"2014": "t:1a9085ffff8f9"
+},
+"weapon|Nightmare Ray": {
+"2024": "t:1916a4b3dc7397"
+},
+"weapon|Nine Lives Stealer": {
+"2024": "t:1a4e5f43dad15b"
+},
+"weapon|Nine Lives Stealer Greatsword": {
+"2014": "t:1ee8327981bad5"
+},
+"weapon|Nine Lives Stealer Longsword": {
+"2014": "t:170acee9188948"
+},
+"weapon|Nine Lives Stealer Rapier": {
+"2014": "t:19e02daa06dad"
+},
+"weapon|Nine Lives Stealer Scimitar": {
+"2014": "t:1ffc4c4f820c83"
+},
+"weapon|Nine Lives Stealer Shortsword": {
+"2014": "t:1d7d02aa59e465"
+},
+"weapon|Oathbow": {
+"2014": "t:14bcbb9383536f",
+"2024": "t:e49257b3a8157"
+},
+"weapon|Ocean Spear": {
+"2024": "t:151d8ba5425e6"
+},
+"weapon|Pact Blade": {
+"2024": "t:9f95810959351"
+},
+"weapon|Paralyzing Touch": {
+"2024": "t:1327ee973de38e"
+},
+"weapon|Petrifying Bite": {
+"2024": "t:18ecb4052e454"
+},
+"weapon|Pike": {
+"2014": "t:802bf899dd3b4"
+},
+"weapon|Pike +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Pike +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Pike +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Pincer": {
+"2024": "t:7c009e2f43af0"
+},
+"weapon|Poison Burst": {
+"2024": "t:9f95810959351"
+},
+"weapon|Poison Ray": {
+"2024": "t:9f95810959351"
+},
+"weapon|Proboscis": {
+"2024": "t:e48fd1354c7a1"
+},
+"weapon|Pseudopod": {
+"2024": "t:9f95810959351"
+},
+"weapon|Quarterstaff": {
+"2014": "t:a3ef7465a7be0"
+},
+"weapon|Quarterstaff +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Quarterstaff +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Quarterstaff +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Quarterstaff of the Acrobat": {
+"2024": "t:c92de91491a65"
+},
+"weapon|Radiant Flame": {
+"2024": "t:9f95810959351"
+},
+"weapon|Radiant Horn": {
+"2024": "t:9f95810959351"
+},
+"weapon|Radiant Sword": {
+"2024": "t:9f95810959351"
+},
+"weapon|Rake": {
+"2024": "t:18092fac28bbdd"
+},
+"weapon|Ram": {
+"2024": "t:48412ddc1bceb"
+},
+"weapon|Rapier": {
+"2014": "t:1b54cc1e703e97"
+},
+"weapon|Rapier +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Rapier +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Rapier +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Rapier of Life Stealing": {
+"2014": "t:96b1816083a58"
+},
+"weapon|Rapier of Wounding": {
+"2014": "t:77a0fb55a174"
+},
+"weapon|Rend": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Restless Touch": {
+"2024": "t:573035bff4121"
+},
+"weapon|Ritual Sickle": {
+"2024": "t:9f95810959351"
+},
+"weapon|Rock": {
+"2024": "t:9f95810959351"
+},
+"weapon|Rock Launch": {
+"2024": "t:a44f434a859d5"
+},
+"weapon|Rod of Lordly Might": {
+"2024": "t:12bd255146071d"
+},
+"weapon|Rotting Fist": {
+"2024": "t:16ac3194e3447e"
+},
+"weapon|Rotting Touch": {
+"2024": "t:9f95810959351"
+},
+"weapon|Scimitar": {
+"2014": "t:154bea6590c939"
+},
+"weapon|Scimitar +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Scimitar +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Scimitar +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Scimitar of Life Stealing": {
+"2014": "t:96b1816083a58"
+},
+"weapon|Scimitar of Sharpness": {
+"2014": "t:1d088c74e35249"
+},
+"weapon|Scimitar of Speed": {
+"2014": "t:41804a5930b87",
+"2024": "t:20394f25188a2"
+},
+"weapon|Scimitar of Wounding": {
+"2014": "t:77a0fb55a174"
+},
+"weapon|Scratch": {
+"2024": "t:9f95810959351"
+},
+"weapon|Searing Fork": {
+"2024": "t:9f95810959351"
+},
+"weapon|Shock": {
+"2024": "t:9f95810959351"
+},
+"weapon|Shortbow": {
+"2014": "t:217cf92c29c27"
+},
+"weapon|Shortbow +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortbow +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortbow +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortsword": {
+"2014": "t:19cf4b6f2c1f19"
+},
+"weapon|Shortsword +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortsword +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortsword +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Shortsword of Life Stealing": {
+"2014": "t:96b1816083a58"
+},
+"weapon|Shortsword of Wounding": {
+"2014": "t:77a0fb55a174"
+},
+"weapon|Shred": {
+"2024": "t:9f95810959351"
+},
+"weapon|Sickle": {
+"2014": "t:3528715699196"
+},
+"weapon|Sickle +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Sickle +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Sickle +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Slam": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Slash": {
+"2024": "t:9f95810959351"
+},
+"weapon|Sling": {
+"2014": "t:d77f7c85f2dea"
+},
+"weapon|Sling +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Sling +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Sling +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Smother": {
+"2024": "t:6195a2efb965d"
+},
+"weapon|Snake Hair": {
+"2024": "t:9f95810959351"
+},
+"weapon|Spear": {
+"2014": "t:8aed83113d7a7"
+},
+"weapon|Spear +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Spear +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Spear +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Staff": {
+"2014": "t:5f8cecb900178",
+"2024": "t:1b6e164b3bfc05"
+},
+"weapon|Staff of Charming": {
+"2014": "t:598bde6c8e63a",
+"2024": "t:191c0cc5f4165"
+},
+"weapon|Staff of Fire": {
+"2014": "t:1bb869389fe186",
+"2024": "t:788fb54ec6fb"
+},
+"weapon|Staff of Frost": {
+"2014": "t:9d5f3db0cee5c",
+"2024": "t:1e64df1a77be74"
+},
+"weapon|Staff of Healing": {
+"2014": "t:8907a5945f172",
+"2024": "t:2634bfc604970"
+},
+"weapon|Staff of Power": {
+"2014": "t:177940e18aee7e",
+"2024": "t:1ed87e1d759f38"
+},
+"weapon|Staff of Striking": {
+"2014": "t:1564002ad004bb",
+"2024": "t:1b4888fd1ff3ff"
+},
+"weapon|Staff of Swarming Insects": {
+"2014": "t:776a2b1b06082",
+"2024": "t:16d7d46d59bf1c"
+},
+"weapon|Staff of Thunder and Lightning": {
+"2014": "t:85bbad1b3b2ad",
+"2024": "t:1f1bee80a01fd7"
+},
+"weapon|Staff of Withering": {
+"2014": "t:1401e9e98367cd",
+"2024": "t:f15c63b63fb5b"
+},
+"weapon|Staff of the Magi": {
+"2014": "t:1d08bd6f59147c",
+"2024": "t:12ff89c20e06bb"
+},
+"weapon|Staff of the Python": {
+"2014": "t:6d2588ab27f44",
+"2024": "t:1a9214e4128fe8"
+},
+"weapon|Staff of the Woodlands": {
+"2014": "t:121c4c661ec91d",
+"2024": "t:1926a23eecc45b"
+},
+"weapon|Sting": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Stone Club": {
+"2024": "t:9f95810959351"
+},
+"weapon|Storm Blade": {
+"2024": "t:9f95810959351"
+},
+"weapon|Storm Sword": {
+"2024": "t:9f95810959351"
+},
+"weapon|Sun Blade": {
+"2014": "t:d03337fbe880",
+"2024": "t:13c88b14f74fbf"
+},
+"weapon|Swarm of Grasping Hands": {
+"2024": "t:197b317c10c779"
+},
+"weapon|Sword of Life Stealing": {
+"2024": "t:16d3ac22434c0a"
+},
+"weapon|Sword of Sharpness": {
+"2024": "t:d0657a18517b3"
+},
+"weapon|Sword of Wounding": {
+"2024": "t:1aca9fb4654ef2"
+},
+"weapon|Tail": {
+"2024": "t:6e6c9393fcf31"
+},
+"weapon|Tail Spike": {
+"2024": "t:9f95810959351"
+},
+"weapon|Tail Stinger": {
+"2024": "t:9f95810959351"
+},
+"weapon|Talons": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Tentacle": {
+"2024": "t:172eacd09252af"
+},
+"weapon|Tentacles": {
+"2024": "t:6a5846cf8c575"
+},
+"weapon|Thorn Burst": {
+"2024": "t:9f95810959351"
+},
+"weapon|Thunderbolt": {
+"2024": "t:18b1253462c89d"
+},
+"weapon|Thundercloud": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Thunderous Greatclub": {
+"2024": "t:117006790686ea"
+},
+"weapon|Thunderous Mace": {
+"2024": "t:9f95810959351"
+},
+"weapon|Thunderous Slam": {
+"2024": "t:9f95810959351"
+},
+"weapon|Touch": {
+"2024": "t:8ee324846f175"
+},
+"weapon|Trash Lob": {
+"2024": "t:1629a056e10ed5"
+},
+"weapon|Tree Club": {
+"2024": "t:68d5bf8aa1766"
+},
+"weapon|Trident": {
+"2014": "t:18cbb9b8789bdf"
+},
+"weapon|Trident +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Trident +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Trident +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Trident of Fish Command": {
+"2014": "t:1f44b12018684b",
+"2024": "t:a255dbf7ff2b"
+},
+"weapon|Umbral Dagger": {
+"2024": "t:cdc9d50b449a3"
+},
+"weapon|Verdant Wisp": {
+"2024": "t:9f95810959351"
+},
+"weapon|Vicious Battleaxe": {
+"2014": "t:43e8ec71ce40f"
+},
+"weapon|Vicious Blowgun": {
+"2014": "t:118c000bef8dbb"
+},
+"weapon|Vicious Club": {
+"2014": "t:21799ee20ba2a"
+},
+"weapon|Vicious Dagger": {
+"2014": "t:958600932d5fb"
+},
+"weapon|Vicious Dart": {
+"2014": "t:16c5fd8a08d37f"
+},
+"weapon|Vicious Flail": {
+"2014": "t:1219136434d6d5"
+},
+"weapon|Vicious Glaive": {
+"2014": "t:86e281c00d57a"
+},
+"weapon|Vicious Greataxe": {
+"2014": "t:10500ccef095d6"
+},
+"weapon|Vicious Greatclub": {
+"2014": "t:487d2096d0a6"
+},
+"weapon|Vicious Greatsword": {
+"2014": "t:52d7aa25d9773"
+},
+"weapon|Vicious Halberd": {
+"2014": "t:1c121eb75db92b"
+},
+"weapon|Vicious Hand Crossbow": {
+"2014": "t:128f1a29edc8e2"
+},
+"weapon|Vicious Handaxe": {
+"2014": "t:1ba88c4159c521"
+},
+"weapon|Vicious Heavy Crossbow": {
+"2014": "t:1fb9cecd4e2e94"
+},
+"weapon|Vicious Javelin": {
+"2014": "t:27fa7d354c9b3"
+},
+"weapon|Vicious Lance": {
+"2014": "t:dd747ab0d91d5"
+},
+"weapon|Vicious Light Crossbow": {
+"2014": "t:4bd9f7ccbe6ff"
+},
+"weapon|Vicious Light Hammer": {
+"2014": "t:1375f9a5049101"
+},
+"weapon|Vicious Longbow": {
+"2014": "t:a1d203610226a"
+},
+"weapon|Vicious Longsword": {
+"2014": "t:1881aba38e9e43"
+},
+"weapon|Vicious Mace": {
+"2014": "t:e2d0269014c46"
+},
+"weapon|Vicious Maul": {
+"2014": "t:10fd29942771a9"
+},
+"weapon|Vicious Morningstar": {
+"2014": "t:1dd0dc5fb6dc37"
+},
+"weapon|Vicious Pike": {
+"2014": "t:1ae9836f823444"
+},
+"weapon|Vicious Quarterstaff": {
+"2014": "t:3b150abdcf125"
+},
+"weapon|Vicious Rapier": {
+"2014": "t:9afc10cc53b14"
+},
+"weapon|Vicious Scimitar": {
+"2014": "t:16dc9d61ed2858"
+},
+"weapon|Vicious Shortbow": {
+"2014": "t:1f7bab1013bbe8"
+},
+"weapon|Vicious Shortsword": {
+"2014": "t:1c9f88943dbf59"
+},
+"weapon|Vicious Sickle": {
+"2014": "t:11458d15d05a86"
+},
+"weapon|Vicious Sling": {
+"2014": "t:107dd139c29f93"
+},
+"weapon|Vicious Spear": {
+"2014": "t:2cba954599b4f"
+},
+"weapon|Vicious Trident": {
+"2014": "t:1bdadbd061c21d"
+},
+"weapon|Vicious War Pick": {
+"2014": "t:817b4dd2610cb"
+},
+"weapon|Vicious Warhammer": {
+"2014": "t:3df8d92a3949f"
+},
+"weapon|Vicious Weapon": {
+"2024": "t:b8ffce1050d60"
+},
+"weapon|Vicious Whip": {
+"2014": "t:164bad181c9822"
+},
+"weapon|Vile Slime": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Vine Lash": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Vine Staff": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Vorpal Greatsword": {
+"2014": "t:430d1ba449f1a"
+},
+"weapon|Vorpal Longsword": {
+"2014": "t:430d1ba449f1a"
+},
+"weapon|Vorpal Scimitar": {
+"2014": "t:430d1ba449f1a"
+},
+"weapon|Vorpal Sword": {
+"2024": "t:1d4744d0030a1d"
+},
+"weapon|War Pick": {
+"2014": "t:57263e3bb6668"
+},
+"weapon|War Pick +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|War Pick +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|War Pick +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Warhammer": {
+"2014": "t:11579f293bf0f4"
+},
+"weapon|Warhammer +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Warhammer +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Warhammer +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Weapon of Warning": {
+"2024": "t:da04e22050014"
+},
+"weapon|Weapon, +1, +2, or +3": {
+"2024": "t:130b9ecc0befb3"
+},
+"weapon|Whip": {
+"2014": "t:108950f7046c9e"
+},
+"weapon|Whip +1": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Whip +2": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Whip +3": {
+"2014": "t:5775b8b67c319"
+},
+"weapon|Wind Swipe": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Withering Sword": {
+"2024": "t:189b40dbc93a32"
+},
+"weapon|Withering Touch": {
+"2024": "t:9f95810959351"
+},
+"weapon|Wooden Staff": {
+"2014": "t:5c87cc904ac23"
+},
+"weapon|Wooden staff": {
+"2024": "t:114ea8fb8fed97"
+}
+}

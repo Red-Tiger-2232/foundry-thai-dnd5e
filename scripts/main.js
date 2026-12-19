@@ -115,7 +115,74 @@ function translateItem(item) {
     entry = id && DATA.spells[id];
   }
   entry ||= textEntry(description.value);
+  // Imported copies (D&D Beyond importer, Plutonium, hand-made) have different English text: match by name.
+  if ( !entry && !/[\u0E00-\u0E7F]/.test(description.value) ) entry = entryByName(item);
   if ( entry ) description.value = spellHTML(entry, item.name);
+  else {
+    // No Thai text for this one (imported monster, book content): translate the stat-block phrases.
+    description.value = statBlockThai(description.value);
+    if ( description.chat ) description.chat = statBlockThai(description.chat);
+  }
+}
+
+const DAMAGE_TH = { acid: "กรด", bludgeoning: "ทุบ", cold: "เย็น", fire: "ไฟ", force: "พลังเวท", lightning: "สายฟ้า",
+  necrotic: "พลังมรณะ", piercing: "แทง", poison: "พิษ", psychic: "จิต", radiant: "แสงศักดิ์สิทธิ์", slashing: "ฟัน",
+  thunder: "เสียงฟ้าร้อง" };
+const DMG = Object.keys(DAMAGE_TH).join("|");
+const ABIL = "Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma";
+const dmgTh = t => `${t} (${DAMAGE_TH[t.toLowerCase()]})`;
+// "23 (3d10 + 7)" or "23 ([[/damage 3d10+7]])"
+const AMOUNT = String.raw`(\d+ \((?:[^()]|\([^()]*\))*\))`;
+const STAT_RULES = [
+  [/Melee or Ranged Weapon Attack:/g, "โจมตีอาวุธระยะประชิดหรือระยะไกล:"],
+  [/Melee Weapon Attack:/g, "โจมตีอาวุธระยะประชิด:"], [/Ranged Weapon Attack:/g, "โจมตีอาวุธระยะไกล:"],
+  [/Melee Spell Attack:/g, "โจมตีเวทระยะประชิด:"], [/Ranged Spell Attack:/g, "โจมตีเวทระยะไกล:"],
+  [/Melee or Ranged Attack Roll:/g, "ทอยโจมตีระยะประชิดหรือระยะไกล:"],
+  [/Melee Attack Roll:/g, "ทอยโจมตีระยะประชิด:"], [/Ranged Attack Roll:/g, "ทอยโจมตีระยะไกล:"],
+  [/ to hit\b/g, " ทอยโจมตี"],
+  [/\breach (\d+) ft\.?/g, "ระยะเอื้อม $1 ฟุต"],
+  [/\brange (\d+)\/(\d+) ft\.?/g, "ระยะ $1/$2 ฟุต"], [/\brange (\d+) ft\.?/g, "ระยะ $1 ฟุต"],
+  [/\bone target\b/g, "เป้าหมาย 1 ตัว"], [/\bone creature\b/g, "สิ่งมีชีวิต 1 ตัว"],
+  [/\bHit or Miss:/g, "โดนหรือพลาด:"], [/\bHit:/g, "โดน:"], [/\bMiss:/g, "พลาด:"],
+  [new RegExp(`${AMOUNT} (${DMG}) damage`, "gi"), (m, amt, t) => `ความเสียหาย ${dmgTh(t)} ${amt}`],
+  [new RegExp(`\\b(${DMG}) damage`, "gi"), (m, t) => `ความเสียหาย ${dmgTh(t)}`],
+  [/\bplus (?=ความเสียหาย)/g, "บวก"],
+  [new RegExp(`\\bmust (?:make|succeed on) an? DC (\\d+) (${ABIL}) saving throw`, "g"), "ต้องทอยเซฟ $2 DC $1"],
+  [new RegExp(`\\bDC (\\d+) (${ABIL}) saving throw`, "g"), "ทอยเซฟ $2 DC $1"],
+  [new RegExp(`(${ABIL}) Saving Throw: DC (\\d+)`, "g"), "ทอยเซฟ $1: DC $2"],
+  [/\bFailure:/g, "ล้มเหลว:"], [/\bSuccess:/g, "สำเร็จ:"]
+];
+function statBlockThai(html) {
+  if ( !html || !/to hit|Attack Roll:|saving throw|Saving Throw:| damage\b/.test(html) ) return html;
+  // Only touch text, not tags or enricher brackets.
+  return html.replace(/(^|>)([^<]+)/g, (m, open, text) => {
+    let t = text;
+    for ( const [re, to] of STAT_RULES ) t = t.replace(re, to);
+    return open + t;
+  });
+}
+
+let byNameOnly = null;
+function entryByName(item) {
+  const name = (item.name ?? "").replace(/ \(Legacy\)$/, "").trim();
+  if ( !name ) return null;
+  let slot = DATA.byname?.[`${item.type}|${name}`];
+  if ( !slot ) {
+    if ( !byNameOnly ) {
+      byNameOnly = new Map();
+      for ( const [k, v] of Object.entries(DATA.byname ?? {}) ) {
+        const n = k.slice(k.indexOf("|") + 1);
+        byNameOnly.set(n, byNameOnly.has(n) ? null : v);   // null = same name in several types
+      }
+    }
+    if ( item.type === "spell" ) return null;
+    slot = byNameOnly.get(name);
+    if ( !slot ) return null;
+  }
+  const rules = item.system?.source?.rules === "2024" ? "2024" : "2014";
+  const ref = slot[rules] ?? slot[rules === "2024" ? "2014" : "2024"];
+  if ( !ref ) return null;
+  return ref.startsWith("s:") ? DATA.spells[ref.slice(2)] ?? null : DATA.texts[ref.slice(2)] ?? null;
 }
 
 function meaningHTML(name) {
@@ -230,6 +297,12 @@ function thaiizeText(root, skip = SKIP) {
           const html = hoverFor(m[0], th);
           if ( html ) span.dataset.tooltipHtml = html; else span.dataset.tooltip = th;
           frag.append(span);
+          // Damage types: "slashing (ฟัน)" unless a Thai gloss already follows.
+          const dt = DAMAGE_TH[m[0].toLowerCase()];
+          if ( dt && !/^\s*\(/.test(text.slice(m.index + m[0].length)) ) {
+            const g = document.createElement("span"); g.className = "thai-dnd5e-paren"; g.textContent = ` (${dt})`;
+            frag.append(g);
+          }
         }
       } else if ( plain ) frag.append(th);
       else {
