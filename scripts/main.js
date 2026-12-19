@@ -164,19 +164,89 @@ function thaiizeText(root) {
   }
 }
 const TITLE_SEL = ".name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
+let showThaiNames = false;
+const thaiName = en => DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined);
 function addThaiNames(root) {
   for ( const el of root.querySelectorAll(TITLE_SEL) ) {
     if ( el.dataset.thaiName ) continue;
-    const th = DATA.names?.[el.textContent.trim()];
+    if ( el.matches(".document-name") && el.closest(".actor") ) continue;  // keep character names
+    const en = el.textContent.trim();
+    const th = thaiName(en);
     if ( !th ) continue;
     el.dataset.thaiName = th;
-    if ( el.closest("#tooltip") ) {
+    const inTooltip = !!el.closest("#tooltip");
+    if ( showThaiNames && !el.childElementCount ) {
+      // Thai on screen, English in a small line (inside tooltips) or on hover.
+      el.textContent = th;
+      el.dataset.english = en;
+      if ( inTooltip ) {
+        const line = document.createElement("span");
+        line.className = "thai-dnd5e-name"; line.textContent = en;
+        el.after(line);
+      } else if ( !el.parentElement?.closest("[data-tooltip], [data-tooltip-html]") ) el.dataset.tooltip = en;
+    } else if ( inTooltip ) {
       const line = document.createElement("span");
       line.className = "thai-dnd5e-name"; line.textContent = th;
       el.after(line);
     } else if ( !el.closest("[data-tooltip], [data-tooltip-html]") ) {
       el.dataset.tooltip = th;
     }
+  }
+  if ( showThaiNames ) addEnglishHover(root);
+}
+
+// Abilities and skills are shown in Thai (via translations); hovering a bare label shows the English.
+const ABILITY_TH = { str: ["พละกำลัง", "กำลัง"], dex: ["ความคล่องแคล่ว", "คล่อง"], con: ["ความอึด", "อึด"],
+  int: ["สติปัญญา", "สติ"], wis: ["ปัญญาญาณ", "ญาณ"], cha: ["เสน่ห์", "เสน่ห์"] };
+let englishOf = null;
+function addEnglishHover(root) {
+  if ( !englishOf?.size ) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const hits = [];
+  for ( let n = walker.nextNode(); n; n = walker.nextNode() ) {
+    const en = englishOf.get(n.nodeValue.trim());
+    if ( en ) hits.push([n.parentElement, en]);
+  }
+  for ( const [el, en] of hits ) {
+    if ( !el || el.dataset.tooltip !== undefined || el.closest("#tooltip, [data-tooltip-html], [data-reference-tooltip]") ) continue;
+    if ( el.childElementCount ) continue;
+    el.dataset.tooltip = en;
+  }
+}
+function thaiAbilitySkillNames() {
+  const set = (key, value) => {
+    if ( !key || !value ) return;
+    foundry.utils.setProperty(game.i18n.translations, key, value);
+    game.i18n.translations[key] = value;
+  };
+  englishOf = new Map();
+  for ( const [k, a] of Object.entries(CONFIG.DND5E.abilities) ) {
+    const th = ABILITY_TH[k]; if ( !th ) continue;
+    englishOf.set(th[0], ENGLISH_LABELS[k] ?? k); englishOf.set(th[1], (ENGLISH_LABELS[k] ?? k));
+    set(LABEL_KEYS.abilities[k]?.label, th[0]); set(LABEL_KEYS.abilities[k]?.abbreviation, th[1]);
+  }
+  for ( const [k, sk] of Object.entries(CONFIG.DND5E.skills) ) {
+    const enName = ENGLISH_LABELS[k]; const th = enName && DATA.terms?.[enName];
+    if ( !th ) continue;
+    englishOf.set(th, enName);
+    set(LABEL_KEYS.skills[k], th);
+  }
+}
+const LABEL_KEYS = { abilities: {}, skills: {} };
+const ENGLISH_LABELS = {};
+function captureLabelKeys() {
+  for ( const [k, a] of Object.entries(CONFIG.DND5E.abilities) ) {
+    LABEL_KEYS.abilities[k] = { label: a.label, abbreviation: a.abbreviation };
+  }
+  for ( const [k, sk] of Object.entries(CONFIG.DND5E.skills) ) LABEL_KEYS.skills[k] = sk.label;
+}
+function relabelConfig() {
+  for ( const [k, a] of Object.entries(CONFIG.DND5E.abilities) ) {
+    const keys = LABEL_KEYS.abilities[k]; if ( !keys || !ABILITY_TH[k] ) continue;
+    a.label = game.i18n.localize(keys.label); a.abbreviation = game.i18n.localize(keys.abbreviation);
+  }
+  for ( const [k, sk] of Object.entries(CONFIG.DND5E.skills) ) {
+    const key = LABEL_KEYS.skills[k]; if ( key ) sk.label = game.i18n.localize(key);
   }
 }
 function processNode(el) {
@@ -208,8 +278,9 @@ function startDisplayLayer() {
 function addRollTooltip(message, html) {
   const sys = message.system ?? {};
   const names = [];
-  if ( sys.skill ) names.push(CONFIG.DND5E.skills[sys.skill]?.label);
-  if ( sys.ability ) names.push(CONFIG.DND5E.abilities[sys.ability]?.label);
+  // Meanings are keyed by the English name; labels may already be Thai.
+  if ( sys.skill ) names.push(ENGLISH_LABELS[sys.skill] ?? CONFIG.DND5E.skills[sys.skill]?.label);
+  if ( sys.ability ) names.push(ENGLISH_LABELS[sys.ability] ?? CONFIG.DND5E.abilities[sys.ability]?.label);
   const lines = names.filter(n => n && DATA.meanings[n])
     .map(n => `<p><strong>${escapeHTML(n)}</strong> ${escapeHTML(DATA.meanings[n])}</p>`);
   if ( !lines.length ) return;
@@ -287,7 +358,23 @@ Hooks.once("init", () => {
     hint: "เปลี่ยนคำอังกฤษที่ปนในคำอธิบาย (เช่น Dexterity, fire, Prone) เป็นไทย ชี้แล้วเห็นคำอังกฤษเดิม และชี้ชื่อคาถา/ไอเทม/สกิลแล้วเห็นชื่อไทย (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
+  game.settings.register(MODULE_ID, "thaiNames", {
+    name: "ชื่อเป็นภาษาไทย (ชี้เมาส์เห็นชื่ออังกฤษ)",
+    hint: "แสดงชื่อค่าสถานะ สกิล คาถา ไอเทม และความสามารถเป็นภาษาไทย ชี้เมาส์ที่ชื่อแล้วเห็นชื่ออังกฤษเดิม (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: true, requiresReload: true
+  });
   if ( !game.settings.get(MODULE_ID, "enabled") ) return;
+  showThaiNames = game.settings.get(MODULE_ID, "thaiNames") && game.settings.get("core", "language") === "th";
+  if ( showThaiNames ) {
+    captureLabelKeys();
+    Hooks.once("i18nInit", () => {
+      // English names come from the fallback (English) dictionary.
+      for ( const [k, keys] of Object.entries(LABEL_KEYS.abilities) ) ENGLISH_LABELS[k] = foundry.utils.getProperty(game.i18n._fallback, keys.label) ?? game.i18n._fallback?.[keys.label];
+      for ( const [k, key] of Object.entries(LABEL_KEYS.skills) ) ENGLISH_LABELS[k] = foundry.utils.getProperty(game.i18n._fallback, key) ?? game.i18n._fallback?.[key];
+      thaiAbilitySkillNames();
+    });
+    Hooks.once("setup", relabelConfig);
+  }
   showGmBox = game.settings.get(MODULE_ID, "gmBox");
   wrapPrepare(CONFIG.Item.documentClass, translateItem);
   wrapPrepare(CONFIG.JournalEntryPage.documentClass, translatePage);
@@ -297,7 +384,7 @@ Hooks.once("init", () => {
   wrapPrepare(CONFIG.TableResult.documentClass, translateResult);
   Hooks.on("renderChatMessageHTML", addRollTooltip);
   Hooks.on("renderChatMessageHTML", translateWelcome);
-  if ( game.settings.get(MODULE_ID, "thaiWords") ) Hooks.once("ready", startDisplayLayer);
+  if ( game.settings.get(MODULE_ID, "thaiWords") || showThaiNames ) Hooks.once("ready", startDisplayLayer);
   console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
     + `${Object.keys(DATA.texts).length} other texts, `
     + `${Object.keys(DATA.conditions).length} condition pages`);
