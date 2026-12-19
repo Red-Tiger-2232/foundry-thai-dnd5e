@@ -16,7 +16,7 @@
 2. ช่อง **Manifest URL** ด้านล่างสุด วางลิงก์นี้แล้วกด **Install**
 
    ```
-   MANIFEST_URL
+   https://github.com/Red-Tiger-2232/foundry-thai-dnd5e/releases/latest/download/module.json
    ```
 
 3. เข้าโลกที่จะเล่น (GM) ไปที่ ⚙️ **Game Settings → Manage Modules** ติ๊ก **D&D 5e ภาษาไทย** แล้วกด Save
@@ -37,7 +37,7 @@
 
 ## เจอคำแปลแปลก ๆ
 
-แคปหน้าจอแล้วบอกว่าเปิดจากเมนูไหน ส่งให้คนดูแลโมดูล หรือเขียนไว้ที่ [Issues](ISSUES_URL)
+แคปหน้าจอแล้วบอกว่าเปิดจากเมนูไหน ส่งให้คนดูแลโมดูล หรือเขียนไว้ที่ [Issues](https://github.com/Red-Tiger-2232/foundry-thai-dnd5e/issues)
 
 ## ข้อจำกัด
 
