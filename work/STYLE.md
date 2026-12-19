@@ -60,3 +60,38 @@
 - ห้ามใช้ขีดยาว (—) ใช้ช่องว่างหรือขึ้นประโยคใหม่แทน
 - ตัวเลขใช้เลขอารบิก
 - ใช้ "ผู้ร่าย" แทน "คุณ" ใน desc
+
+---
+
+# ส่วนเพิ่ม: สกิลคลาส เผ่า ภูมิหลัง feat ไอเทม มอนสเตอร์ (ไฟล์ work/in/<group>_N.json)
+
+input เป็น array ของ `{key, name, type, pack, desc}` (ถ้า `type` เป็น `spell` จะมี `facts` ด้วย)
+ผลลัพธ์เป็น JSON object เดียว key คือ `key` (hash) ค่าคือ:
+- ทั่วไป: `{"desc": "<HTML ภาษาไทย>"}`
+- ถ้า `type` = `spell` (คาถาฉบับ 2024): `{"th": "...", "gm": ["..."], "desc": "..."}` เหมือนส่วนคาถาด้านบน ข้อความ 2024 ใช้กฎปี 2024 อย่าเอากฎ 2014 มาปน
+ตรวจด้วย `python -I tools/check_text.py work/in/<file> work/out/<file>`
+
+กฎเพิ่มเติม
+- ผู้อ่านคือผู้เล่นใหม่ ต้องอ่านแล้วเข้าใจว่าสกิลทำอะไร ใช้เมื่อไร ใช้ได้กี่ครั้ง ฟื้นตอนไหน
+- **ชื่อเฉพาะคงเป็นอังกฤษ** เพราะบนชีตตัวละครชื่อเป็นอังกฤษ: ชื่อสกิล/feature (Arcane Recovery, Sneak Attack, Rage), ชื่อคาถา, ชื่อไอเทม, ชื่อคลาส/ซับคลาส/เผ่า, ชื่อ skill (Perception, Stealth), ชื่อ ability (Strength) ส่วนคำบรรยายรอบ ๆ เป็นไทยทั้งหมด
+- ตาราง (เช่นตารางเลเวลของคลาส) แปลหัวตาราง คงตัวเลขและลำดับแถว/คอลัมน์ไว้ จำนวน `<tr>` `<td>` `<th>` ต้องเท่าเดิม
+- `<section class="secret">`, `<div>`, `<h3>`, `<h4>`, `<blockquote>` และ attribute ต่าง ๆ คงไว้ตรงตัว แปลแค่ข้อความข้างใน
+- ใช้ "คุณ" ได้ในสกิลของผู้เล่น ถ้าต้นฉบับใช้ "you" และอ่านเป็นธรรมชาติกว่า (ในคาถายังใช้ "ผู้ร่าย")
+- ไอเทม: แปลคุณสมบัติและวิธีใช้ คงตัวเลข ราคา น้ำหนัก ลูกเต๋า; "attunement" → "ต้องผูกพัน (attunement)" ครั้งแรก แล้วใช้ attunement
+- มอนสเตอร์ ใช้แบบฟอร์มนี้ให้ตรงกันทุกตัว:
+  - `Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.` → `โจมตีอาวุธระยะประชิด: +4 ระยะเอื้อม 5 ฟุต เป้า 1 ตัว ถ้าโดน: 5 (1d6 + 2) ความเสียหาย slashing`
+  - `Ranged Weapon Attack: +4 to hit, range 80/320 ft.` → `โจมตีอาวุธระยะไกล: +4 ระยะ 80/320 ฟุต`
+  - 2024: `Melee Attack Roll: +4, reach 5 ft. Hit: ...` → `ทอยโจมตีระยะประชิด: +4 ระยะเอื้อม 5 ฟุต ถ้าโดน: ...`; `Dexterity Saving Throw: DC 13, each creature in ... Failure: ... Success: ...` → `ทอยเซฟ Dexterity: DC 13 ... ล้มเหลว: ... สำเร็จ: ...`
+  - `(Recharge 5–6)`, `(3/Day)`, `Legendary Resistance`, `Multiattack` ฯลฯ ถ้าเป็นชื่อท่าให้คงอังกฤษ ในประโยคแปลได้ เช่น "ใช้ได้ 3 ครั้งต่อวัน"
+  - ตัวเลขในข้อความแบบ `[[/damage ...]]` หรือ `[[lookup ...]]` คงไว้ตรงตัว
+
+# ส่วนเพิ่ม: หน้าตาระบบ (UI) (ไฟล์ work/in/ui_N.json)
+
+input เป็น array ของ `{key, path, en}` ผลลัพธ์เป็น object `{ "<key>": "<ข้อความไทย>" }` ครบทุก key
+ตรวจด้วย `python -I tools/check_ui.py work/in/ui_N.json work/out/ui_N.json`
+- ใช้ `path` เป็นบริบทว่าข้อความอยู่ตรงไหน (ปุ่ม หัวข้อ คำอธิบายการตั้งค่า)
+- **ต้องคง placeholder และแท็กตรงตัว**: `{name}`, `{number}`, `%s`, `<strong>`, `@UUID[...]` ฯลฯ ลำดับในประโยคย้ายได้
+- สั้นแบบปุ่มและป้ายบนชีต ไม่ยาวกว่าต้นฉบับมาก
+- คงอังกฤษ: ตัวย่อ (STR, DEX, AC, HP, DC, CR, XP, ft, lb, gp), ชื่อ ability (Strength ...), ชื่อ skill (Acrobatics ...), ชื่อสภาวะ, ชนิดความเสียหาย, ประเภทสิ่งมีชีวิต, ขนาด, โรงเรียนเวท (Evocation ...), Initiative, Concentration, Advantage/Disadvantage, Hit Dice, Inspiration, ชื่อคลาส
+- แปล: Short Rest → พักสั้น, Long Rest → พักยาว, Spell Slot → ช่องคาถา, Proficiency Bonus → โบนัสความชำนาญ, Proficient → ชำนาญ, Saving Throw → ทอยเซฟ, Ability Check → เช็กความสามารถ, Attack → โจมตี, Damage → ความเสียหาย, Healing → ฟื้นฟู, Inventory → ไอเทม, Features → ความสามารถ, Spells → คาถา, Biography → ประวัติ, Speed → ความเร็ว, Level → เลเวล, Uses → จำนวนครั้ง, Recovery → การฟื้น, Equipped → สวมใส่, Prepared → เตรียมแล้ว, Action → แอคชัน, Bonus Action → Bonus Action, Reaction → รีแอคชัน, Settings → ตั้งค่า, Configure → ตั้งค่า, Delete → ลบ, Create → สร้าง
+- ข้อความว่าง ("") ให้คงเป็น "" ได้

@@ -29,6 +29,32 @@ function spellSourceId(item) {
   return spellsByIdentifier.get(item.system?.identifier) ?? null;
 }
 
+/** cyrb53 over UTF-16 code units; tools/texthash.py must give the same result. */
+function textHash(str) {
+  let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+  for ( let i = 0; i < str.length; i++ ) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(16);
+}
+
+const hashCache = new Map();
+/** Thai entry for an English description, matched by the hash of its exact text. */
+function textEntry(english) {
+  if ( !english ) return null;
+  let h = hashCache.get(english);
+  if ( h === undefined ) {
+    h = textHash(english.trim());
+    if ( hashCache.size > 20000 ) hashCache.clear();
+    hashCache.set(english, h);
+  }
+  return DATA.texts[h] ?? null;
+}
+
 function spellHTML(entry) {
   let box = "";
   if ( showGmBox && entry.gm?.length ) {
@@ -40,12 +66,16 @@ function spellHTML(entry) {
 }
 
 function translateItem(item) {
-  if ( item.type !== "spell" ) return;
+  const description = item.system?.description;
+  if ( !description?.value ) return;
   if ( item.getFlag?.(MODULE_ID, "keepEnglish") ) return;
-  const id = spellSourceId(item);
-  const entry = id && DATA.spells[id];
-  if ( !entry || !item.system?.description ) return;
-  item.system.description.value = spellHTML(entry);
+  let entry = null;
+  if ( item.type === "spell" ) {
+    const id = spellSourceId(item);
+    entry = id && DATA.spells[id];
+  }
+  entry ||= textEntry(description.value);
+  if ( entry ) description.value = spellHTML(entry);
 }
 
 function translatePage(page) {
@@ -67,7 +97,7 @@ function wrapPrepare(cls, fn) {
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "enabled", {
     name: "แสดงคำอธิบายภาษาไทย",
-    hint: "แสดงคำอธิบายคาถาและสภาวะ (SRD) เป็นภาษาไทย ชื่อยังเป็นภาษาอังกฤษ ปิดแล้วกลับเป็นต้นฉบับ (ต้องโหลดหน้าใหม่)",
+    hint: "แสดงคำอธิบายคาถา สกิลของคลาส เผ่า ไอเทม มอนสเตอร์ และสภาวะ (SRD) เป็นภาษาไทย ชื่อยังเป็นภาษาอังกฤษ ปิดแล้วกลับเป็นต้นฉบับ (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
   game.settings.register(MODULE_ID, "gmBox", {
@@ -80,5 +110,6 @@ Hooks.once("init", () => {
   wrapPrepare(CONFIG.Item.documentClass, translateItem);
   wrapPrepare(CONFIG.JournalEntryPage.documentClass, translatePage);
   console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
+    + `${Object.keys(DATA.texts).length} other texts, `
     + `${Object.keys(DATA.conditions).length} condition pages`);
 });

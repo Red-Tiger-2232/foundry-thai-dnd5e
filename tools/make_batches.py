@@ -1,34 +1,12 @@
 """Split untranslated SRD 2014 spells into balanced batch files work/in/batch_N.json."""
 import json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
 root = pathlib.Path(__file__).resolve().parent.parent
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 src = json.loads((root / "extract/spells.json").read_text(encoding="utf-8"))
 done = json.loads((root / "data/spells.json").read_text(encoding="utf-8"))
 
-def facts(sy):
-    f = {"level": sy["level"], "school": sy["school"],
-         "duration": f'{sy["duration"].get("value","")} {sy["duration"]["units"]}'.strip(),
-         "range": f'{sy["range"].get("value","") or ""} {sy["range"]["units"]}'.strip(),
-         "properties": sy.get("properties", [])}
-    t = sy.get("target", {}).get("template", {})
-    if t.get("type"): f["area"] = f'{t.get("size")} ft {t["type"]}'
-    if sy.get("materials", {}).get("value"): f["materials"] = sy["materials"]["value"]
-    acts = []
-    for a in sy.get("activities", {}).values():
-        d = {"type": a["type"], "name": a.get("name", "")}
-        if a.get("attack"): d["attack"] = a["attack"].get("type")
-        if a.get("save"): d["save"] = a["save"].get("ability")
-        dmg = a.get("damage", {})
-        parts = dmg.get("parts") or []
-        if parts:
-            d["damage"] = [(p.get("custom", {}).get("formula") if p.get("custom", {}).get("enabled") else
-                            f'{p.get("number") or ""}d{p.get("denomination")}{("+" + p["bonus"]) if p.get("bonus") else ""}')
-                           + " " + "/".join(p.get("types", [])) for p in parts]
-            if dmg.get("onSave"): d["onSave"] = dmg["onSave"]
-        if a.get("healing"): d["healing"] = True
-        acts.append(d)
-    f["activities"] = acts
-    return f
+from spellfacts import facts
 
 items = [r for r in src if r["key"].startswith("!items!") and r["type"] == "spell" and r["_id"] not in done]
 items.sort(key=lambda r: -len(r["system"]["description"]["value"]))
