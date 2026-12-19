@@ -641,7 +641,7 @@
           },
           "school": {
             "hint": "ให้เลือกเฉพาะคาถาจากโรงเรียนเหล่านี้",
-            "label": "โรงเรียนเวท"
+            "label": "สำนักเวท"
           },
           "subtype": {
             "label": "ชนิดย่อย"
@@ -1967,7 +1967,7 @@
   "DND5E.ConDiseased": "ติดโรค",
   "DND5E.ConExhaustion": "เหนื่อยล้า",
   "DND5E.ConFrightened": "หวาดกลัว",
-  "DND5E.ConGrappled": "ถูกจับล็อก",
+  "DND5E.ConGrappled": "ถูกจับยึด",
   "DND5E.ConIncapacitated": "ไร้สมรรถภาพ",
   "DND5E.ConInvisible": "ล่องหน",
   "DND5E.ConParalyzed": "เป็นอัมพาต",
@@ -3352,7 +3352,7 @@
         "Observatory": "หอดูดาว",
         "Pub": "โรงเตี๊ยม",
         "Reliquary": "ห้องเก็บวัตถุศักดิ์สิทธิ์",
-        "Demiplane": "มิติย่อย",
+        "Demiplane": "ระนาบย่อย",
         "Guildhall": "หอสมาคม",
         "Sanctum": "ห้องศักดิ์สิทธิ์ส่วนตัว",
         "WarRoom": "ห้องวางแผนรบ"
@@ -3644,7 +3644,7 @@
       "Grassland": "ทุ่งหญ้า",
       "Hill": "เนินเขา",
       "Mountain": "ภูเขา",
-      "Planar": "ต่างภพ",
+      "Planar": "ต่างระนาบ",
       "Swamp": "หนองน้ำ",
       "Underdark": "โลกใต้พิภพ",
       "Underwater": "ใต้น้ำ",
@@ -4896,7 +4896,7 @@
   "DND5E.ScalingFormula": "สูตรที่เพิ่ม",
   "DND5E.ScalingMode": "โหมดการเพิ่ม",
   "DND5E.ScalingValue": "ค่าที่เพิ่ม",
-  "DND5E.School": "โรงเรียนเวท",
+  "DND5E.School": "สำนักเวท",
   "DND5E.SchoolAbj": "สายป้องกัน",
   "DND5E.SchoolCon": "สายอัญเชิญ",
   "DND5E.SchoolDiv": "สายพยากรณ์",
@@ -5136,7 +5136,7 @@
     "Formula": "สูตร",
     "Range": "ระยะ",
     "Roll": "ทอย",
-    "School": "โรงเรียนเวท",
+    "School": "สำนักเวท",
     "Target": "เป้า",
     "Time": "เวลา"
   },
@@ -5182,7 +5182,7 @@
   "DND5E.SpellProgThird": "ผู้ร่าย 1/3 ขั้น",
   "DND5E.SpellProgression": "ความก้าวหน้าคาถา",
   "DND5E.SpellsSearch": "ค้นหาคาถา",
-  "DND5E.SpellSchool": "โรงเรียนเวท",
+  "DND5E.SpellSchool": "สำนักเวท",
   "DND5E.SpellScroll": "ม้วนคาถา",
   "DND5E.SpellSlotExpended": "ช่องคาถาที่ใช้ไป",
   "DND5E.SpellSlotN.one": "ช่องคาถาระดับ {n}",
@@ -6226,7 +6226,7 @@
     "Categories": {
       "Any": "ใดก็ได้",
       "Arcana": "เวทมนตร์",
-      "Armaments": "อาวุธยุทธภัณฑ์",
+      "Armaments": "อาวุธและเกราะ",
       "Implements": "เครื่องใช้",
       "Individual": "รายบุคคล",
       "None": "ไม่มี",
@@ -6992,7 +6992,7 @@
         "Alphabetical": "ตามตัวอักษรแรก",
         "Level": "ตามเลเวล",
         "None": "ไม่จัดกลุ่ม",
-        "School": "ตามโรงเรียนเวท"
+        "School": "ตามสำนักเวท"
       },
       "IdentifierHint": "Identifier ควรตรงกับที่กำหนดในเอกสารที่เกี่ยวข้อง (ถ้ามี) เช่น ถ้าสร้างรายการคาถาของคลาส Wizard ให้ใช้ identifier 'wizard'",
       "Type": {
