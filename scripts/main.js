@@ -55,11 +55,11 @@ function textEntry(english) {
   return DATA.texts[h] ?? null;
 }
 
-function spellHTML(entry) {
+function spellHTML(entry, enName) {
   let box = "";
   if ( showGmBox && entry.gm?.length ) {
     const lines = entry.gm.map(l => `<li>${escapeHTML(l)}</li>`).join("");
-    box = `<div class="thai-dnd5e-gm"><p class="thai-dnd5e-gm-title">${escapeHTML(entry.th)}`
+    box = `<div class="thai-dnd5e-gm"><p class="thai-dnd5e-gm-title">${escapeHTML(showThaiNames || !enName ? entry.th : enName)}`
       + ` <span>· ใครทอยอะไร</span></p><ul>${lines}</ul></div>`;
   }
   return `<div class="thai-dnd5e" lang="th">${box}${entry.desc}</div>`;
@@ -115,7 +115,7 @@ function translateItem(item) {
     entry = id && DATA.spells[id];
   }
   entry ||= textEntry(description.value);
-  if ( entry ) description.value = spellHTML(entry);
+  if ( entry ) description.value = spellHTML(entry, item.name);
 }
 
 function meaningHTML(name) {
@@ -271,7 +271,7 @@ function thaiAbilitySkillNames() {
   };
   englishOf = new Map();
   for ( const [k, a] of Object.entries(CONFIG.DND5E.abilities) ) {
-    const th = ABILITY_TH[k]; if ( !th ) continue;
+    const th = ABILITY_TH[k]; if ( !th || englishAbilities ) continue;
     englishOf.set(th[0], ENGLISH_LABELS[k] ?? k); englishOf.set(th[1], (ENGLISH_LABELS[k] ?? k));
     set(LABEL_KEYS.abilities[k]?.label, th[0]); set(LABEL_KEYS.abilities[k]?.abbreviation, th[1]);
   }
@@ -281,6 +281,43 @@ function thaiAbilitySkillNames() {
     englishOf.set(th, enName);
     set(LABEL_KEYS.skills[k], th);
   }
+}
+// Ability scores in English everywhere (Strength, DEX...): players who know the game read the
+// English words; the Thai is on hover. Skills stay English too unless Thai names are on.
+let englishAbilities = false;
+const ABILITY_EN = { "พละกำลัง": "Strength", "ความคล่องแคล่ว": "Dexterity", "ความอึด": "Constitution",
+  "สติปัญญา": "Intelligence", "ปัญญาญาณ": "Wisdom", "เสน่ห์": "Charisma" };
+const ABILITY_WORD = new RegExp(`(?<=(?:ทอยเซฟ|เซฟ|เช็ก|ค่า|ความสามารถ|โบนัส|และ|หรือ|แทน|เพิ่ม|ลด|>|\\(|,|^)\\s?)(${Object.keys(ABILITY_EN).join("|")})`, "g");
+const TH_CHAR = /[\u0E00-\u0E7F]/;
+function englishAbilityText(v) {
+  if ( typeof v !== "string" || !v.includes("<") && !TH_CHAR.test(v) ) return v;
+  return v.replace(ABILITY_WORD, (m, w, off, str) => {
+    const en = ABILITY_EN[w];
+    const before = TH_CHAR.test(str[off - 1] ?? "") ? " " : "";
+    const after = TH_CHAR.test(str[off + m.length] ?? "") ? " " : "";
+    return before + en + after;
+  });
+}
+function englishAbilityData() {
+  const walk = o => {
+    if ( !o || typeof o !== "object" ) return;
+    for ( const k of Object.keys(o) ) {
+      const v = o[k];
+      if ( typeof v === "string" ) o[k] = englishAbilityText(v); else walk(v);
+    }
+  };
+  for ( const key of ["spells", "texts", "conditions", "fields", "activities"] ) walk(DATA[key]);
+  // Don't turn English ability words in descriptions into Thai.
+  const ABBR = /^(str|dex|con|int|wis|cha|strength|dexterity|constitution|intelligence|wisdom|charisma)\b/i;
+  for ( const k of Object.keys(DATA.terms ?? {}) ) {
+    if ( ABBR.test(k) || Object.hasOwn(ABILITY_EN, DATA.terms[k]) ) delete DATA.terms[k];
+  }
+}
+function englishLabels() {
+  const fb = key => foundry.utils.getProperty(game.i18n._fallback, key) ?? game.i18n._fallback?.[key];
+  const set = (key, v) => { if ( !key || !v ) return; foundry.utils.setProperty(game.i18n.translations, key, v); game.i18n.translations[key] = v; };
+  if ( englishAbilities ) for ( const keys of Object.values(LABEL_KEYS.abilities) ) { set(keys.label, fb(keys.label)); set(keys.abbreviation, fb(keys.abbreviation)); }
+  if ( !showThaiNames ) for ( const key of Object.values(LABEL_KEYS.skills) ) set(key, fb(key));
 }
 const LABEL_KEYS = { abilities: {}, skills: {} };
 const ENGLISH_LABELS = {};
@@ -292,7 +329,7 @@ function captureLabelKeys() {
 }
 function relabelConfig() {
   for ( const [k, a] of Object.entries(CONFIG.DND5E.abilities) ) {
-    const keys = LABEL_KEYS.abilities[k]; if ( !keys || !ABILITY_TH[k] ) continue;
+    const keys = LABEL_KEYS.abilities[k]; if ( !keys ) continue;
     a.label = game.i18n.localize(keys.label); a.abbreviation = game.i18n.localize(keys.abbreviation);
   }
   for ( const [k, sk] of Object.entries(CONFIG.DND5E.skills) ) {
@@ -453,20 +490,28 @@ Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "thaiNames", {
     name: "ไทยทั้งหมด: ชื่อเป็นภาษาไทย (ชี้เมาส์เห็นชื่ออังกฤษ)",
     hint: "แสดงชื่อค่าสถานะ ทักษะ คาถา ไอเทม ความสามารถ เอฟเฟกต์ มอนสเตอร์ บทกฎ ตาราง และโฟลเดอร์เป็นภาษาไทย ชื่อตัวละครผู้เล่นคงเดิม ชี้เมาส์ที่ชื่อแล้วเห็นชื่ออังกฤษ ต้องตั้งภาษาเป็นไทย (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: false, requiresReload: true
+  });
+  game.settings.register(MODULE_ID, "englishAbilities", {
+    name: "ค่าความสามารถเป็นภาษาอังกฤษ (Strength, DEX …)",
+    hint: "แสดงค่าความสามารถทั้ง 6 เป็นภาษาอังกฤษทั้งบนชีต การ์ดทอย และในคำอธิบาย เช่น \"ทอยเซฟ Dexterity\" แทน \"ทอยเซฟความคล่องแคล่ว\" ชี้ที่ชื่อบนชีตแล้วเห็นความหมายไทย (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
   if ( !game.settings.get(MODULE_ID, "enabled") ) return;
+  englishAbilities = game.settings.get(MODULE_ID, "englishAbilities");
+  if ( englishAbilities ) englishAbilityData();
   showThaiNames = game.settings.get(MODULE_ID, "thaiNames") && game.settings.get("core", "language") === "th";
+  captureLabelKeys();
+  Hooks.once("i18nInit", englishLabels);
+  if ( game.settings.get("core", "language") === "th" ) Hooks.once("i18nInit", spacedLists);
+  Hooks.once("setup", relabelConfig);
   if ( showThaiNames ) {
-    captureLabelKeys();
     Hooks.once("i18nInit", () => {
       // English names come from the fallback (English) dictionary.
       for ( const [k, keys] of Object.entries(LABEL_KEYS.abilities) ) ENGLISH_LABELS[k] = foundry.utils.getProperty(game.i18n._fallback, keys.label) ?? game.i18n._fallback?.[keys.label];
       for ( const [k, key] of Object.entries(LABEL_KEYS.skills) ) ENGLISH_LABELS[k] = foundry.utils.getProperty(game.i18n._fallback, key) ?? game.i18n._fallback?.[key];
       thaiAbilitySkillNames();
     });
-    Hooks.once("setup", relabelConfig);
-    Hooks.once("i18nInit", spacedLists);
     thaiCanvasNames();
   }
   showGmBox = game.settings.get(MODULE_ID, "gmBox");

@@ -40,7 +40,7 @@ def walk(o):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     root = pathlib.Path(__file__).resolve().parent.parent
-    files = [root / f"data/{n}.json" for n in ("texts", "spells", "names", "activities", "meanings", "conditions", "terms")] + [root / "lang/th.json"]
+    files = [root / f"data/{n}.json" for n in ("texts", "spells", "names", "activities", "meanings", "conditions", "terms", "fields")] + [root / "lang/th.json", root / "lang/th-core.json"]
     for f in files:
         raw = f.read_text(encoding="utf-8"); d = json.loads(raw); nd = walk(d)
         n = sum(raw.count(a) for a, _ in RULES)
