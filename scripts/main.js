@@ -246,6 +246,7 @@ function thaiizeText(root, skip = SKIP) {
 }
 const TITLE_SEL = ".name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
 let showThaiNames = false;
+let showParen = false;
 const thaiName = en => PCS.has(en) ? undefined : (DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined));
 function addThaiNames(root) {
   for ( const el of root.querySelectorAll(TITLE_SEL) ) {
@@ -271,6 +272,12 @@ function addThaiNames(root) {
       el.after(line);
     } else {
       if ( !el.closest("[data-tooltip], [data-tooltip-html]") || el.dataset.tooltip !== undefined ) el.dataset.tooltip = th;
+      // Lists and chat cards: "Spear (หอก)".
+      if ( showParen && !el.matches(".subtitle, .document-name") && !el.querySelector(":scope > .thai-dnd5e-paren") ) {
+        const paren = document.createElement("span");
+        paren.className = "thai-dnd5e-paren"; paren.textContent = ` (${th})`;
+        el.append(paren);
+      }
       // Item/spell sheet header: Thai name in a small line under the English name.
       if ( el.matches(".identity-info .document-name, .sheet-header .document-name") && !el.parentElement.querySelector(":scope > .thai-dnd5e-subname") ) {
         const sub = document.createElement("div");
@@ -550,10 +557,16 @@ Hooks.once("init", () => {
     hint: "แสดงค่าความสามารถทั้ง 6 เป็นภาษาอังกฤษทั้งบนชีต การ์ดทอย และในคำอธิบาย เช่น \"ทอยเซฟ Dexterity\" แทน \"ทอยเซฟความคล่องแคล่ว\" ชี้ที่ชื่อบนชีตแล้วเห็นความหมายไทย (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
+  game.settings.register(MODULE_ID, "thaiParen", {
+    name: "ชื่อไทยในวงเล็บหลังชื่ออังกฤษ",
+    hint: "ในรายการอาวุธ อุปกรณ์ คาถา และความสามารถบนชีต และบนการ์ดแชท แสดงเป็น \"Spear (หอก)\" (ใช้เมื่อไม่ได้เปิดชื่อเป็นภาษาไทย) (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: true, requiresReload: true
+  });
   if ( !game.settings.get(MODULE_ID, "enabled") ) return;
   englishAbilities = game.settings.get(MODULE_ID, "englishAbilities");
   if ( englishAbilities ) englishAbilityData();
   showThaiNames = game.settings.get(MODULE_ID, "thaiNames") && game.settings.get("core", "language") === "th";
+  showParen = !showThaiNames && game.settings.get(MODULE_ID, "thaiParen");
   captureLabelKeys();
   Hooks.once("i18nInit", englishLabels);
   if ( game.settings.get("core", "language") === "th" ) Hooks.once("i18nInit", spacedLists);
