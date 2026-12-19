@@ -65,10 +65,24 @@ function spellHTML(entry) {
   return `<div class="thai-dnd5e" lang="th">${box}${entry.desc}</div>`;
 }
 
+// Activity button labels ("Tie Knot" -> "ผูกปม (Tie Knot)") and their short chat-card lines.
+function translateActivities(item) {
+  const activities = item.system?.activities;
+  if ( !activities?.size ) return;
+  for ( const activity of activities ) {
+    const name = DATA.activities?.names?.[activity.name];
+    if ( name ) activity.name = name;
+    const flavor = activity.description?.chatFlavor;
+    const th = flavor && DATA.activities?.flavors?.[flavor.trim()];
+    if ( th ) activity.description.chatFlavor = th;
+  }
+}
+
 function translateItem(item) {
+  if ( item.getFlag?.(MODULE_ID, "keepEnglish") ) return;
+  translateActivities(item);
   const description = item.system?.description;
   if ( !description?.value ) return;
-  if ( item.getFlag?.(MODULE_ID, "keepEnglish") ) return;
   let entry = null;
   if ( item.type === "spell" ) {
     const id = spellSourceId(item);

@@ -2,7 +2,7 @@
 import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 out = {}
-for name in ("spells", "conditions", "texts", "meanings"):
+for name in ("spells", "conditions", "texts", "meanings", "activities", "names", "terms"):
     f = root / "data" / f"{name}.json"
     d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     d.pop("_note", None)
