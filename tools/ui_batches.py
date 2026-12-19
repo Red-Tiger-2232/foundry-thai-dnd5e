@@ -15,6 +15,16 @@ if sys.argv[1] == "make":
 elif sys.argv[1] == "build":
     th = {}
     for f in sorted((root / "work/out").glob("ui_*.json")): th.update(json.loads(f.read_text(encoding="utf-8")))
+    # one term per concept across the 4 batches (whole-string by English, then safe substrings)
+    WHOLE = {"Activity": "แอคทิวิตี", "Activities": "แอคทิวิตี", "Enchantment": "Enchantment", "Charges": "ชาร์จ",
+             "Loot": "ของมีค่า", "Effect": "เอฟเฟกต์", "LR": "LR", "SR": "SR", "Species": "เผ่าพันธุ์",
+             "Recharge": "Recharge", "Traits": "คุณลักษณะ", "TMP": "TMP"}
+    SUB = [("การเสริมมนตร์", "Enchantment"), ("ประจุ", "ชาร์จ"), ("ของใช้สิ้นเปลือง", "ของสิ้นเปลือง")]
+    for r in rows:
+        k = r["key"]
+        if k not in th: continue
+        if r["en"] in WHOLE: th[k] = WHOLE[r["en"]]
+        for a, b in SUB: th[k] = th[k].replace(a, b)
     out = {}; missing = 0
     for r in rows:
         v = th.get(r["key"])

@@ -95,3 +95,7 @@ input เป็น array ของ `{key, path, en}` ผลลัพธ์เป
 - คงอังกฤษ: ตัวย่อ (STR, DEX, AC, HP, DC, CR, XP, ft, lb, gp), ชื่อ ability (Strength ...), ชื่อ skill (Acrobatics ...), ชื่อสภาวะ, ชนิดความเสียหาย, ประเภทสิ่งมีชีวิต, ขนาด, โรงเรียนเวท (Evocation ...), Initiative, Concentration, Advantage/Disadvantage, Hit Dice, Inspiration, ชื่อคลาส
 - แปล: Short Rest → พักสั้น, Long Rest → พักยาว, Spell Slot → ช่องคาถา, Proficiency Bonus → โบนัสความชำนาญ, Proficient → ชำนาญ, Saving Throw → ทอยเซฟ, Ability Check → เช็กความสามารถ, Attack → โจมตี, Damage → ความเสียหาย, Healing → ฟื้นฟู, Inventory → ไอเทม, Features → ความสามารถ, Spells → คาถา, Biography → ประวัติ, Speed → ความเร็ว, Level → เลเวล, Uses → จำนวนครั้ง, Recovery → การฟื้น, Equipped → สวมใส่, Prepared → เตรียมแล้ว, Action → แอคชัน, Bonus Action → Bonus Action, Reaction → รีแอคชัน, Settings → ตั้งค่า, Configure → ตั้งค่า, Delete → ลบ, Create → สร้าง
 - ข้อความว่าง ("") ให้คงเป็น "" ได้
+
+## หมายเหตุสำคัญ
+- ป้ายลิงก์ `{...}` ที่เป็นชื่อสกิล คาถา ไอเทม ให้คงเป็นชื่ออังกฤษล้วน **ห้ามเติมคำแปลไทยในวงเล็บ** เช่น `{Rage (โกรธคลั่ง)}` ตัวตรวจไม่นับป้ายลิงก์แล้ว ไม่ต้องดันให้ผ่าน
+- ถ้าตัวตรวจยังขึ้น looks untranslated ทั้งที่แปลครบแล้ว (ข้อความเป็นชื่อเฉพาะเกือบทั้งหมด) ให้ปล่อยไว้แล้วแจ้งในรายงาน ห้ามเติมคำเพื่อให้ผ่าน
