@@ -402,6 +402,7 @@ function processNode(el) {
   const blocks = el.matches(".thai-dnd5e") ? [el] : el.querySelectorAll(".thai-dnd5e");
   for ( const b of blocks ) thaiizeText(b);
   if ( showThaiNames && !el.closest("#tooltip") ) { thaiizeText(el, SKIP_UI); thaiizeAttributes(el); }
+  else if ( !showThaiNames ) addNameLabelTips(el);
 }
 // Names that only live in attributes: hover text (aria-label behind an empty data-tooltip),
 // titles and placeholders. Our own English hovers carry data-thai-en and are left alone.
@@ -420,6 +421,20 @@ function thaiizeAttributes(root) {
         el.dataset.tooltipHtml = `<strong>${escapeHTML(th)}</strong><span class="thai-dnd5e-name">${escapeHTML(v)}</span>`;
       }
     }
+  }
+}
+// Icon-only tiles (container tiles on the inventory tab): the hover label is the aria-label name.
+function addNameLabelTips(root) {
+  const els = root.matches?.("[aria-label][data-tooltip='']") ? [root] : [];
+  els.push(...root.querySelectorAll("[aria-label][data-tooltip='']"));
+  for ( const el of els ) {
+    if ( el.dataset.tooltipHtml || el.closest("#tooltip") ) continue;
+    const en = el.getAttribute("aria-label").trim();
+    const th = thaiName(en);
+    if ( !th ) continue;
+    el.dataset.tooltipHtml = showParen
+      ? `${escapeHTML(en)} <span class="thai-dnd5e-paren">(${escapeHTML(th)})</span>`
+      : `<strong>${escapeHTML(en)}</strong><span class="thai-dnd5e-name">${escapeHTML(th)}</span>`;
   }
 }
 function startDisplayLayer() {
