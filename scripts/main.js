@@ -78,10 +78,34 @@ function translateItem(item) {
   if ( entry ) description.value = spellHTML(entry);
 }
 
+function meaningHTML(name) {
+  const m = DATA.meanings[name];
+  return m ? `<p class="thai-dnd5e-meaning"><strong>แปลว่า</strong> ${escapeHTML(m)}</p>` : "";
+}
+
 function translatePage(page) {
-  if ( !RULE_PACKS.has(page.parent?.pack) ) return;
-  const html = DATA.conditions[page.id];
-  if ( html && page.text ) page.text.content = `<div class="thai-dnd5e" lang="th">${html}</div>`;
+  if ( !RULE_PACKS.has(page.parent?.pack) || !page.text ) return;
+  const current = page.text.content ?? "";
+  if ( current.startsWith('<div class="thai-dnd5e"') ) return;
+  const html = DATA.conditions[page.id] ?? textEntry(current)?.desc;
+  const meaning = page.type === "rule" ? meaningHTML(page.name) : "";
+  if ( html || meaning ) page.text.content = `<div class="thai-dnd5e" lang="th">${meaning}${html ?? current}</div>`;
+}
+
+// Roll cards say e.g. "เช็ก Wisdom (Perception)": hovering the line shows what the words mean.
+function addRollTooltip(message, html) {
+  const sys = message.system ?? {};
+  const names = [];
+  if ( sys.skill ) names.push(CONFIG.DND5E.skills[sys.skill]?.label);
+  if ( sys.ability ) names.push(CONFIG.DND5E.abilities[sys.ability]?.label);
+  const lines = names.filter(n => n && DATA.meanings[n])
+    .map(n => `<p><strong>${escapeHTML(n)}</strong> ${escapeHTML(DATA.meanings[n])}</p>`);
+  if ( !lines.length ) return;
+  const el = html.querySelector(".flavor-text");
+  if ( !el ) return;
+  el.dataset.tooltipHtml = `<div class="thai-dnd5e" lang="th">${lines.join("")}</div>`;
+  el.dataset.tooltipDirection = "LEFT";
+  el.classList.add("thai-dnd5e-hint");
 }
 
 // Run after base data and again after derived data: dnd5e fills some descriptions
@@ -114,6 +138,7 @@ Hooks.once("init", () => {
   showGmBox = game.settings.get(MODULE_ID, "gmBox");
   wrapPrepare(CONFIG.Item.documentClass, translateItem);
   wrapPrepare(CONFIG.JournalEntryPage.documentClass, translatePage);
+  Hooks.on("renderChatMessageHTML", addRollTooltip);
   console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
     + `${Object.keys(DATA.texts).length} other texts, `
     + `${Object.keys(DATA.conditions).length} condition pages`);

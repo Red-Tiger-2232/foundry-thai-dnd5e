@@ -12,3 +12,5 @@
 .thai-dnd5e-gm li { margin: 1px 0; }
 /* Thai has no spaces between words: justified text stretches the few spaces it has. */
 .thai-dnd5e, .thai-dnd5e p, .thai-dnd5e li { text-align: left; }
+.thai-dnd5e-meaning { margin: 0 0 4px; padding-bottom: 4px; border-bottom: 1px dashed rgba(127,127,127,0.5); }
+.thai-dnd5e-hint { cursor: help; text-decoration: underline dotted; }

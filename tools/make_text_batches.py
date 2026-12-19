@@ -9,7 +9,9 @@ GROUPS = {
   "spells24": ["spells24"],
   "items": ["items", "equipment24", "tradegoods"],
   "monsters": ["monsterfeatures", "monsterfeatures24", "monsters", "actors24"],
+  "rules": ["content24", "rules"],  # rule pages: the hover tooltips for skills, abilities, glossary terms
 }
+conditions = set(json.loads((root / "data/conditions.json").read_text(encoding="utf-8")))
 group, target = sys.argv[1], int(sys.argv[2])
 done = set()
 tp = root / "data/texts.json"
@@ -25,8 +27,11 @@ entries = {}
 for p in GROUPS[group]:
     for r in json.loads((root / f"extract/{p}.json").read_text(encoding="utf-8")):
         kind = r["key"].split("!")[1]
-        if kind not in ("items", "actors.items"): continue
-        v = (r.get("system", {}).get("description") or {}).get("value") or ""
+        if kind == "journal.pages":
+            if group != "rules" or r["type"] != "rule" or r["_id"] in conditions: continue
+            v = (r.get("text") or {}).get("content") or ""
+        elif kind not in ("items", "actors.items"): continue
+        else: v = (r.get("system", {}).get("description") or {}).get("value") or ""
         if not v.strip(): continue
         h = text_hash(norm(v))
         if h in done or h in entries: continue
