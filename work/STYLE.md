@@ -201,3 +201,15 @@ input `{en, n, ctx}` (`ctx` คือประโยครอบคำ) ผล�
 - ถ้าเป็นชื่อสถานที่/ระนาบ/เทพ/ภาษา ให้ทับศัพท์หรือใช้ชื่อไทยที่สวย (Underdark → ใต้พิภพ, Feywild → แดนภูต, Shadowfell → แดนเงา, Nine Hells → นรกเก้าชั้น, Dwarvish → ภาษาคนแคระ)
 - ถ้าเป็นเศษคำที่ไม่ควรแทน (ส่วนของโค้ด, ชื่อเว็บ, ลิขสิทธิ์ เช่น Creative Commons, Free Rules, Foundry) หรือคำทั่วไปที่แทนแล้วผิดความหมายบ่อย ให้ใส่ "" (ข้าม)
 ตรวจ: `python -I tools/check_gl.py work/in/<file> work/out/<file>`
+
+## fld_N: ข้อความสั้นในไอเทม/คาถา/ความสามารถ (วัตถุดิบคาถา เงื่อนไข เป้าหมายพิเศษ คำใบ้ advancement ฯลฯ)
+input `{en, field, item}` (`field` บอกว่าเป็นช่องไหน `item` คือของชิ้นไหน) ผลลัพธ์ `{"<en>": "<ไทย>"}` ครบทุก key
+- ไทยล้วนตาม terms.json/names.json คงตัวเลข ลูกเต๋า (1d6) และ `[[...]]`, `@...[...]` ไว้ตรงตัว
+- materials.value คือวัตถุดิบคาถา เช่น "a Holy Symbol worth 5+ GP" → "เครื่องรางศักดิ์สิทธิ์ มูลค่า 5+ เหรียญทอง"
+- activation.condition เช่น "Deal damage with any Cleric cantrip" → "สร้างความเสียหายด้วยคาถาระดับ 0 ของนักบวช"
+- advancement hint/name เป็นคำใบ้ตอนเลือกตัวเลือกเลเวลอัป เขียนให้ผู้เล่นใหม่เข้าใจ
+ตรวจ: `python -I tools/check_fld.py work/in/<file> work/out/<file>`
+
+## chat_N: คำอธิบายสั้นบนการ์ดแชทของ NPC และคำอธิบายไอเทมที่ยังไม่ระบุตัว (HTML)
+input `{en, field, item}` ผลลัพธ์ `{"<en>": "<ไทย HTML>"}` ครบทุก key แปลเนื้อความเป็นไทย คง HTML tag, class, `[[lookup @name lowercase]]{monster}` และ enricher ทุกตัวไว้ตรงตัว
+ตรวจ: `python -I tools/check_fld.py work/in/<file> work/out/<file>`

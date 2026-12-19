@@ -78,9 +78,35 @@ function translateActivities(item) {
   }
 }
 
+// Short texts outside the description (spell materials, conditions, hints...), matched by exact English.
+function swapField(obj, key) {
+  const v = obj?.[key];
+  if ( typeof v === "string" && v ) { const th = DATA.fields?.[v] ?? DATA.fields?.[v.trim()]; if ( th ) obj[key] = th; }
+}
+function translateFields(item) {
+  const sys = item.system;
+  if ( !sys || !DATA.fields ) return;
+  swapField(sys.materials, "value"); swapField(sys, "requirements");
+  swapField(sys.unidentified, "name"); swapField(sys.unidentified, "description");
+  swapField(sys.description, "chat");
+  swapField(sys.target?.affects, "special"); swapField(sys.activation, "condition");
+  swapField(sys.range, "special"); swapField(sys.duration, "special");
+  for ( const a of sys.activities ?? [] ) {
+    swapField(a.activation, "condition"); swapField(a.target?.affects, "special");
+    swapField(a.description, "chatFlavor"); swapField(a.roll, "name");
+    swapField(a.range, "special"); swapField(a.duration, "special");
+    for ( const pr of a.profiles ?? [] ) swapField(pr, "name");
+  }
+  const adv = sys.advancement;
+  for ( const a of (Array.isArray(adv) ? adv : Object.values(adv ?? {})) ) {
+    swapField(a, "hint"); swapField(a, "title");
+  }
+}
+
 function translateItem(item) {
   if ( item.getFlag?.(MODULE_ID, "keepEnglish") ) return;
   translateActivities(item);
+  translateFields(item);
   const description = item.system?.description;
   if ( !description?.value ) return;
   let entry = null;
@@ -113,7 +139,12 @@ const PCS = new Set(DATA.pcs ?? []);
 function buildWords() {
   for ( const a of game.actors ?? [] ) if ( a.type === "character" ) PCS.add(a.name);
   wordMap = new Map();
-  for ( const [en, th] of Object.entries(DATA.names ?? {}) ) if ( en.length >= 4 && !PCS.has(en) ) wordMap.set(en, th);
+  for ( const [en, th] of Object.entries(DATA.names ?? {}) ) {
+    if ( en.length < 4 || PCS.has(en) ) continue;
+    wordMap.set(en, th);
+    // "goblin warrior" in running text: multi-word names also match in lower case.
+    if ( en.includes(" ") && !wordMap.has(en.toLowerCase()) ) wordMap.set(en.toLowerCase(), th);
+  }
   for ( const [en, th] of Object.entries(DATA.terms ?? {}) ) {
     if ( en.startsWith("_") ) continue;
     wordMap.set(en, th); wordMap.set(en.toLowerCase(), th);
@@ -130,7 +161,9 @@ function lookupWord(m) {
 const SKIP = "script, style, code, [contenteditable], prose-mirror, textarea, .thai-dnd5e-term, .thai-dnd5e-name";
 // Whole-interface pass (Thai names mode): also leave tooltips (they show the English on purpose),
 // text being edited, and chat input alone.
-const SKIP_UI = SKIP + ", #tooltip, pre, .editor, #chat-message, .chat-form, [data-no-thai]";
+// Chat text people typed themselves stays as written; system cards and rolls are translated.
+const SKIP_UI = SKIP + ", #tooltip, pre, #chat-message, .chat-form, [data-no-thai], "
+  + ".chat-message .message-content:not(:has(.chat-card, .dice-roll, .card-header, .dnd5e2))";
 function thaiizeText(root, skip = SKIP) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const nodes = [];
@@ -150,7 +183,7 @@ function thaiizeText(root, skip = SKIP) {
     if ( single && wordRE.exec(whole)?.[0].length === whole.length ) {
       wordRE.lastIndex = 0;
       node.nodeValue = text.replace(whole, single);
-      if ( !plain && !parent.childElementCount ) parent.dataset.tooltip = whole;
+      if ( !plain && !parent.childElementCount ) { parent.dataset.tooltip = whole; parent.dataset.thaiEn = ""; }
       continue;
     }
     wordRE.lastIndex = 0;
@@ -200,7 +233,7 @@ function addThaiNames(root) {
         const line = document.createElement("span");
         line.className = "thai-dnd5e-name"; line.textContent = en;
         el.after(line);
-      } else if ( !el.parentElement?.closest("[data-tooltip], [data-tooltip-html]") ) el.dataset.tooltip = en;
+      } else if ( !el.parentElement?.closest("[data-tooltip], [data-tooltip-html]") ) { el.dataset.tooltip = en; el.dataset.thaiEn = ""; }
     } else if ( inTooltip ) {
       const line = document.createElement("span");
       line.className = "thai-dnd5e-name"; line.textContent = th;
@@ -227,7 +260,7 @@ function addEnglishHover(root) {
   for ( const [el, en] of hits ) {
     if ( !el || el.dataset.tooltip !== undefined || el.closest("#tooltip, [data-tooltip-html], [data-reference-tooltip]") ) continue;
     if ( el.childElementCount ) continue;
-    el.dataset.tooltip = en;
+    el.dataset.tooltip = en; el.dataset.thaiEn = "";
   }
 }
 function thaiAbilitySkillNames() {
@@ -271,7 +304,26 @@ function processNode(el) {
   addThaiNames(el);
   const blocks = el.matches(".thai-dnd5e") ? [el] : el.querySelectorAll(".thai-dnd5e");
   for ( const b of blocks ) thaiizeText(b);
-  if ( showThaiNames && !el.closest("#tooltip") ) thaiizeText(el, SKIP_UI);
+  if ( showThaiNames && !el.closest("#tooltip") ) { thaiizeText(el, SKIP_UI); thaiizeAttributes(el); }
+}
+// Names that only live in attributes: hover text (aria-label behind an empty data-tooltip),
+// titles and placeholders. Our own English hovers carry data-thai-en and are left alone.
+function thaiizeAttributes(root) {
+  const els = root.matches?.("[aria-label], [title], [placeholder], [data-tooltip]") ? [root] : [];
+  els.push(...root.querySelectorAll("[aria-label], [title], [placeholder], [data-tooltip]"));
+  for ( const el of els ) {
+    if ( el.dataset.thaiEn !== undefined || el.closest(SKIP_UI) ) continue;
+    for ( const attr of ["aria-label", "title", "placeholder", "data-tooltip"] ) {
+      const v = el.getAttribute(attr)?.trim();
+      if ( !v || !/[A-Za-z]{2}/.test(v) || /[\u0E00-\u0E7F]/.test(v) ) continue;
+      const th = lookupWord(v);
+      if ( !th ) continue;
+      el.setAttribute(attr, th);
+      if ( attr === "aria-label" && el.dataset.tooltip === "" ) {
+        el.dataset.tooltipHtml = `<strong>${escapeHTML(th)}</strong><span class="thai-dnd5e-name">${escapeHTML(v)}</span>`;
+      }
+    }
+  }
 }
 function startDisplayLayer() {
   buildWords();
