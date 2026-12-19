@@ -16,3 +16,6 @@
 .thai-dnd5e-hint { cursor: help; text-decoration: underline dotted; }
 .thai-dnd5e-term { border-bottom: 1px dotted rgba(127,127,127,0.7); cursor: help; }
 .thai-dnd5e-name { display: block; font-size: 0.85em; opacity: 0.85; }
+.thai-dnd5e-subname { font-size: 0.8em; opacity: 0.8; margin-top: -2px; }
+.thai-dnd5e-meaning-tip { max-width: 320px; text-align: left; }
+.thai-dnd5e-meaning-tip p { margin: 4px 0 0; }

@@ -149,9 +149,23 @@ function buildWords() {
     if ( en.startsWith("_") ) continue;
     wordMap.set(en, th); wordMap.set(en.toLowerCase(), th);
   }
+  // English-names mode: names, skills, abilities, conditions and rule words stay English in the
+  // text (players say "roll Arcana"); hovering shows the Thai.
+  KEEP_EN = new Set();
+  if ( !showThaiNames ) {
+    const CONDS = ["Blinded", "Charmed", "Deafened", "Exhaustion", "Frightened", "Grappled", "Incapacitated", "Invisible",
+      "Paralyzed", "Petrified", "Poisoned", "Prone", "Restrained", "Stunned", "Unconscious",
+      "AC", "DC", "HP", "CR", "XP", "STR", "DEX", "CON", "INT", "WIS", "CHA"];
+    for ( const k of [...Object.keys(DATA.names ?? {}), ...Object.keys(DATA.meanings ?? {}), ...CONDS] ) KEEP_EN.add(k.toLowerCase());
+  }
   const keys = [...new Set([...wordMap.keys()].map(k => k.toLowerCase()))].sort((a, b) => b.length - a.length);
   const esc = k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   wordRE = new RegExp(`(?<![A-Za-z])(${keys.map(esc).join("|")})(?![A-Za-z])`, "gi");
+}
+let KEEP_EN = new Set();
+function hoverFor(en, th) {
+  const key = Object.keys(DATA.meanings ?? {}).find(k => k.toLowerCase() === en.toLowerCase());
+  return key ? `<strong>${escapeHTML(th)}</strong><p>${escapeHTML(DATA.meanings[key])}</p>` : null;
 }
 function lookupWord(m) {
   // Names match with their own capitals; game terms match any case.
@@ -182,6 +196,14 @@ function thaiizeText(root, skip = SKIP) {
     const single = whole.length && lookupWord(whole);
     if ( single && wordRE.exec(whole)?.[0].length === whole.length ) {
       wordRE.lastIndex = 0;
+      if ( KEEP_EN.has(whole.toLowerCase()) ) {
+        if ( !plain && !parent.childElementCount ) {
+          const html = hoverFor(whole, single);
+          if ( html ) parent.dataset.tooltipHtml = html; else parent.dataset.tooltip = single;
+          parent.dataset.thaiEn = "";
+        }
+        continue;
+      }
       node.nodeValue = text.replace(whole, single);
       if ( !plain && !parent.childElementCount ) { parent.dataset.tooltip = whole; parent.dataset.thaiEn = ""; }
       continue;
@@ -200,7 +222,16 @@ function thaiizeText(root, skip = SKIP) {
         continue;
       }
       frag.append(text.slice(last, m.index));
-      if ( plain ) frag.append(th);
+      if ( KEEP_EN.has(m[0].toLowerCase()) ) {
+        if ( plain ) frag.append(m[0]);
+        else {
+          const span = document.createElement("span");
+          span.className = "thai-dnd5e-term"; span.textContent = m[0];
+          const html = hoverFor(m[0], th);
+          if ( html ) span.dataset.tooltipHtml = html; else span.dataset.tooltip = th;
+          frag.append(span);
+        }
+      } else if ( plain ) frag.append(th);
       else {
         const span = document.createElement("span");
         span.className = "thai-dnd5e-term"; span.dataset.tooltip = m[0]; span.textContent = th;
@@ -238,8 +269,14 @@ function addThaiNames(root) {
       const line = document.createElement("span");
       line.className = "thai-dnd5e-name"; line.textContent = th;
       el.after(line);
-    } else if ( !el.closest("[data-tooltip], [data-tooltip-html]") ) {
-      el.dataset.tooltip = th;
+    } else {
+      if ( !el.closest("[data-tooltip], [data-tooltip-html]") || el.dataset.tooltip !== undefined ) el.dataset.tooltip = th;
+      // Item/spell sheet header: Thai name in a small line under the English name.
+      if ( el.matches(".identity-info .document-name, .sheet-header .document-name") && !el.parentElement.querySelector(":scope > .thai-dnd5e-subname") ) {
+        const sub = document.createElement("div");
+        sub.className = "thai-dnd5e-subname"; sub.textContent = th;
+        el.after(sub);
+      }
     }
   }
   if ( showThaiNames ) addEnglishHover(root);
@@ -336,9 +373,25 @@ function relabelConfig() {
     const key = LABEL_KEYS.skills[k]; if ( key ) sk.label = game.i18n.localize(key);
   }
 }
+// English labels with no hover of their own (Strength, STR, Advantage...): hover shows the Thai meaning.
+const ABBR_FULL = { STR: "Strength", DEX: "Dexterity", CON: "Constitution", INT: "Intelligence", WIS: "Wisdom", CHA: "Charisma" };
+function addMeaningTips(root) {
+  const els = root.querySelectorAll?.("a, span, label, h3, h4, div, li, strong, th, td") ?? [];
+  for ( const el of els ) {
+    if ( el.childElementCount || el.dataset.tooltip !== undefined || el.dataset.tooltipHtml !== undefined ) continue;
+    const text = el.textContent.trim();
+    if ( !text || text.length > 24 ) continue;
+    const key = ABBR_FULL[text.toUpperCase()] ?? text;
+    const m = DATA.meanings?.[key];
+    if ( !m || el.closest("[data-tooltip-html], [data-reference-tooltip], #tooltip, .thai-dnd5e-term") ) continue;
+    el.dataset.tooltipHtml = `<div class="thai-dnd5e-meaning-tip"><strong>${escapeHTML(key)}</strong>`
+      + `<p><strong>แปลว่า</strong> ${escapeHTML(m)}</p></div>`;
+  }
+}
 function processNode(el) {
   if ( !(el instanceof HTMLElement) ) return;
   addThaiNames(el);
+  addMeaningTips(el);
   const blocks = el.matches(".thai-dnd5e") ? [el] : el.querySelectorAll(".thai-dnd5e");
   for ( const b of blocks ) thaiizeText(b);
   if ( showThaiNames && !el.closest("#tooltip") ) { thaiizeText(el, SKIP_UI); thaiizeAttributes(el); }
