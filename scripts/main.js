@@ -227,8 +227,17 @@ function addRollTooltip(message, html) {
 function swapHTML(obj, key) {
   const v = obj?.[key];
   if ( typeof v !== "string" || !v || v.startsWith('<div class="thai-dnd5e"') ) return;
-  const e = textEntry(v);
-  if ( e?.desc ) obj[key] = `<div class="thai-dnd5e" lang="th">${e.desc}</div>`;
+  let e = textEntry(v), tail = "";
+  if ( !e ) {
+    // dnd5e appends a token-art credit to many premade biographies at runtime.
+    const i = v.search(/<p>(?:<em>)?\s*Token artwork by/);
+    if ( i >= 0 ) {
+      const head = v.slice(0, i).trim();
+      e = head.replace(/<[^>]+>/g, "").trim() ? textEntry(head) : { desc: head };
+      tail = v.slice(i).replaceAll("Token artwork by", "ภาพโทเคนโดย");
+    }
+  }
+  if ( e && (e.desc || tail) ) obj[key] = `<div class="thai-dnd5e" lang="th">${e.desc}${tail}</div>`;
 }
 const translateEffect = effect => swapHTML(effect, "description");
 const translateActor = actor => swapHTML(actor.system?.details?.biography, "value");

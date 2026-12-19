@@ -21,8 +21,8 @@
     "vehiclePl": "ยานพาหนะ"
   },
   "TYPES.ActiveEffect": {
-    "enchantment": "Enchantment",
-    "enchantmentPl": "Enchantment"
+    "enchantment": "การเสริมเวท",
+    "enchantmentPl": "การเสริมเวท"
   },
   "TYPES.ChatMessage": {
     "item": "ข้อความไอเทม",
@@ -86,7 +86,7 @@
   "DND5E.AbbreviationKg": "kg",
   "DND5E.AbbreviationLR": "LR",
   "DND5E.AbbreviationLevel": "เลเวล",
-  "DND5E.AbbreviationLbs": "lbs.",
+  "DND5E.AbbreviationLbs": "ปอนด์",
   "DND5E.AbbreviationSR": "SR",
   "DND5E.ABILITY": {
     "Configure": {
@@ -277,8 +277,8 @@
         "Label": "แอคชัน"
       },
       "BonusAction": {
-        "Header": "Bonus Action",
-        "Label": "Bonus Action"
+        "Header": "แอคชันเสริม",
+        "Label": "แอคชันเสริม"
       },
       "Crew": {
         "Counted": {
@@ -300,16 +300,16 @@
         "Label": "ชั่วโมง"
       },
       "Lair": {
-        "Header": "Lair Action",
-        "Label": "Lair Action"
+        "Header": "แอคชันรัง",
+        "Label": "แอคชันรัง"
       },
       "Legendary": {
         "Counted": {
           "one": "Legendary Action {number} ครั้ง",
           "other": "Legendary Action {number} ครั้ง"
         },
-        "Header": "Legendary Action",
-        "Label": "Legendary Action"
+        "Header": "แอคชันตำนาน",
+        "Label": "แอคชันตำนาน"
       },
       "LongRest": {
         "Label": "จบพักยาว"
@@ -323,8 +323,8 @@
           "one": "Mythic Action {number} ครั้ง",
           "other": "Mythic Action {number} ครั้ง"
         },
-        "Header": "Mythic Action",
-        "Label": "Mythic Action"
+        "Header": "แอคชันปรัมปรา",
+        "Label": "แอคชันปรัมปรา"
       },
       "Reaction": {
         "Header": "รีแอคชัน",
@@ -405,7 +405,7 @@
       "visibility": {
         "identifier": {
           "hint": "identifier ของคลาสที่ใช้จำกัดเลเวล ถ้าเว้นว่างจะใช้เลเวลตัวละคร",
-          "label": "Class Identifier"
+          "label": "รหัสคลาส"
         },
         "label": "การมองเห็น",
         "level": {
@@ -467,7 +467,7 @@
       "Details": "รายละเอียดการเพิ่มค่า",
       "EffectTargetHint": "ค่านี้ถูกปรับโดย Active Effect ค่าสุดท้ายจะเป็น {value}",
       "Feat": {
-        "ASIName": "Feat Ability Score Improvement",
+        "ASIName": "ฟีต: เพิ่มค่าความสามารถ",
         "Hint": "ลาก feat มาวางที่นี่เพื่อเลือก feat แทนการเพิ่มค่าความสามารถ"
       },
       "FIELDS": {
@@ -506,15 +506,15 @@
         "DescriptionEpicRecommendation": "<p>คุณได้ feat Epic Boon หรือ feat อื่นที่คุณมีคุณสมบัติตามที่เลือก แนะนำ {recommendation}</p>",
         "DescriptionLegacy": "<p>เมื่อถึงเลเวล {firstLevelOrdinal} และอีกครั้งที่เลเวล {otherLevelsOrdinal} คุณเพิ่มค่าความสามารถที่เลือก 1 ค่าได้ 2 แต้ม หรือเพิ่ม 2 ค่า ค่าละ 1 แต้ม ตามปกติ ความสามารถนี้เพิ่มค่าความสามารถเกิน {maxAbilityScore} ไม่ได้</p><p>ถ้าใช้กฎ feat เสริม คุณเลือก feat ที่ต้องการแทนความสามารถนี้ได้</p>",
         "DescriptionModern": "<p>คุณได้ feat Ability Score Improvement หรือ feat อื่นที่คุณมีคุณสมบัติตามที่เลือก และได้ความสามารถนี้อีกครั้งที่เลเวล {class} {otherLevels}</p>",
-        "Name": "Ability Score Improvement"
+        "Name": "เพิ่มค่าความสามารถ"
       },
       "LockedHint": "ปรับค่าไม่ได้เมื่อเลือก feat แล้ว",
       "PointsRemaining": {
         "one": "เหลือ {points} แต้ม",
         "other": "เหลือ {points} แต้ม"
       },
-      "Title": "Ability Score Improvement",
-      "TitleEpic": "Epic Boon",
+      "Title": "เพิ่มค่าความสามารถ",
+      "TitleEpic": "พรระดับมหากาพย์",
       "Warning": {
         "Type": "เลือกได้เฉพาะความสามารถประเภท \"feat\""
       }
@@ -784,7 +784,7 @@
           }
         },
         "identifier": {
-          "label": "Identifier"
+          "label": "รหัส"
         },
         "scale": {
           "label": "สเกล"
@@ -794,7 +794,7 @@
         }
       },
       "Hint": "ค่าเดียวที่เปลี่ยนตามเลเวลคลาส ใช้ในสูตรทอยได้ (เช่น ลูกเต๋า martial arts ของ Monk)",
-      "Title": "Scale Value",
+      "Title": "ค่าตามเลเวล",
       "Type": {
         "CR": {
           "FIELDS": {
@@ -803,7 +803,7 @@
             }
           },
           "Hint": "ใช้แทน challenge rating ของสิ่งมีชีวิต สำหรับความสามารถอย่าง Wild Shape",
-          "Label": "Challenge Rating"
+          "Label": "ระดับความท้าทาย"
         },
         "Dice": {
           "FIELDS": {
@@ -950,7 +950,7 @@
         },
         "Expertise": {
           "Hint": "ได้ expertise ในสิ่งที่ชำนาญอยู่แล้ว",
-          "Label": "Expertise"
+          "Label": "เชี่ยวชาญ"
         },
         "Force": {
           "Hint": "ได้ expertise ไม่ว่าเดิมจะชำนาญระดับไหน",
@@ -958,7 +958,7 @@
         },
         "Mastery": {
           "Hint": "ได้ mastery กับอาวุธที่ชำนาญอยู่แล้ว",
-          "Label": "Mastery"
+          "Label": "ท่าเฉพาะอาวุธ"
         },
         "Upgrade": {
           "Hint": "ได้ความชำนาญถ้ายังไม่มี ถ้ามีแล้วจะได้ expertise",
@@ -969,7 +969,7 @@
       "Title": "คุณลักษณะ"
     }
   },
-  "DND5E.Advantage": "Advantage",
+  "DND5E.Advantage": "ได้เปรียบ",
   "DND5E.AdvantageMode": "โหมด Advantage",
   "DND5E.ADVENTURE": {
     "Finished": {
@@ -988,21 +988,21 @@
     }
   },
   "DND5E.Age": "อายุ",
-  "DND5E.Alignment": "Alignment",
-  "DND5E.AlignmentCE": "Chaotic Evil",
-  "DND5E.AlignmentCG": "Chaotic Good",
-  "DND5E.AlignmentCN": "Chaotic Neutral",
-  "DND5E.AlignmentLE": "Lawful Evil",
-  "DND5E.AlignmentLG": "Lawful Good",
-  "DND5E.AlignmentLN": "Lawful Neutral",
-  "DND5E.AlignmentNE": "Neutral Evil",
-  "DND5E.AlignmentNG": "Neutral Good",
-  "DND5E.AlignmentTN": "True Neutral",
+  "DND5E.Alignment": "แนวทางศีลธรรม",
+  "DND5E.AlignmentCE": "ไร้ระเบียบ ฝ่ายชั่ว",
+  "DND5E.AlignmentCG": "ไร้ระเบียบ ฝ่ายดี",
+  "DND5E.AlignmentCN": "ไร้ระเบียบ เป็นกลาง",
+  "DND5E.AlignmentLE": "มีระเบียบ ฝ่ายชั่ว",
+  "DND5E.AlignmentLG": "มีระเบียบ ฝ่ายดี",
+  "DND5E.AlignmentLN": "มีระเบียบ เป็นกลาง",
+  "DND5E.AlignmentNE": "เป็นกลาง ฝ่ายชั่ว",
+  "DND5E.AlignmentNG": "เป็นกลาง ฝ่ายดี",
+  "DND5E.AlignmentTN": "เป็นกลางแท้",
   "DND5E.Amount": "จำนวน",
   "DND5E.Appearance": "รูปลักษณ์",
   "DND5E.Apply": "ใช้",
   "DND5E.AttributeScores": "ค่าคุณสมบัติ",
-  "DND5E.Attunement": "Attunement",
+  "DND5E.Attunement": "ผูกพัน",
   "DND5E.AttunementMax": "ไอเทมที่ผูกพันได้สูงสุด",
   "DND5E.AttunementNone": "ไม่ต้อง Attunement",
   "DND5E.AttunementOptional": "Attunement ไม่บังคับ",
@@ -1015,8 +1015,8 @@
       "Height": "สูง",
       "Length": "ยาว",
       "Radius": "รัศมี",
-      "SizeSimple": "{number}-{unit}",
-      "SizeType": "{type} {number}-{unit}",
+      "SizeSimple": "ขนาด {number} {unit}",
+      "SizeType": "{type} ขนาด {number} {unit}",
       "Thickness": "หนา",
       "Width": "กว้าง"
     },
@@ -1040,14 +1040,14 @@
     "Calculation": {
       "Armored": "เกราะที่สวมใส่",
       "Custom": "กำหนดเอง",
-      "Draconic": "Draconic Resilience",
+      "Draconic": "ความทนทานแบบมังกร",
       "Label": "วิธีคำนวณ",
-      "Mage": "Mage Armor",
+      "Mage": "เกราะเวท",
       "Natural": "เกราะธรรมชาติ",
       "Unarmored": "ไม่สวมเกราะ",
-      "UnarmoredBarbarian": "Unarmored Defense (Barbarian)",
-      "UnarmoredBard": "Unarmored Defense (Bard)",
-      "UnarmoredMonk": "Unarmored Defense (Monk)"
+      "UnarmoredBarbarian": "ป้องกันไร้เกราะ (บาร์บาเรียน)",
+      "UnarmoredBard": "ป้องกันไร้เกราะ (บาร์ด)",
+      "UnarmoredMonk": "ป้องกันไร้เกราะ (มองก์)"
     },
     "Condition": {
       "Positive": "ต้องมี{type}",
@@ -1277,7 +1277,7 @@
       "Title": "Bastion ถูกโจมตี"
     },
     "Configuration": {
-      "Name": "Bastion",
+      "Name": "ป้อมปราการ",
       "Label": "ตั้งค่า Bastion",
       "Hint": "ตัวเลือกตั้งค่าต่าง ๆ ของระบบ Bastion ตาม DMG 2024"
     },
@@ -1307,14 +1307,14 @@
       "Claimed": "รับแล้ว",
       "Unclaimed": "ยังไม่รับ"
     },
-    "Label": "Bastion",
+    "Label": "ป้อมปราการ",
     "Reminder": {
       "Elapsed": "ผ่านมา {time} แล้วตั้งแต่เทิร์น bastion ล่าสุด",
       "Triggered": "ถึงเทิร์น bastion แล้ว",
       "Unknown": "ผ่านมาสักพักแล้วตั้งแต่เทิร์น bastion ล่าสุด"
     },
     "Summary": {
-      "Gold": "{value} ({claimed})",
+      "Gold": "{value} (รับแล้ว {claimed})",
       "NoOrders": "เทิร์นนี้ไม่ได้สั่งงาน facility พิเศษ",
       "Order": "{link} ทำคำสั่ง <strong>{order}</strong> เสร็จแล้ว"
     },
@@ -1338,7 +1338,7 @@
   "DND5E.BiographyPublicEdit": "แก้ไขประวัติสาธารณะ",
   "DND5E.Bonds": "สายสัมพันธ์",
   "DND5E.Bonus": "โบนัส",
-  "DND5E.BonusAction": "Bonus Action",
+  "DND5E.BonusAction": "แอคชันเสริม",
   "DND5E.BonusActionAbbr": "BA",
   "DND5E.BonusAttack": "โบนัสโจมตี",
   "DND5E.BonusDamage": "โบนัสความเสียหาย",
@@ -1449,37 +1449,37 @@
     "Gregorian": "ปฏิทินเกรกอเรียน",
     "Greyhawk": {
       "Day": {
-        "Starday": "Starday",
-        "Sunday": "Sunday",
-        "Moonday": "Moonday",
-        "Godsday": "Godsday",
-        "Waterday": "Waterday",
-        "Earthday": "Earthday",
-        "Freeday": "Freeday"
+        "Starday": "วันดารา",
+        "Sunday": "วันตะวัน",
+        "Moonday": "วันจันทรา",
+        "Godsday": "วันเทพ",
+        "Waterday": "วันวารี",
+        "Earthday": "วันพสุธา",
+        "Freeday": "วันอิสระ"
       },
       "Festival": {
-        "Needfest": "Needfest",
-        "Growfest": "Growfest",
-        "Richfest": "Richfest",
-        "Brewfest": "Brewfest"
+        "Needfest": "เทศกาลขัดสน",
+        "Growfest": "เทศกาลเติบโต",
+        "Richfest": "เทศกาลอุดม",
+        "Brewfest": "เทศกาลหมักเหล้า"
       },
       "Formatters": {
         "MonthDay": "{B} {d}",
         "MonthDayYear": "{B} {d}, {y}"
       },
       "Month": {
-        "Fireseek": "Fireseek",
-        "Readying": "Readying",
-        "Coldeven": "Coldeven",
-        "Planting": "Planting",
-        "Flocktime": "Flocktime",
-        "Wealsun": "Wealsun",
-        "Reaping": "Reaping",
-        "Godmonth": "Godmonth",
-        "Harvester": "Harvester",
-        "Patchwall": "Patchwall",
-        "Readyreat": "Ready’reat",
-        "Sunsebb": "Sunsebb"
+        "Fireseek": "เดือนแสวงไฟ",
+        "Readying": "เดือนเตรียมการ",
+        "Coldeven": "เดือนเย็นสม",
+        "Planting": "เดือนเพาะปลูก",
+        "Flocktime": "เดือนฝูงนก",
+        "Wealsun": "เดือนตะวันอุดม",
+        "Reaping": "เดือนเก็บเกี่ยว",
+        "Godmonth": "เดือนเทพ",
+        "Harvester": "เดือนนักเก็บเกี่ยว",
+        "Patchwall": "เดือนกำแพงปะ",
+        "Readyreat": "เดือนเตรียมถอย",
+        "Sunsebb": "เดือนตะวันลับ"
       },
       "Name": "ปฏิทิน Greyhawk",
       "Season": {
@@ -1503,43 +1503,43 @@
         "Ten": "วันที่ 10"
       },
       "Festival": {
-        "Midwinter": "Midwinter",
-        "Greengrass": "Greengrass",
-        "Midsummer": "Midsummer",
-        "Shieldmeet": "Shieldmeet",
-        "Highharvestide": "Highharvestide",
-        "FeastOfTheMoon": "The Feast of the Moon"
+        "Midwinter": "เทศกาลกลางฤดูหนาว",
+        "Greengrass": "เทศกาลหญ้าเขียว",
+        "Midsummer": "เทศกาลกลางฤดูร้อน",
+        "Shieldmeet": "เทศกาลชุมนุมโล่",
+        "Highharvestide": "เทศกาลเก็บเกี่ยวใหญ่",
+        "FeastOfTheMoon": "งานฉลองแห่งจันทรา"
       },
       "Formatters": {
         "DayMonth": "{d} {B}",
         "DayMonthYear": "{d} {B} {y} DR",
-        "FestivalDayYear": "{day} {y} DR"
+        "FestivalDayYear": "{day} ปี {y} DR"
       },
       "Month": {
-        "Hammer": "Hammer",
-        "HammerCommon": "Deepwinter",
-        "Alturiak": "Alturiak",
-        "AlturiakCommon": "The Claw of Winter",
-        "Ches": "Ches",
-        "ChesCommon": "The Claw of the Sunsets",
-        "Tarsakh": "Tarsakh",
-        "TarsakhCommon": "The Claw of the Storms",
-        "Mirtul": "Mirtul",
-        "MirtulCommon": "The Melting",
-        "Kythorn": "Kythorn",
-        "KythornCommon": "The Time of Flowers",
-        "Flamerule": "Flamerule",
-        "FlameruleCommon": "Summertide",
-        "Eleasis": "Eleasis",
-        "EleasisCommon": "Highsun",
-        "Eleint": "Eleint",
-        "EleintCommon": "The Fading",
-        "Marpenoth": "Marpenoth",
-        "MarpenothCommon": "Leaffall",
-        "Uktar": "Uktar",
-        "UktarCommon": "The Rotting",
-        "Nightal": "Nightal",
-        "NightalCommon": "The Drawing Down"
+        "Hammer": "เดือนค้อน",
+        "HammerCommon": "หนาวจัด",
+        "Alturiak": "อัลทูริแอก",
+        "AlturiakCommon": "กรงเล็บแห่งฤดูหนาว",
+        "Ches": "เชส",
+        "ChesCommon": "กรงเล็บแห่งอาทิตย์อัสดง",
+        "Tarsakh": "ทาร์ซัค",
+        "TarsakhCommon": "กรงเล็บแห่งพายุ",
+        "Mirtul": "เมอร์ทูล",
+        "MirtulCommon": "หิมะละลาย",
+        "Kythorn": "ไคธอร์น",
+        "KythornCommon": "ฤดูดอกไม้บาน",
+        "Flamerule": "เฟลมรูล",
+        "FlameruleCommon": "กลางฤดูร้อน",
+        "Eleasis": "เอเลียซิส",
+        "EleasisCommon": "ตะวันสูง",
+        "Eleint": "เอเลนท์",
+        "EleintCommon": "ฤดูโรยรา",
+        "Marpenoth": "มาร์เพนอธ",
+        "MarpenothCommon": "ใบไม้ร่วง",
+        "Uktar": "อุคทาร์",
+        "UktarCommon": "ฤดูเน่าเปื่อย",
+        "Nightal": "ไนทัล",
+        "NightalCommon": "ฟ้ามืดเร็ว"
       },
       "Name": "ปฏิทิน Harptos (Forgotten Realms)",
       "Season": {
@@ -1551,31 +1551,31 @@
     },
     "Khorvaire": {
       "Day": {
-        "Sul": "Sul",
-        "Mol": "Mol",
-        "Zol": "Zol",
-        "Wir": "Wir",
-        "Zor": "Zor",
-        "Far": "Far",
-        "Sar": "Sar"
+        "Sul": "ซุล",
+        "Mol": "มอล",
+        "Zol": "โซล",
+        "Wir": "เวียร์",
+        "Zor": "ซอร์",
+        "Far": "ฟาร์",
+        "Sar": "ซาร์"
       },
       "Formatters": {
         "DayMonth": "{d} {B}",
         "DayMonthYear": "{d} {B} {y} YK"
       },
       "Month": {
-        "Zarantyr": "Zarantyr",
-        "Olarune": "Olarune",
-        "Therendor": "Therendor",
-        "Eyre": "Eyre",
-        "Dravago": "Dravago",
-        "Nymm": "Nymm",
-        "Lharvion": "Lharvion",
-        "Barrakas": "Barrakas",
-        "Rhaan": "Rhaan",
-        "Sypheros": "Sypheros",
-        "Aryth": "Aryth",
-        "Vult": "Vult"
+        "Zarantyr": "ซารันเทียร์",
+        "Olarune": "โอลารูน",
+        "Therendor": "เธเรนดอร์",
+        "Eyre": "แอร์",
+        "Dravago": "ดราวาโก",
+        "Nymm": "นิมม์",
+        "Lharvion": "ลาร์เวียน",
+        "Barrakas": "บาร์รากัส",
+        "Rhaan": "ราอัน",
+        "Sypheros": "ซิเฟรอส",
+        "Aryth": "อาริธ",
+        "Vult": "วุลท์"
       },
       "Name": "ปฏิทิน Khorvaire (Eberron)",
       "Season": {
@@ -1699,7 +1699,7 @@
     }
   },
   "DND5E.Challenge": "ความท้าทาย",
-  "DND5E.ChallengeRating": "Challenge Rating",
+  "DND5E.ChallengeRating": "ระดับความท้าทาย",
   "DND5E.CHARACTER": {
     "FIELDS": {
       "traits": {
@@ -1709,7 +1709,7 @@
               "label": "Weapon Mastery โบนัส"
             },
             "value": {
-              "label": "Weapon Mastery"
+              "label": "ท่าเฉพาะอาวุธ"
             }
           }
         }
@@ -1781,7 +1781,7 @@
       "Targets": "เป้า"
     },
     "Targets": {
-      "Count": "{number}× {name}"
+      "Count": "{name} {number} ตัว"
     },
     "TURN": {
       "NoCombatant": "ผู้ร่วมต่อสู้ไม่อยู่แล้ว!"
@@ -1804,7 +1804,7 @@
           "hint": "โบนัสที่บวกเข้าทุกเช็กจากแอคทิวิตีนี้"
         },
         "dc": {
-          "label": "Difficulty Class",
+          "label": "ค่าความยาก (DC)",
           "calculation": {
             "label": "วิธีคิด DC",
             "hint": "วิธีหรือความสามารถที่ใช้คิด DC"
@@ -1830,7 +1830,7 @@
     },
     "FIELDS": {
       "hd": {
-        "label": "Hit Die",
+        "label": "ลูกเต๋า HP",
         "additional": {
           "label": "Hit Dice เพิ่มเติม",
           "hint": "สูตร Hit Dice ที่คลาสนี้มีเพิ่มจากจำนวนปกติ"
@@ -1858,7 +1858,7 @@
     }
   },
   "DND5E.ClassAdd": "เพิ่มคลาส",
-  "DND5E.ClassIdentifier": "Class Identifier",
+  "DND5E.ClassIdentifier": "รหัสคลาส",
   "DND5E.ClassIdentifierHint": "ข้อมูลคลาสนี้ใช้ในสูตรทอยได้ด้วย <strong>@classes.{identifier}</strong>",
   "DND5E.ClassLevels": "เลเวลคลาส",
   "DND5E.ClassMakeOriginal": "คลาสแรก",
@@ -1892,7 +1892,7 @@
     },
     "Filters": {
       "Label": "ตัวกรอง",
-      "Grouped": "{type} ({group})",
+      "Grouped": "{type} (กลุ่ม {group})",
       "HasDarkvision": "มี Darkvision",
       "HasSpellcasting": "ร่ายเวทได้",
       "SearchResults": "ผลการค้นหา"
@@ -1924,7 +1924,7 @@
       "Hint": "เลือกว่า compendium pack ใดจะแสดงเนื้อหาใน compendium browser"
     },
     "Tabs": {
-      "Feat.other": "Feat",
+      "Feat.other": "ฟีต",
       "Item.other": "ไอเทม",
       "Monster.other": "มอนสเตอร์"
     },
@@ -1955,29 +1955,29 @@
   "DND5E.ContextMenuActionExpendCharge": "ใช้ชาร์จ",
   "DND5E.ContextMenuActionCharge": "เติมชาร์จ",
   "DND5E.ContextMenuActionUnprepare": "เลิกเตรียม",
-  "DND5E.ContextMenuActionAttune": "Attune",
+  "DND5E.ContextMenuActionAttune": "ผูกพัน",
   "DND5E.ContextMenuActionUnattune": "เลิก Attune",
   "DND5E.ContextMenuActionEnable": "เปิดใช้",
   "DND5E.ContextMenuActionDisable": "ปิดใช้",
   "DND5E.ContextMenuActionView": "ดู",
   "DND5E.Contiguous": "ต่อเนื่องกัน",
-  "DND5E.ConBlinded": "Blinded",
-  "DND5E.ConCharmed": "Charmed",
-  "DND5E.ConDeafened": "Deafened",
-  "DND5E.ConDiseased": "Diseased",
-  "DND5E.ConExhaustion": "Exhaustion",
-  "DND5E.ConFrightened": "Frightened",
-  "DND5E.ConGrappled": "Grappled",
-  "DND5E.ConIncapacitated": "Incapacitated",
-  "DND5E.ConInvisible": "Invisible",
-  "DND5E.ConParalyzed": "Paralyzed",
-  "DND5E.ConPetrified": "Petrified",
-  "DND5E.ConPoisoned": "Poisoned",
-  "DND5E.ConProne": "Prone",
-  "DND5E.ConRestrained": "Restrained",
-  "DND5E.ConStunned": "Stunned",
-  "DND5E.ConUnconscious": "Unconscious",
-  "DND5E.Concentration": "Concentration",
+  "DND5E.ConBlinded": "ตาบอด",
+  "DND5E.ConCharmed": "ถูกเสน่ห์",
+  "DND5E.ConDeafened": "หูหนวก",
+  "DND5E.ConDiseased": "ติดโรค",
+  "DND5E.ConExhaustion": "เหนื่อยล้า",
+  "DND5E.ConFrightened": "หวาดกลัว",
+  "DND5E.ConGrappled": "ถูกจับล็อก",
+  "DND5E.ConIncapacitated": "ไร้สมรรถภาพ",
+  "DND5E.ConInvisible": "ล่องหน",
+  "DND5E.ConParalyzed": "เป็นอัมพาต",
+  "DND5E.ConPetrified": "กลายเป็นหิน",
+  "DND5E.ConPoisoned": "ติดพิษ",
+  "DND5E.ConProne": "ล้มลง",
+  "DND5E.ConRestrained": "ถูกพันธนาการ",
+  "DND5E.ConStunned": "มึนงง",
+  "DND5E.ConUnconscious": "หมดสติ",
+  "DND5E.Concentration": "สมาธิ",
   "DND5E.CONCENTRATION": {
     "Abbreviation": "C",
     "Action": {
@@ -1990,13 +1990,13 @@
     "Description": "คุณกำลังรักษา Concentration กับผลของ {type} '{name}'",
     "Duration": {
       "Scalar": "Concentration นานสุด {duration}",
-      "Special": "Concentration, {durationLc}"
+      "Special": "ใช้สมาธิ {durationLc}"
     },
     "EndChoice": "คุณกำลัง Concentration กับผลจากมากกว่า 1 แหล่ง เลือกผลที่จะจบ",
     "FIELDS": {
       "attributes": {
         "concentration": {
-          "label": "Concentration",
+          "label": "สมาธิ",
           "limit": {
             "label": "จำนวน Concentration สูงสุด"
           },
@@ -2043,7 +2043,7 @@
   "DND5E.ConsumeType": "หมวดการใช้",
   "DND5E.ConsumeAmmunition": "กระสุน",
   "DND5E.ConsumeAttribute": "ค่าคุณสมบัติ",
-  "DND5E.ConsumeHitDice": "Hit Dice",
+  "DND5E.ConsumeHitDice": "ลูกเต๋า HP",
   "DND5E.ConsumeHitDiceLargest": "ใหญ่สุดที่มี",
   "DND5E.ConsumeHitDiceLargestLong": "Hit Dice ใหญ่สุดที่มี",
   "DND5E.ConsumeHitDiceSmallest": "เล็กสุดที่มี",
@@ -2258,16 +2258,16 @@
         "Warning": "ค่า {attribute}"
       },
       "HitDice": {
-        "Label": "Hit Dice",
+        "Label": "ลูกเต๋า HP",
         "PromptDecrease": "ใช้ Hit Die?",
         "PromptIncrease": "คืน Hit Die?",
         "PromptHintDecrease": "ใช้ <strong>{cost}</strong> {denomination} {die} (เหลือ {available})",
         "PromptHintIncrease": "คืน <strong>{cost}</strong> {denomination} {die}",
-        "Warning": "Hit Dice {denomination}"
+        "Warning": "ลูกเต๋า HP {denomination}"
       },
       "HitDie": {
-        "one": "Hit Die",
-        "other": "Hit Dice"
+        "one": "ลูกเต๋า HP",
+        "other": "ลูกเต๋า HP"
       },
       "ItemUses": {
         "Label": "จำนวนครั้งของไอเทม",
@@ -2323,43 +2323,43 @@
   "DND5E.CoverTotal": "ทั้งตัว",
   "DND5E.Cost": "ราคา",
   "DND5E.CostGP": "ราคา (GP)",
-  "DND5E.CreatureAberration": "Aberration",
-  "DND5E.CreatureAberrationPl": "Aberration",
-  "DND5E.CreatureBeast": "Beast",
-  "DND5E.CreatureBeastPl": "Beast",
-  "DND5E.CreatureCelestial": "Celestial",
-  "DND5E.CreatureCelestialPl": "Celestial",
-  "DND5E.CreatureConstruct": "Construct",
-  "DND5E.CreatureConstructPl": "Construct",
-  "DND5E.CreatureDragon": "Dragon",
-  "DND5E.CreatureDragonPl": "Dragon",
-  "DND5E.CreatureElemental": "Elemental",
-  "DND5E.CreatureElementalPl": "Elemental",
-  "DND5E.CreatureFey": "Fey",
-  "DND5E.CreatureFeyPl": "Fey",
-  "DND5E.CreatureFiend": "Fiend",
-  "DND5E.CreatureFiendPl": "Fiend",
-  "DND5E.CreatureGiant": "Giant",
-  "DND5E.CreatureGiantPl": "Giant",
-  "DND5E.CreatureHumanoid": "Humanoid",
-  "DND5E.CreatureHumanoidPl": "Humanoid",
-  "DND5E.CreatureMonstrosity": "Monstrosity",
-  "DND5E.CreatureMonstrosityPl": "Monstrosity",
-  "DND5E.CreatureOoze": "Ooze",
-  "DND5E.CreatureOozePl": "Ooze",
-  "DND5E.CreaturePlant": "Plant",
-  "DND5E.CreaturePlantPl": "Plant",
+  "DND5E.CreatureAberration": "สิ่งวิปลาส",
+  "DND5E.CreatureAberrationPl": "สิ่งวิปลาส",
+  "DND5E.CreatureBeast": "สัตว์",
+  "DND5E.CreatureBeastPl": "สัตว์",
+  "DND5E.CreatureCelestial": "ชาวสวรรค์",
+  "DND5E.CreatureCelestialPl": "ชาวสวรรค์",
+  "DND5E.CreatureConstruct": "หุ่นกล",
+  "DND5E.CreatureConstructPl": "หุ่นกล",
+  "DND5E.CreatureDragon": "มังกร",
+  "DND5E.CreatureDragonPl": "มังกร",
+  "DND5E.CreatureElemental": "ภูตธาตุ",
+  "DND5E.CreatureElementalPl": "ภูตธาตุ",
+  "DND5E.CreatureFey": "ภูตพราย",
+  "DND5E.CreatureFeyPl": "ภูตพราย",
+  "DND5E.CreatureFiend": "ปีศาจ",
+  "DND5E.CreatureFiendPl": "ปีศาจ",
+  "DND5E.CreatureGiant": "ยักษ์",
+  "DND5E.CreatureGiantPl": "ยักษ์",
+  "DND5E.CreatureHumanoid": "ร่างคน",
+  "DND5E.CreatureHumanoidPl": "ร่างคน",
+  "DND5E.CreatureMonstrosity": "สัตว์ประหลาด",
+  "DND5E.CreatureMonstrosityPl": "สัตว์ประหลาด",
+  "DND5E.CreatureOoze": "เมือก",
+  "DND5E.CreatureOozePl": "เมือก",
+  "DND5E.CreaturePlant": "พืช",
+  "DND5E.CreaturePlantPl": "พืช",
   "DND5E.CreatureType": "ประเภทสิ่งมีชีวิต",
   "DND5E.CreatureTypeTitle": "ตั้งค่าประเภทสิ่งมีชีวิต",
   "DND5E.CreatureSwarm": "ฝูง (Swarm)",
   "DND5E.CreatureSwarmSize": "ขนาดฝูง",
   "DND5E.CreatureSwarmPhrase": "ฝูง {type} ขนาด {size}",
-  "DND5E.CreatureTag": "{size} {type}, {alignment}",
+  "DND5E.CreatureTag": "{type} ขนาด {size}, {alignment}",
   "DND5E.CreatureTypeConfig": "ตั้งค่าประเภทสิ่งมีชีวิต",
   "DND5E.CreatureTypeSelectorCustom": "ประเภทกำหนดเอง",
   "DND5E.CreatureTypeSelectorSubtype": "ประเภทย่อย",
-  "DND5E.CreatureUndead": "Undead",
-  "DND5E.CreatureUndeadPl": "Undead",
+  "DND5E.CreatureUndead": "ผีดิบ",
+  "DND5E.CreatureUndeadPl": "ผีดิบ",
   "DND5E.Crewed": "มีลูกเรือ",
   "DND5E.Critical": "คริติคอล",
   "DND5E.CriticalHit": "คริติคอล",
@@ -2494,19 +2494,19 @@
     },
     "Title": "ความเสียหาย",
     "Type": {
-      "Acid": "Acid",
-      "Bludgeoning": "Bludgeoning",
-      "Cold": "Cold",
-      "Fire": "Fire",
-      "Force": "Force",
-      "Lightning": "Lightning",
-      "Necrotic": "Necrotic",
-      "Piercing": "Piercing",
-      "Poison": "Poison",
-      "Psychic": "Psychic",
-      "Radiant": "Radiant",
-      "Slashing": "Slashing",
-      "Thunder": "Thunder"
+      "Acid": "กรด",
+      "Bludgeoning": "กระแทก",
+      "Cold": "ความเย็น",
+      "Fire": "ไฟ",
+      "Force": "พลังเวท",
+      "Lightning": "สายฟ้า",
+      "Necrotic": "พลังมรณะ",
+      "Piercing": "แทง",
+      "Poison": "พิษ",
+      "Psychic": "จิต",
+      "Radiant": "แสงศักดิ์สิทธิ์",
+      "Slashing": "ฟัน",
+      "Thunder": "คลื่นเสียง"
     }
   },
   "DND5E.Damage": "ความเสียหาย",
@@ -2602,8 +2602,8 @@
   "DND5E.DetailsEdit": "แก้ไขรายละเอียด",
   "DND5E.Die": "ลูกเต๋า",
   "DND5E.Dimensions": "ขนาด",
-  "DND5E.Disadvantage": "Disadvantage",
-  "DND5E.Discord": "Discord",
+  "DND5E.Disadvantage": "เสียเปรียบ",
+  "DND5E.Discord": "ดิสคอร์ด",
   "DND5E.Disclaimer": "ข้อจำกัดความรับผิดชอบ",
   "DND5E.DisplayCard": "แสดงในแชต",
   "DND5E.DistAny": "ใดก็ได้",
@@ -2624,7 +2624,7 @@
       "duration": {
         "label": "ระยะเวลา",
         "concentration": {
-          "label": "Concentration",
+          "label": "สมาธิ",
           "hint": "สิ่งมีชีวิตต้องรักษา Concentration ระหว่างที่ทำงาน"
         },
         "expiry": {
@@ -2697,7 +2697,7 @@
               "label": "เงื่อนไขการเปลี่ยนแปลง"
             },
             "key": {
-              "label": "Attribute Key"
+              "label": "คีย์ข้อมูล"
             },
             "phase": {
               "hint": "จังหวะในการเตรียมข้อมูล หรือเหตุการณ์อื่น ที่จะใช้การเปลี่ยนแปลงนี้",
@@ -2929,10 +2929,10 @@
     "Hint": "ใส่ enchantment ให้ไอเทมเพื่อเปลี่ยนค่าหรือการทำงานของมัน",
     "SECTIONS": {
       "Enchanting": "การ Enchant",
-      "Enchantments": "Enchantment",
+      "Enchantments": "การเสริมเวท",
       "Restrictions": "ข้อจำกัด"
     },
-    "Title": "Enchant",
+    "Title": "เสริมเวท",
     "Warning": {
       "ConcentrationEnded": "ใส่ enchantment นี้ไม่ได้ เพราะ Concentration จบแล้ว",
       "MissingProperty": "ไอเทมต้องมีคุณสมบัติอย่างใดอย่างหนึ่งนี้จึงจะ enchant ได้: {validProperties}",
@@ -2952,7 +2952,7 @@
     },
     "Category": {
       "Active": "Enchantment ที่ทำงาน",
-      "General": "Enchantment",
+      "General": "การเสริมเวท",
       "Inactive": "Enchantment ที่ไม่ทำงาน"
     },
     "FIELDS": {
@@ -2979,7 +2979,7 @@
     "Items": {
       "Entry": "{item} บน <em>{actor}</em>"
     },
-    "Label": "Enchantment",
+    "Label": "การเสริมเวท",
     "Period": {
       "AtWill": "ได้ตามต้องการ",
       "LongRest": "พักยาว",
@@ -3086,26 +3086,26 @@
   "DND5E.EquipmentShield": "โล่",
   "DND5E.EquipmentShieldProficiency": "โล่",
   "DND5E.Equipped": "สวมใส่",
-  "DND5E.Exhaustion": "Exhaustion",
+  "DND5E.Exhaustion": "เหนื่อยล้า",
   "DND5E.ExhaustionLevel": "Exhaustion ระดับ {n}",
   "DND5E.ExperiencePoints": {
     "Abbreviation": "XP",
     "Boons": {
-      "one": "{number} Boon",
-      "other": "{number} Boon"
+      "one": "พร {number} อย่าง",
+      "other": "พร {number} อย่าง"
     },
     "Current": "XP ปัจจุบัน",
-    "Format": "{value} XP",
+    "Format": "{value} แต้มประสบการณ์",
     "Label": "ค่าประสบการณ์",
     "Pool": "XP รวม",
     "Progress": "ความคืบหน้าสู่เลเวลถัดไป",
     "StatBlock": {
-      "Standard": "XP {value}",
+      "Standard": "แต้มประสบการณ์ {value}",
       "Lair": "XP {value} หรือ {lair} ในรัง"
     },
     "Value": "ค่า XP"
   },
-  "DND5E.Expertise": "Expertise",
+  "DND5E.Expertise": "เชี่ยวชาญ",
   "DND5E.Eyes": "ตา",
   "DND5E.FACILITY": {
     "Action": {
@@ -3327,35 +3327,35 @@
           "one": "สิ่งอำนวยการพิเศษ",
           "other": "สิ่งอำนวยการพิเศษ"
         },
-        "ArcaneStudy": "Arcane Study",
-        "Armory": "Armory",
-        "Barrack": "Barrack",
-        "Garden": "Garden",
-        "Library": "Library",
-        "Sanctuary": "Sanctuary",
-        "Smithy": "Smithy",
-        "Storehouse": "Storehouse",
-        "Workshop": "Workshop",
-        "GamingHall": "Gaming Hall",
-        "Greenhouse": "Greenhouse",
-        "Laboratory": "Laboratory",
-        "Sacristy": "Sacristy",
-        "Scriptorium": "Scriptorium",
-        "Stable": "Stable",
-        "TeleportationCircle": "Teleportation Circle",
-        "Theater": "Theater",
-        "TrainingArea": "Training Area",
-        "TrophyRoom": "Trophy Room",
-        "Archive": "Archive",
-        "MeditationChamber": "Meditation Chamber",
-        "Menagerie": "Menagerie",
-        "Observatory": "Observatory",
-        "Pub": "Pub",
-        "Reliquary": "Reliquary",
-        "Demiplane": "Demiplane",
-        "Guildhall": "Guildhall",
-        "Sanctum": "Sanctum",
-        "WarRoom": "War Room"
+        "ArcaneStudy": "ห้องศึกษาเวท",
+        "Armory": "คลังอาวุธ",
+        "Barrack": "ค่ายทหาร",
+        "Garden": "สวน",
+        "Library": "ห้องสมุด",
+        "Sanctuary": "สถานศักดิ์สิทธิ์",
+        "Smithy": "โรงตีเหล็ก",
+        "Storehouse": "โกดัง",
+        "Workshop": "โรงช่าง",
+        "GamingHall": "ห้องเล่นเกม",
+        "Greenhouse": "เรือนกระจก",
+        "Laboratory": "ห้องทดลอง",
+        "Sacristy": "ห้องเก็บเครื่องบูชา",
+        "Scriptorium": "ห้องคัดลอกตำรา",
+        "Stable": "คอกม้า",
+        "TeleportationCircle": "วงเวทเคลื่อนย้าย",
+        "Theater": "โรงละคร",
+        "TrainingArea": "ลานฝึก",
+        "TrophyRoom": "ห้องถ้วยรางวัล",
+        "Archive": "หอจดหมายเหตุ",
+        "MeditationChamber": "ห้องทำสมาธิ",
+        "Menagerie": "สวนสัตว์",
+        "Observatory": "หอดูดาว",
+        "Pub": "โรงเตี๊ยม",
+        "Reliquary": "ห้องเก็บวัตถุศักดิ์สิทธิ์",
+        "Demiplane": "มิติย่อย",
+        "Guildhall": "หอสมาคม",
+        "Sanctum": "ห้องศักดิ์สิทธิ์ส่วนตัว",
+        "WarRoom": "ห้องวางแผนรบ"
       }
     },
     "Use": {
@@ -3413,33 +3413,33 @@
     "Background": "ความสามารถจากภูมิหลัง",
     "Class": {
       "Label": "ความสามารถของคลาส",
-      "ArcaneShot": "Arcane Shot",
-      "ArtificerInfusion": "Artificer Infusion",
-      "ArtificerPlan": "Artificer Plan",
-      "ChannelDivinity": "Channel Divinity",
-      "DefensiveTactic": "Defensive Tactic",
-      "EldritchInvocation": "Eldritch Invocation",
-      "ElementalDiscipline": "Elemental Discipline",
-      "FightingStyle": "Fighting Style",
-      "HuntersPrey": "Hunter's Prey",
+      "ArcaneShot": "ยิงเวท",
+      "ArtificerInfusion": "การอัดเวทของอาร์ติฟิเซอร์",
+      "ArtificerPlan": "แผนประดิษฐ์ของอาร์ติฟิเซอร์",
+      "ChannelDivinity": "พลังเทพ",
+      "DefensiveTactic": "ยุทธวิธีป้องกัน",
+      "EldritchInvocation": "มนตร์เรียกพลังลี้ลับ",
+      "ElementalDiscipline": "วิชาธาตุ",
+      "FightingStyle": "สไตล์การต่อสู้",
+      "HuntersPrey": "เหยื่อของนักล่า",
       "Ki": "ความสามารถ Ki",
-      "Maneuver": "Maneuver",
+      "Maneuver": "ท่าต่อสู้",
       "Metamagic": "ตัวเลือก Metamagic",
-      "Multiattack": "Multiattack",
-      "PactBoon": "Pact Boon",
-      "PsionicPower": "Psionic Power",
-      "Rune": "Rune",
-      "SuperiorHuntersDefense": "Superior Hunter's Defense"
+      "Multiattack": "โจมตีหลายครั้ง",
+      "PactBoon": "พรแห่งพันธสัญญา",
+      "PsionicPower": "พลังจิต",
+      "Rune": "อักษรรูน",
+      "SuperiorHuntersDefense": "การป้องกันขั้นสูงของพราน"
     },
     "Feat": {
-      "Label": "Feat",
-      "EpicBoon": "Feat Epic Boon",
-      "FightingStyle": "Feat Fighting Style",
+      "Label": "ฟีต",
+      "EpicBoon": "ฟีต: พรระดับมหากาพย์",
+      "FightingStyle": "ฟีต: สไตล์การต่อสู้",
       "General": "Feat ทั่วไป",
       "Origin": "Feat ต้นกำเนิด (Origin)"
     },
     "Monster": "ความสามารถมอนสเตอร์",
-    "PietyTrait": "Piety Trait",
+    "PietyTrait": "นิสัยแห่งศรัทธา",
     "Species": {
       "Label": "ความสามารถของเผ่า",
       "LabelLegacy": "ความสามารถของเผ่า",
@@ -3447,9 +3447,9 @@
     },
     "SupernaturalGift": {
       "Label": "ของขวัญเหนือธรรมชาติ",
-      "Blessing": "Blessing",
-      "Charm": "Charm",
-      "EpicBoon": "Epic Boon"
+      "Blessing": "พรศักดิ์สิทธิ์",
+      "Charm": "พลังวิเศษชั่วคราว",
+      "EpicBoon": "พรระดับมหากาพย์"
     },
     "Vehicle": {
       "Label": "ความสามารถยานพาหนะ"
@@ -3457,9 +3457,9 @@
   },
   "DND5E.Focus": {
     "Label": "สื่อร่ายเวท",
-    "Arcane": "Arcane Focus",
-    "Druidic": "Druidic Focus",
-    "Holy": "Holy Focus"
+    "Arcane": "สื่อเวทอาร์เคน",
+    "Druidic": "สื่อเวทดรูอิด",
+    "Holy": "สื่อเวทศักดิ์สิทธิ์"
   },
   "DND5E.Loot.Art": "งานศิลปะ",
   "DND5E.Loot.Gear": "อุปกรณ์ผจญภัย",
@@ -3496,7 +3496,7 @@
   "DND5E.FeaturesBackground": "ความสามารถจากภูมิหลัง",
   "DND5E.FeaturesClass": "ความสามารถของ {class}",
   "DND5E.FeaturesOther": "ความสามารถอื่น",
-  "DND5E.Feats": "Feat",
+  "DND5E.Feats": "ฟีต",
   "DND5E.FeetAbbr": "ft.",
   "DND5E.Filter": "ตัวกรอง",
   "DND5E.FilterClear": "ล้างตัวกรอง",
@@ -3520,7 +3520,7 @@
   "DND5E.NoSpellLevels": "ตัวละครนี้ไม่มีเลเวลผู้ร่ายเวท แต่เพิ่มคาถาเองได้",
   "DND5E.FLAGS": {
     "EnhancedDualWielding": {
-      "Name": "Enhanced Dual Wielding",
+      "Name": "ถือสองอาวุธขั้นสูง",
       "Hint": "โจมตีเพิ่มด้วย Bonus Action ได้ด้วยอาวุธประชิดใดก็ได้ที่ไม่มีคุณสมบัติ Two-Handed"
     },
     "IgnoreArmorSpeedReduction": {
@@ -3531,28 +3531,28 @@
   "DND5E.FlagsInstructions": "ตั้งค่าความสามารถและลักษณะของตัวละครที่ปรับการทำงานของระบบ D&D Fifth Edition",
   "DND5E.FlagsSave": "อัปเดตลักษณะพิเศษ",
   "DND5E.FlagsTitle": "ตั้งค่าลักษณะพิเศษ",
-  "DND5E.FlagsDiamondSoul": "Diamond Soul",
+  "DND5E.FlagsDiamondSoul": "วิญญาณเพชร",
   "DND5E.FlagsDiamondSoulHint": "ชำนาญทอยเซฟทุกชนิด",
-  "DND5E.FlagsPowerfulBuild": "Powerful Build",
+  "DND5E.FlagsPowerfulBuild": "โครงร่างทรงพลัง",
   "DND5E.FlagsPowerfulBuildHint": "เพิ่มน้ำหนักบรรทุก",
-  "DND5E.FlagsElvenAccuracy": "Elven Accuracy",
+  "DND5E.FlagsElvenAccuracy": "ความแม่นยำแบบเอลฟ์",
   "DND5E.FlagsElvenAccuracyHint": "ทอย d20 เพิ่ม 1 ลูกเมื่อมี Advantage กับ Dex, Int, Wis หรือ Cha",
-  "DND5E.FlagsHalflingLucky": "Halfling Lucky",
+  "DND5E.FlagsHalflingLucky": "โชคดีแบบฮาล์ฟลิง",
   "DND5E.FlagsHalflingLuckyHint": "ทอยใหม่เมื่อได้ 1 ในการทอย d20",
-  "DND5E.FlagsHalflingNimbleness": "Halfling Nimbleness",
+  "DND5E.FlagsHalflingNimbleness": "ความคล่องแคล่วแบบฮาล์ฟลิง",
   "DND5E.FlagsHalflingNimblenessHint": "เดินผ่านสิ่งมีชีวิตที่ตัวใหญ่กว่าได้ไม่ถูกขวาง",
-  "DND5E.FlagsAlert": "Feat Alert",
+  "DND5E.FlagsAlert": "ฟีต: ตื่นตัว",
   "DND5E.FlagsAlertHint": "ชำนาญการทอย Initiative",
   "DND5E.FlagsAlertHintLegacy": "+5 ให้ Initiative",
-  "DND5E.FlagsJOAT": "Jack of All Trades",
+  "DND5E.FlagsJOAT": "รู้ไปทุกเรื่อง",
   "DND5E.FlagsJOATHint": "ได้ครึ่งหนึ่งของโบนัสความชำนาญกับเช็กความสามารถที่ยังไม่ชำนาญ",
-  "DND5E.FlagsObservant": "Feat Observant",
+  "DND5E.FlagsObservant": "ฟีต: ช่างสังเกต",
   "DND5E.FlagsObservantHint": "+5 ให้ Perception และ Investigation แบบ passive",
-  "DND5E.FlagsTavernBrawler": "Feat Tavern Brawler",
+  "DND5E.FlagsTavernBrawler": "ฟีต: นักต่อยในโรงเตี๊ยม",
   "DND5E.FlagsTavernBrawlerHint": "ชำนาญอาวุธด้นสด",
-  "DND5E.FlagsReliableTalent": "Reliable Talent",
+  "DND5E.FlagsReliableTalent": "พรสวรรค์ไว้ใจได้",
   "DND5E.FlagsReliableTalentHint": "ความสามารถ Reliable Talent ของ Rogue",
-  "DND5E.FlagsRemarkableAthlete": "Remarkable Athlete",
+  "DND5E.FlagsRemarkableAthlete": "นักกีฬาเหนือคน",
   "DND5E.FlagsRemarkableAthleteHint": "Advantage กับการทอย Initiative และเช็ก Athletics",
   "DND5E.FlagsRemarkableAthleteHintLegacy": "ได้ครึ่งหนึ่งของโบนัสความชำนาญ (ปัดขึ้น) กับเช็กความสามารถด้านร่างกายและ Initiative",
   "DND5E.FlagsWeaponCritThreshold": "เกณฑ์คริติคอลของอาวุธ",
@@ -3561,7 +3561,7 @@
   "DND5E.FlagsSpellCritThresholdHint": "ขยายเกณฑ์คริติคอลสำหรับการโจมตีเวท",
   "DND5E.FlagsMeleeCriticalDice": "ลูกเต๋าคริติคอลระยะประชิดเพิ่ม",
   "DND5E.FlagsMeleeCriticalDiceHint": "จำนวนลูกเต๋าความเสียหายที่เพิ่มเมื่อโจมตีอาวุธระยะประชิดได้คริติคอล",
-  "DND5E.FlagsToolExpertise": "Tool Expertise",
+  "DND5E.FlagsToolExpertise": "เชี่ยวชาญเครื่องมือ",
   "DND5E.FlagsToolExpertiseHint": "โบนัสความชำนาญเป็น 2 เท่าในเช็กความสามารถที่ใช้ความชำนาญเครื่องมือ",
   "DND5E.Flat": "ค่าคงที่",
   "DND5E.Formula": "สูตร",
@@ -3646,7 +3646,7 @@
       "Mountain": "ภูเขา",
       "Planar": "ต่างภพ",
       "Swamp": "หนองน้ำ",
-      "Underdark": "Underdark",
+      "Underdark": "โลกใต้พิภพ",
       "Underwater": "ใต้น้ำ",
       "Urban": "เมือง"
     },
@@ -3657,7 +3657,7 @@
       "Subtype": "ประเภทย่อยของ {type}",
       "Title": "ตั้งค่าถิ่นที่อยู่"
     },
-    "Subtype": "{type} ({subtype})"
+    "Subtype": "{type} (ชนิดย่อย {subtype})"
   },
   "DND5E.Hair": "ผม",
   "DND5E.HalfProficient": "ชำนาญครึ่งหนึ่ง",
@@ -3731,8 +3731,8 @@
       "label": "เกณฑ์ Bloodied"
     },
     "Counted": {
-      "one": "{number} HP",
-      "other": "{number} HP"
+      "one": "{number} แต้มพลังชีวิต",
+      "other": "{number} แต้มพลังชีวิต"
     },
     "DT": {
       "abbr": "DT"
@@ -3768,12 +3768,12 @@
     "Available": "เหลือ {number}",
     "Config": "ปรับ Hit Dice",
     "Counted": {
-      "one": "{number} Hit Die",
-      "other": "{number} Hit Dice"
+      "one": "ลูกเต๋า HP {number} ลูก",
+      "other": "ลูกเต๋า HP {number} ลูก"
     }
   },
-  "DND5E.HitDie": "Hit Die",
-  "DND5E.HitDice": "Hit Dice",
+  "DND5E.HitDie": "ลูกเต๋า HP",
+  "DND5E.HitDice": "ลูกเต๋า HP",
   "DND5E.HitDiceConfig": "ปรับ Hit Dice",
   "DND5E.HitDiceConfigHint": "ปรับจำนวน Hit Dice ที่เหลือของแต่ละคลาส",
   "DND5E.HitDiceMax": "Hit Dice สูงสุด",
@@ -3783,13 +3783,13 @@
   "DND5E.HitDiceNPCWarn": "{name} ไม่มี Hit Dice เหลือแล้ว!",
   "DND5E.Ideals": "อุดมการณ์",
   "DND5E.Identified": "ระบุแล้ว",
-  "DND5E.Identifier": "Identifier",
+  "DND5E.Identifier": "รหัส",
   "DND5E.IdentifierCustom": "Identifier กำหนดเอง",
   "DND5E.IdentifierError": "Identifier ใช้ได้แค่ตัวอักษร (a-z) ตัวเลข (0-9) ขีด (-) และขีดล่าง (_)",
   "DND5E.Identify": "ระบุ",
-  "DND5E.Immunities": "Immunity",
-  "DND5E.Initiative": "Initiative",
-  "DND5E.InitiativeAbbr": "Init",
+  "DND5E.Immunities": "ภูมิคุ้มกัน",
+  "DND5E.Initiative": "ลำดับเทิร์น",
+  "DND5E.InitiativeAbbr": "ลำดับ",
   "DND5E.InitiativeRoll": "ทอย Initiative",
   "DND5E.InitiativeConfig": "ตั้งค่า Initiative",
   "DND5E.InitiativeConfigHint": "ตั้งค่าค่าปรับและโบนัส Initiative ของ Actor นี้",
@@ -3815,7 +3815,7 @@
       }
     }
   },
-  "DND5E.Inspiration": "Inspiration",
+  "DND5E.Inspiration": "แรงบันดาลใจ",
   "DND5E.Inventory": "ไอเทม",
   "DND5E.InventorySearch": "ค้นหาไอเทม",
   "DND5E.Issues": "ปัญหา",
@@ -3899,46 +3899,46 @@
       "Physical": "สิ่งของจับต้องได้"
     },
     "Property": {
-      "Adamantine": "Adamantine",
+      "Adamantine": "อดาแมนไทน์",
       "Ammunition": "Ammunition (กระสุน)",
-      "Concentration": "Concentration",
-      "Finesse": "Finesse",
+      "Concentration": "สมาธิ",
+      "Finesse": "คล่องมือ",
       "Firearm": "อาวุธปืน",
-      "Focus": "Focus",
+      "Focus": "สื่อเวท",
       "Gear": "อุปกรณ์",
-      "Heavy": "Heavy",
+      "Heavy": "หนัก",
       "Hydrating": "ให้น้ำ",
-      "Light": "Light",
-      "Loading": "Loading",
+      "Light": "เบา",
+      "Loading": "บรรจุช้า",
       "Material": "วัตถุดิบ (Material)",
       "Magical": "เวทมนตร์",
       "Nutritious": "ให้อาหาร",
-      "Reach": "Reach",
-      "Reload": "Reload",
-      "Returning": "Returning",
-      "Ritual": "Ritual",
-      "Sidekick": "Sidekick",
+      "Reach": "เอื้อมไกล",
+      "Reload": "บรรจุกระสุน",
+      "Returning": "บินกลับ",
+      "Ritual": "พิธีกรรม",
+      "Sidekick": "ผู้ช่วย",
       "Silvered": "ชุบเงิน",
       "Somatic": "ท่าทาง (Somatic)",
       "Special": "พิเศษ",
-      "StealthDisadvantage": "Stealth Disadvantage",
-      "Thrown": "Thrown",
+      "StealthDisadvantage": "เสียเปรียบตอนย่อง",
+      "Thrown": "ขว้างได้",
       "Trait": "ลักษณะติดตัว",
-      "TwoHanded": "Two-Handed",
+      "TwoHanded": "สองมือ",
       "UnidentifiedContents": "ซ่อนของข้างในที่ยังไม่ระบุ",
-      "Versatile": "Versatile",
+      "Versatile": "ถือได้สองแบบ",
       "Verbal": "เสียง (Verbal)",
       "WeightlessContents": "ของข้างในไม่มีน้ำหนัก"
     },
     "Rarity": {
-      "Artifact": "Artifact",
-      "Common": "Common",
-      "Legendary": "Legendary",
+      "Artifact": "อาร์ติแฟกต์",
+      "Common": "ธรรมดา",
+      "Legendary": "ระดับตำนาน",
       "Mundane": "ธรรมดา",
-      "Rare": "Rare",
-      "Uncommon": "Uncommon",
+      "Rare": "หายาก",
+      "Uncommon": "ไม่ธรรมดา",
       "Varies": "หลากหลาย",
-      "VeryRare": "Very Rare"
+      "VeryRare": "หายากมาก"
     },
     "SECTIONS": {
       "Activities": "แอคทิวิตี",
@@ -3949,7 +3949,7 @@
       "Effects": "เอฟเฟกต์"
     }
   },
-  "DND5E.JackOfAllTrades": "Jack of all Trades",
+  "DND5E.JackOfAllTrades": "รู้ไปทุกเรื่อง",
   "DND5E.JOURNALENTRY": {
     "Action": {
       "ConfigureNavigation": "ตั้งค่าการนำทาง"
@@ -3962,9 +3962,9 @@
     }
   },
   "DND5E.LAIR": {
-    "Label": "Lair",
+    "Label": "รัง",
     "Action": {
-      "Label": "Lair Action",
+      "Label": "แอคชันรัง",
       "Initiative": "ลำดับ Initiative ของ Lair Action",
       "Uses": "ใช้ Lair Action"
     },
@@ -3985,43 +3985,43 @@
         "Value": "ระยะ {name}"
       },
       "Label": "การสื่อสารระยะไกล",
-      "Telepathy": "Telepathy"
+      "Telepathy": "โทรจิต"
     },
     "Language": {
-      "Aarakocra": "Aarakocra",
-      "Abyssal": "Abyssal",
-      "Aquan": "Aquan",
-      "Auran": "Auran",
-      "Celestial": "Celestial",
-      "Common": "Common",
-      "CommonSign": "Common Sign Language",
-      "DeepSpeech": "Deep Speech",
-      "Draconic": "Draconic",
-      "Druidic": "Druidic",
-      "Dwarvish": "Dwarvish",
-      "Elvish": "Elvish",
-      "Giant": "Giant",
-      "Gith": "Gith",
-      "Gnoll": "Gnoll",
-      "Gnomish": "Gnomish",
-      "Goblin": "Goblin",
-      "Halfling": "Halfling",
-      "Ignan": "Ignan",
-      "Infernal": "Infernal",
-      "Orc": "Orc",
-      "Primordial": "Primordial",
-      "Sylvan": "Sylvan",
-      "Terran": "Terran",
-      "ThievesCant": "Thieves' Cant",
-      "Undercommon": "Undercommon"
+      "Aarakocra": "ภาษาอาราโคครา",
+      "Abyssal": "ภาษาอเวจี",
+      "Aquan": "ภาษาน้ำ",
+      "Auran": "ภาษาลม",
+      "Celestial": "ภาษาสวรรค์",
+      "Common": "ภาษากลาง",
+      "CommonSign": "ภาษามือกลาง",
+      "DeepSpeech": "ภาษาห้วงลึก",
+      "Draconic": "ภาษามังกร",
+      "Druidic": "ภาษาดรูอิด",
+      "Dwarvish": "ภาษาคนแคระ",
+      "Elvish": "ภาษาเอลฟ์",
+      "Giant": "ภาษายักษ์",
+      "Gith": "ภาษากิธ",
+      "Gnoll": "ภาษาโนล",
+      "Gnomish": "ภาษาโนม",
+      "Goblin": "ภาษาก็อบลิน",
+      "Halfling": "ภาษาฮาล์ฟลิง",
+      "Ignan": "ภาษาไฟ",
+      "Infernal": "ภาษานรก",
+      "Orc": "ภาษาออร์ค",
+      "Primordial": "ภาษาธาตุดึกดำบรรพ์",
+      "Sylvan": "ภาษาไพร",
+      "Terran": "ภาษาดิน",
+      "ThievesCant": "ภาษาลับโจร",
+      "Undercommon": "ภาษาใต้พิภพ"
     }
   },
   "DND5E.Languages": "ภาษา",
   "DND5E.LegendaryAction": {
     "Description": "จำนวนครั้ง Legendary Action: {uses} ทันทีหลังจบเทิร์นของสิ่งมีชีวิตอื่น {name} ใช้ 1 ครั้งเพื่อทำแอคชันด้านล่างได้ 1 อย่าง {name} ได้จำนวนครั้งคืนทั้งหมดตอนเริ่มเทิร์นของตน",
     "DescriptionLegacy": "{name} ทำ {usesNamed} ได้ โดยเลือกจากตัวเลือกด้านล่าง ใช้ได้ทีละ 1 ตัวเลือก และเฉพาะตอนจบเทิร์นของสิ่งมีชีวิตอื่น {name} ได้ Legendary Action ที่ใช้ไปคืนตอนเริ่มเทิร์นของตน",
-    "Label": "Legendary Action",
-    "LabelPl": "Legendary Actions",
+    "Label": "แอคชันตำนาน",
+    "LabelPl": "แอคชันตำนาน",
     "LairUses": "{normal} ({lair} ใน Lair)",
     "Max": "Legendary Action สูงสุด",
     "Ordinal": {
@@ -4036,12 +4036,12 @@
   "DND5E.LegendaryResistance": {
     "Action": {
       "Resist": {
-        "Full": "Legendary Resistance",
+        "Full": "ต้านทานระดับตำนาน",
         "Short": "ต้าน"
       }
     },
-    "Label": "Legendary Resistance",
-    "LabelPl": "Legendary Resistances",
+    "Label": "ต้านทานระดับตำนาน",
+    "LabelPl": "ต้านทานระดับตำนาน",
     "LairUses": "{normal}/วัน หรือ {lair}/วัน ใน Lair",
     "Max": "Legendary Resistance สูงสุด",
     "Ordinal": {
@@ -4087,7 +4087,7 @@
   "DND5E.Modifier": "ค่าปรับ",
   "DND5E.Multiple": "หลายอย่าง",
   "DND5E.Multiplier": "ตัวคูณ",
-  "DND5E.MythicActionLabel": "Mythic Action",
+  "DND5E.MythicActionLabel": "แอคชันปรัมปรา",
   "DND5E.Name": "ชื่อตัวละคร",
   "DND5E.NameUnidentified": "ชื่อตอนยังไม่ระบุ",
   "DND5E.NoCharges": "ไม่มีชาร์จ",
@@ -4120,12 +4120,12 @@
         }
       }
     },
-    "Label": "NPC",
+    "Label": "ตัวละครของ GM",
     "SECTIONS": {
       "Actions": "แอคชัน",
-      "BonusActions": "Bonus Action",
-      "LegendaryActions": "Legendary Actions",
-      "MythicActions": "Mythic Actions",
+      "BonusActions": "แอคชันเสริม",
+      "LegendaryActions": "แอคชันตำนาน",
+      "MythicActions": "แอคชันปรัมปรา",
       "Reactions": "รีแอคชัน",
       "Traits": "คุณลักษณะ"
     }
@@ -4149,14 +4149,14 @@
     "few": "ที่ {number}",
     "other": "ที่ {number}"
   },
-  "DND5E.PactMagic": "Pact Magic",
-  "DND5E.Passive": "Passive",
-  "DND5E.PassivePerception": "Passive Perception",
+  "DND5E.PactMagic": "เวทพันธสัญญา",
+  "DND5E.Passive": "ค่าติดตัว",
+  "DND5E.PassivePerception": "การรับรู้ติดตัว",
   "DND5E.Period": "ช่วงเวลา",
   "DND5E.PersonalityTraits": "บุคลิกภาพ",
   "DND5E.PIETY": {
     "Configure": "ตั้งค่า Piety",
-    "Label": "Piety",
+    "Label": "ศรัทธา",
     "FIELDS": {
       "value": {
         "label": "คะแนน Piety",
@@ -4172,7 +4172,7 @@
     "FIELDS": {
       "prerequisites": {
         "items": {
-          "display": "{items}",
+          "display": "ต้องมี {items}",
           "hint": "Identifier ของไอเทมที่ตัวละครต้องมีก่อนเลือกไอเทมนี้",
           "label": "ไอเทมที่ต้องมี"
         },
@@ -4265,7 +4265,7 @@
   "DND5E.Reaction": "รีแอคชัน",
   "DND5E.ReactionAbbr": "R",
   "DND5E.ReactionPl": "รีแอคชัน",
-  "DND5E.Recharge": "Recharge",
+  "DND5E.Recharge": "ชาร์จ",
   "DND5E.RechargeLong": "ชาร์จใหม่หลังพักยาว",
   "DND5E.RechargeShort": "ชาร์จใหม่หลังพักสั้นหรือพักยาว",
   "DND5E.Recovery": "การฟื้น",
@@ -4353,7 +4353,7 @@
         },
         "regions": {
           "ids": {
-            "label": "Region"
+            "label": "พื้นที่"
           }
         },
         "sounds": {
@@ -4363,7 +4363,7 @@
         },
         "tiles": {
           "ids": {
-            "label": "Tile"
+            "label": "ไทล์"
           }
         },
         "time": {
@@ -4419,7 +4419,7 @@
   "DND5E.Remaining": "ที่เหลือ",
   "DND5E.RequiredMaterials": "วัตถุดิบที่ต้องใช้",
   "DND5E.Requirements": "ข้อกำหนด",
-  "DND5E.Resistances": "Resistance",
+  "DND5E.Resistances": "ต้านทาน",
   "DND5E.Resources": "ทรัพยากร",
   "DND5E.ResourceLabel": "ชื่อ",
   "DND5E.ResourceMax": "ทรัพยากรสูงสุด",
@@ -4497,7 +4497,7 @@
       "OnlyByRequest": "พักได้เฉพาะเมื่อ GM ขอเท่านั้น"
     }
   },
-  "DND5E.Ritual": "Ritual",
+  "DND5E.Ritual": "พิธีกรรม",
   "DND5E.RitualAbbr": "R",
   "DND5E.ROLL": {
     "Bonus": "โบนัสการทอย",
@@ -4823,7 +4823,7 @@
             "hint": "สูตรกำหนดเองหรือค่าคงที่ของ DC เซฟ"
           },
           "CustomFormula": "สูตรกำหนดเอง",
-          "DefaultFormula": "8 + @mod + @prof"
+          "DefaultFormula": "ค่าปกติ: 8 + @mod + @prof"
         },
         "visible": {
           "label": "ทุกคนเห็น",
@@ -4856,10 +4856,10 @@
   "DND5E.Senses": "ประสาทสัมผัส",
   "DND5E.SensesConfig": "ตั้งค่าประสาทสัมผัส",
   "DND5E.SensesConfigHint": "ตั้งค่าประสาทสัมผัสพิเศษที่ actor นี้มี",
-  "DND5E.SenseDarkvision": "Darkvision",
-  "DND5E.SenseBlindsight": "Blindsight",
-  "DND5E.SenseTremorsense": "Tremorsense",
-  "DND5E.SenseTruesight": "Truesight",
+  "DND5E.SenseDarkvision": "มองเห็นในที่มืด",
+  "DND5E.SenseBlindsight": "สัมผัสรอบตัว",
+  "DND5E.SenseTremorsense": "รับรู้แรงสั่นสะเทือน",
+  "DND5E.SenseTruesight": "มองเห็นความจริง",
   "DND5E.SenseUnits": "หน่วย",
   "DND5E.SenseSpecial": "ประสาทสัมผัสพิเศษ",
   "DND5E.Shape": "รูปทรง",
@@ -4891,32 +4891,32 @@
   "DND5E.SavingThrowDC": "ทอยเซฟ {ability} DC {dc}",
   "DND5E.SavingThrowRoll": "ทอยเซฟ {ability}",
   "DND5E.SavingThrowShort": "เซฟ",
-  "DND5E.SaveDC": "DC {dc} {ability}",
+  "DND5E.SaveDC": "เซฟ {ability} DC {dc}",
   "DND5E.SavePromptTitle": "ทอยเซฟ {ability}",
   "DND5E.ScalingFormula": "สูตรที่เพิ่ม",
   "DND5E.ScalingMode": "โหมดการเพิ่ม",
   "DND5E.ScalingValue": "ค่าที่เพิ่ม",
   "DND5E.School": "โรงเรียนเวท",
-  "DND5E.SchoolAbj": "Abjuration",
-  "DND5E.SchoolCon": "Conjuration",
-  "DND5E.SchoolDiv": "Divination",
-  "DND5E.SchoolEnc": "Enchantment",
-  "DND5E.SchoolEvo": "Evocation",
-  "DND5E.SchoolIll": "Illusion",
-  "DND5E.SchoolNec": "Necromancy",
-  "DND5E.SchoolTrs": "Transmutation",
+  "DND5E.SchoolAbj": "สายป้องกัน",
+  "DND5E.SchoolCon": "สายอัญเชิญ",
+  "DND5E.SchoolDiv": "สายพยากรณ์",
+  "DND5E.SchoolEnc": "สายสะกดจิต",
+  "DND5E.SchoolEvo": "สายปลดปล่อยพลัง",
+  "DND5E.SchoolIll": "สายภาพลวง",
+  "DND5E.SchoolNec": "สายมรณะ",
+  "DND5E.SchoolTrs": "สายแปรสภาพ",
   "DND5E.Size": "ขนาด",
-  "DND5E.SizeGargantuan": "Gargantuan",
+  "DND5E.SizeGargantuan": "มหึมา",
   "DND5E.SizeGargantuanAbbr": "Gt",
-  "DND5E.SizeHuge": "Huge",
+  "DND5E.SizeHuge": "ใหญ่มาก",
   "DND5E.SizeHugeAbbr": "Hg",
-  "DND5E.SizeLarge": "Large",
+  "DND5E.SizeLarge": "ใหญ่",
   "DND5E.SizeLargeAbbr": "Lg",
-  "DND5E.SizeMedium": "Medium",
+  "DND5E.SizeMedium": "กลาง",
   "DND5E.SizeMediumAbbr": "Md",
-  "DND5E.SizeSmall": "Small",
+  "DND5E.SizeSmall": "เล็ก",
   "DND5E.SizeSmallAbbr": "Sm",
-  "DND5E.SizeTiny": "Tiny",
+  "DND5E.SizeTiny": "จิ๋ว",
   "DND5E.SizeTinyAbbr": "Tn",
   "DND5E.SKILL": {
     "FIELDS": {
@@ -5024,7 +5024,7 @@
       "Configure": "ตั้งค่าที่มา"
     },
     "Display": {
-      "Full": "{book} {page}",
+      "Full": "{book} หน้า {page}",
       "Page": "หน้า {page}"
     }
   },
@@ -5049,12 +5049,12 @@
     "Embed": {
       "CastingTimeTrigger": "{castingTime} ซึ่งใช้ {trigger}",
       "Tag": {
-        "Cantrip": "Cantrip {school}",
-        "CantripLegacy": "cantrip {school}",
-        "Classes": "{levelSchool} ({classes})",
+        "Cantrip": "คาถาพื้นฐาน {school}",
+        "CantripLegacy": "คาถาพื้นฐาน {school}",
+        "Classes": "{levelSchool} (คลาส: {classes})",
         "Leveled": "{school} ระดับ {level}",
         "LeveledLegacy": "{school} ระดับ {levelOrdinal}",
-        "Ritual": "{levelSchool} (ritual)"
+        "Ritual": "{levelSchool} (พิธีกรรม)"
       }
     }
   },
@@ -5062,7 +5062,7 @@
   "DND5E.SpellAbilitySet": "ตั้งเป็นความสามารถร่ายเวทหลัก",
   "DND5E.SpellAdd": "เพิ่มคาถา",
   "DND5E.SpellAttackBonus": "โบนัสโจมตีเวท",
-  "DND5E.SpellCantrip": "Cantrip",
+  "DND5E.SpellCantrip": "คาถาพื้นฐาน",
   "DND5E.SpellCastConsume": "ใช้ช่องคาถา?",
   "DND5E.SpellCastNoSlots": "คุณไม่มีช่องคาถา{level}เหลือสำหรับร่าย {name}",
   "DND5E.SpellCastNoSlotsLeft": "คุณไม่มีช่องคาถาเหลือสำหรับร่าย {name}!",
@@ -5094,19 +5094,19 @@
           "label": "ผู้ร่าย 1/3 ขั้น"
         },
         "Artificer": {
-          "label": "Artificer"
+          "label": "อาร์ติฟิเซอร์"
         }
       },
       "Pact": {
-        "abbr": "Pact",
-        "label": "Pact Magic",
+        "abbr": "พันธสัญญา",
+        "label": "เวทพันธสัญญา",
         "Full": {
-          "label": "Pact Magic"
+          "label": "เวทพันธสัญญา"
         }
       }
     },
     "SLOTS": {
-      "spell0": "Cantrip",
+      "spell0": "คาถาพื้นฐาน",
       "spell1": "ระดับ 1",
       "spell2": "ระดับ 2",
       "spell3": "ระดับ 3",
@@ -5127,7 +5127,7 @@
   "DND5E.SpellcastingClass": "การร่ายเวท {class}",
   "DND5E.SpellComponent": "ส่วนประกอบคาถา",
   "DND5E.SpellComponents": "ส่วนประกอบคาถา",
-  "DND5E.SpellComponentsMaterial": "{components} ({materials})",
+  "DND5E.SpellComponentsMaterial": "{components} (วัตถุดิบ: {materials})",
   "DND5E.SpellCreate": "สร้างคาถา",
   "DND5E.SpellDC": "DC คาถา",
   "DND5E.SpellDetails": "รายละเอียดคาถา",
@@ -5142,7 +5142,7 @@
   },
   "DND5E.SpellLevel": "ระดับคาถา",
   "DND5E.SpellLevels": "ระดับคาถา",
-  "DND5E.SpellLevel0": "Cantrip",
+  "DND5E.SpellLevel0": "คาถาพื้นฐาน",
   "DND5E.SpellLevel1": "ระดับ 1",
   "DND5E.SpellLevel2": "ระดับ 2",
   "DND5E.SpellLevel3": "ระดับ 3",
@@ -5172,18 +5172,18 @@
     "Method": "วิธีร่ายเวท"
   },
   "DND5E.SpellPrepared": "เตรียมแล้ว",
-  "DND5E.SpellProgArt": "Artificer",
+  "DND5E.SpellProgArt": "อาร์ติฟิเซอร์",
   "DND5E.SpellProgAvailable": "ช่องที่มี",
   "DND5E.SpellProgFull": "ผู้ร่ายเต็มขั้น",
   "DND5E.SpellProgHalf": "ผู้ร่ายครึ่งขั้น",
   "DND5E.SpellProgLeveled": "เวทแบบมีระดับ",
   "DND5E.SpellProgOverride": "กำหนดช่องเอง",
-  "DND5E.SpellProgPact": "Pact Magic",
+  "DND5E.SpellProgPact": "เวทพันธสัญญา",
   "DND5E.SpellProgThird": "ผู้ร่าย 1/3 ขั้น",
   "DND5E.SpellProgression": "ความก้าวหน้าคาถา",
   "DND5E.SpellsSearch": "ค้นหาคาถา",
   "DND5E.SpellSchool": "โรงเรียนเวท",
-  "DND5E.SpellScroll": "Spell Scroll",
+  "DND5E.SpellScroll": "ม้วนคาถา",
   "DND5E.SpellSlotExpended": "ช่องคาถาที่ใช้ไป",
   "DND5E.SpellSlotN.one": "ช่องคาถาระดับ {n}",
   "DND5E.SpellSlotN.two": "ช่องคาถาระดับ {n}",
@@ -5227,7 +5227,7 @@
       "AND": "ทั้งหมดของ…",
       "OR": "หนึ่งใน…"
     },
-    "Prefixes": "abcdefghijklmnopqrstuvwxyz",
+    "Prefixes": "กขคงจฉชซฌญฎฏฐฑฒณดตถทธนบปผฝ",
     "RequireProficiency": "ต้องชำนาญ",
     "SpecificItem": "ไอเทมเฉพาะ",
     "Warning": {
@@ -5320,7 +5320,7 @@
             "label": "จำนวน"
           },
           "cr": {
-            "label": "Challenge Rating",
+            "label": "ระดับความท้าทาย",
             "abbr": "CR",
             "hint": "CR สูงสุดของสิ่งมีชีวิตที่อัญเชิญ"
           },
@@ -5439,7 +5439,7 @@
     },
     "HiddenPages": "หน้าที่ซ่อน",
     "HideAllPages": "ซ่อนทุกหน้า",
-    "JournalEntry": "Journal Entry",
+    "JournalEntry": "บันทึก",
     "NoFolder": "ไม่มีโฟลเดอร์",
     "Special": {
       "After": "ต่อจาก {chapter}",
@@ -5535,7 +5535,7 @@
         }
       }
     },
-    "Formatted": "{count} {type}",
+    "Formatted": "{type} จำนวน {count}",
     "Type": {
       "Ally": {
         "Label": "พันธมิตร",
@@ -5685,13 +5685,13 @@
         }
       },
       "Special": {
-        "Label": "{special}",
+        "Label": "เป้า: {special}",
         "Counted": {
           "any": "{special} ใดก็ได้",
           "each": "{special} แต่ละตัว",
           "every": "{special} ทุกตัว",
-          "one": "{special}",
-          "other": "{special}"
+          "one": "เป้า: {special}",
+          "other": "เป้า: {special}"
         }
       },
       "Square": {
@@ -5792,7 +5792,7 @@
   "DND5E.TimeRound": "รอบ",
   "DND5E.TimeTurn": "เทิร์น",
   "DND5E.TimeYear": "ปี",
-  "DND5E.TMP": "TMP",
+  "DND5E.TMP": "ชั่วคราว",
   "DND5E.ToHit": "โบนัสโจมตี",
   "DND5E.TOKEN": {
     "Attribute": {
@@ -5854,19 +5854,19 @@
       }
     }
   },
-  "DND5E.ToolArtisans": "Artisan's Tools",
+  "DND5E.ToolArtisans": "เครื่องมือช่าง",
   "DND5E.ToolBonuses": "โบนัสเครื่องมือ",
   "DND5E.ToolCheck": "เช็กเครื่องมือ",
   "DND5E.ToolConfigure": "ตั้งค่าความชำนาญเครื่องมือ",
-  "DND5E.ToolDisguiseKit": "Disguise Kit",
-  "DND5E.ToolForgeryKit": "Forgery Kit",
-  "DND5E.ToolGamingSet": "Gaming Set",
-  "DND5E.ToolHerbalismKit": "Herbalism Kit",
-  "DND5E.ToolMusicalInstrument": "Musical Instrument",
-  "DND5E.ToolNavigators": "Navigator's Tools",
-  "DND5E.ToolPoisonersKit": "Poisoner's Kit",
+  "DND5E.ToolDisguiseKit": "ชุดปลอมตัว",
+  "DND5E.ToolForgeryKit": "ชุดปลอมแปลงเอกสาร",
+  "DND5E.ToolGamingSet": "ชุดเกม",
+  "DND5E.ToolHerbalismKit": "ชุดสมุนไพร",
+  "DND5E.ToolMusicalInstrument": "เครื่องดนตรี",
+  "DND5E.ToolNavigators": "เครื่องมือนำทาง",
+  "DND5E.ToolPoisonersKit": "ชุดทำยาพิษ",
   "DND5E.ToolPromptTitle": "เช็ก {tool}",
-  "DND5E.ToolThieves": "Thieves' Tools",
+  "DND5E.ToolThieves": "เครื่องมือโจร",
   "DND5E.ToolVehicle": "ยานพาหนะ",
   "DND5E.TRAIT": {
     "Action": {
@@ -5964,7 +5964,7 @@
       "profiles": {
         "element": {
           "cr": {
-            "label": "Challenge Rating",
+            "label": "ระดับความท้าทาย",
             "abbr": "CR",
             "hint": "CR สูงสุดของสิ่งมีชีวิตต้นแบบ"
           },
@@ -6035,10 +6035,10 @@
       "Default": "ค่าเริ่มต้น",
       "Label": "พรีเซ็ต",
       "Polymorph": {
-        "Label": "Polymorph"
+        "Label": "แปลงร่าง"
       },
       "WildShape": {
-        "Label": "Wild Shape"
+        "Label": "แปลงร่างสัตว์ป่า"
       }
     },
     "Profile": {
@@ -6088,7 +6088,7 @@
       },
       "FIELDS": {
         "effects": {
-          "label": "Active Effects"
+          "label": "เอฟเฟกต์"
         },
         "keep": {
           "hint": "รายละเอียดเหล่านี้จะคงไว้จาก Actor ต้นทาง",
@@ -6225,12 +6225,12 @@
   "DND5E.Treasure": {
     "Categories": {
       "Any": "ใดก็ได้",
-      "Arcana": "Arcana",
-      "Armaments": "Armaments",
-      "Implements": "Implements",
+      "Arcana": "เวทมนตร์",
+      "Armaments": "อาวุธยุทธภัณฑ์",
+      "Implements": "เครื่องใช้",
       "Individual": "รายบุคคล",
       "None": "ไม่มี",
-      "Relics": "Relics"
+      "Relics": "วัตถุโบราณ"
     },
     "Configuration": {
       "Label": "สมบัติ",
@@ -6319,7 +6319,7 @@
       "Label": "หน่วยการเดินทาง",
       "Mile": {
         "AbbreviationDay": "mi/วัน",
-        "AbbreviationHour": "mph",
+        "AbbreviationHour": "ไมล์/ชม.",
         "Label": "ไมล์"
       }
     },
@@ -6330,12 +6330,12 @@
         "Abbreviation": "ft³",
         "Counted": {
           "narrow": {
-            "one": "{number}ft³",
-            "other": "{number}ft³"
+            "one": "{number} ลบ.ฟุต",
+            "other": "{number} ลบ.ฟุต"
           },
           "short": {
-            "one": "{number} cu ft",
-            "other": "{number} cu ft"
+            "one": "{number} ลบ.ฟุต",
+            "other": "{number} ลบ.ฟุต"
           },
           "long": {
             "one": "{number} ลูกบาศก์ฟุต",
@@ -6359,12 +6359,12 @@
         "Abbreviation": "t",
         "Counted": {
           "narrow": {
-            "one": "{number}t",
-            "other": "{number}t"
+            "one": "{number} ตัน",
+            "other": "{number} ตัน"
           },
           "short": {
-            "one": "{number} t",
-            "other": "{number} t"
+            "one": "{number} ตัน",
+            "other": "{number} ตัน"
           },
           "long": {
             "one": "{number} ตัน",
@@ -6381,12 +6381,12 @@
         "Abbreviation": "tn",
         "Counted": {
           "narrow": {
-            "one": "{number}tn",
-            "other": "{number}tn"
+            "one": "{number} ตัน",
+            "other": "{number} ตัน"
           },
           "short": {
-            "one": "{number} tn",
-            "other": "{number} tn"
+            "one": "{number} ตัน",
+            "other": "{number} ตัน"
           },
           "long": {
             "one": "{number} ตัน",
@@ -6465,7 +6465,7 @@
           "Label": "พลบค่ำ"
         },
         "Initiative": {
-          "Label": "Initiative"
+          "Label": "ลำดับเทิร์น"
         },
         "LongRest": {
           "Label": "พักยาว",
@@ -6488,8 +6488,8 @@
         }
       },
       "Recharge": {
-        "Label": "Recharge",
-        "Range": "Recharge {range}"
+        "Label": "ชาร์จ",
+        "Range": "ชาร์จ {range}"
       },
       "Special": "พิเศษ",
       "Time": "เวลา",
@@ -6644,7 +6644,7 @@
             "label": "เงื่อนไขตาม HP"
           },
           "dt": {
-            "label": "Damage Threshold"
+            "label": "เกณฑ์ความเสียหาย"
           },
           "max": {
             "label": "HP สูงสุด"
@@ -6689,10 +6689,10 @@
     }
   },
   "DND5E.Vehicle": "ยานพาหนะ",
-  "DND5E.Versatile": "Versatile",
+  "DND5E.Versatile": "ถือได้สองแบบ",
   "DND5E.VersatileDamage": "ความเสียหาย Versatile",
   "DND5E.VsDC": "เทียบ DC",
-  "DND5E.Vulnerabilities": "vulnerability",
+  "DND5E.Vulnerabilities": "แพ้ทาง",
   "DND5E.WarnBadACFormula": "คำนวณสูตร AC \"{formula}\" ไม่ได้",
   "DND5E.WarnCantAddMultipleAdvancements": "ตอนนี้ยังเพิ่มไอเทมที่มี advancement หลายชิ้นให้ Actor พร้อมกันไม่ได้ กรุณาเพิ่มทีละชิ้น",
   "DND5E.WarnMultipleArmor": "สวมเกราะมากกว่า 1 ชุด ค่า AC อาจคำนวณผิด",
@@ -6749,32 +6749,32 @@
         "hint": "ลูกเต๋าความเสียหายของอาวุธเอง ค่าปรับความสามารถและความเสียหายส่วนเพิ่มจะใส่ให้อัตโนมัติตอนโจมตี"
       },
       "mastery": {
-        "label": "Mastery",
+        "label": "ท่าเฉพาะอาวุธ",
         "hint": "ความสามารถพิเศษของอาวุธ ปลดล็อกให้ตัวละครที่มี Weapon Mastery หรือความสามารถที่เกี่ยวข้อง"
       }
     },
     "Mastery": {
-      "Label": "Weapon Mastery",
-      "Flavor": "Mastery",
-      "Cleave": "Cleave",
-      "Graze": "Graze",
-      "Nick": "Nick",
-      "Push": "Push",
-      "Sap": "Sap",
-      "Slow": "Slow",
-      "Topple": "Topple",
-      "Vex": "Vex"
+      "Label": "ท่าเฉพาะอาวุธ",
+      "Flavor": "ท่าเฉพาะ",
+      "Cleave": "ฟันต่อเนื่อง",
+      "Graze": "เฉียว",
+      "Nick": "โจมตีแถม",
+      "Push": "ผลัก",
+      "Sap": "ทุบมึน",
+      "Slow": "ทำให้ช้า",
+      "Topple": "ทำให้ล้ม",
+      "Vex": "หาช่อง"
     }
   },
   "DND5E.WeaponCategory": "อาวุธ {category}",
   "DND5E.WeaponImprov": "อาวุธจำเป็น",
   "DND5E.WeaponMartialM": "อาวุธ Martial ระยะประชิด",
-  "DND5E.WeaponMartialProficiency": "Martial",
+  "DND5E.WeaponMartialProficiency": "อาวุธสงคราม",
   "DND5E.WeaponMartialR": "อาวุธ Martial ระยะไกล",
   "DND5E.WeaponNatural": "อาวุธธรรมชาติ",
   "DND5E.WeaponSiege": "อาวุธล้อมเมือง",
   "DND5E.WeaponSimpleM": "อาวุธ Simple ระยะประชิด",
-  "DND5E.WeaponSimpleProficiency": "Simple",
+  "DND5E.WeaponSimpleProficiency": "อาวุธพื้นฐาน",
   "DND5E.WeaponSimpleR": "อาวุธ Simple ระยะไกล",
   "DND5E.Weight": "น้ำหนัก",
   "DND5E.WELCOME": {
@@ -6811,7 +6811,7 @@
     "Title": "ยินดีต้อนรับสู่ D&D 5e"
   },
   "DND5E.WhisperedTo": "กระซิบถึง",
-  "DND5E.Wiki": "Wiki",
+  "DND5E.Wiki": "วิกิ",
   "DND5E.available": "ที่ใช้ได้",
   "DND5E.description": "ระบบสำหรับเล่นเกมเล่นบทบาทสมมติที่ดังที่สุดในโลก ฉบับที่ห้า บน Foundry Virtual Tabletop",
   "DND5E.of": "จาก",
@@ -6819,30 +6819,30 @@
   "DND5E.spell": "คาถา",
   "EDITOR.DND5E.Inline": {
     "ApplyStatus": "ใส่สถานะให้โทเคนที่เลือก",
-    "AttackExtended": "<em>{type}</em>: {parts}",
+    "AttackExtended": "แบบ {type}: {parts}",
     "AttackLong": "โจมตี {formula}",
-    "AttackShort": "{formula}",
+    "AttackShort": "โจมตี {formula}",
     "AwardEach": "คนละ {award}",
-    "CheckShort": "{check}",
+    "CheckShort": "เช็ก {check}",
     "CheckLong": "เช็ก {check}",
     "CheckUsing": "เช็ก {check} ด้วย {tool}",
-    "DamageAverage": "{average} <span class=\"formula-group\">({formula})</span> {type}",
+    "DamageAverage": "{average} ({formula}) ความเสียหาย {type}",
     "DamageDouble": "{first} บวก {second}",
     "DamageExtended": "<em>ถ้าโดน:</em> {damage}",
     "DamageLong": "ความเสียหาย {damage}",
-    "DamageShort": "{formula} {type}",
-    "DC": "DC {dc} {check}",
-    "DCPassiveShort": "DC {dc} passive {check}",
+    "DamageShort": "{formula} ความเสียหาย {type}",
+    "DC": "{check} ความยาก DC {dc}",
+    "DCPassiveShort": "{check} ค่าติดตัว ความยาก DC {dc}",
     "DCPassiveLong": "ค่า passive {check} ตั้งแต่ {dc} ขึ้นไป",
-    "ItemActivity": "{item} ({activity})",
+    "ItemActivity": "{item} (ใช้ {activity})",
     "NoActorWarning": "ไม่พบ Actor ที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
-    "PassiveShort": "passive {check}",
+    "PassiveShort": "{check} ค่าติดตัว",
     "PassiveLong": "ค่า passive {check}",
     "RequestRoll": "ขอให้ทอย",
     "RollRequest": "คำขอให้ทอย",
-    "SaveShort": "{save}",
+    "SaveShort": "เซฟ {save}",
     "SaveLong": "ทอยเซฟ {save}",
-    "SpecificCheck": "{ability} ({type})",
+    "SpecificCheck": "เช็ก {ability} ({type})",
     "Warning": {
       "NoActivityOnItem": "{item} ของ {actor} ไม่มี Activity ชื่อ {activity}",
       "NoActor": "ไม่พบ Actor ที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
@@ -6855,7 +6855,7 @@
     "Award": "รางวัล",
     "Check": "เช็กความสามารถ",
     "Damage": "ความเสียหาย",
-    "EnrichersGroup": "D&D Enrichers",
+    "EnrichersGroup": "ลิงก์พิเศษ D&D",
     "FloatLeft": "ลอยชิดซ้าย",
     "FloatRight": "ลอยชิดขวา",
     "Group": "บล็อก D&D",
@@ -6875,16 +6875,16 @@
   "EFFECT.DND5E": {
     "StatusAntimagic": "ต้านเวทมนตร์",
     "StatusBleeding": "เลือดไหล",
-    "StatusBloodied": "Bloodied",
+    "StatusBloodied": "บาดเจ็บหนัก",
     "StatusBurning": "ติดไฟ",
     "StatusBurrowing": "ขุดดิน",
     "StatusConcentrating": "กำลัง Concentration",
     "StatusCursed": "ถูกสาป",
     "StatusDead": "ตาย",
     "StatusDehydration": "ขาดน้ำ",
-    "StatusDodging": "Dodge",
+    "StatusDodging": "หลบหลีก",
     "StatusEncumbered": "แบกหนัก",
-    "StatusEthereal": "Ethereal",
+    "StatusEthereal": "ร่างอีเธอร์",
     "StatusExceedingCarryingCapacity": "เกินน้ำหนักที่แบกได้",
     "StatusFalling": "กำลังตก",
     "StatusFlying": "กำลังบิน",
@@ -6971,11 +6971,11 @@
       "SpellSlotsPerSpellLevel": "ช่องคาถาต่อระดับคาถา",
       "Style": {
         "Inferred": "ตามแหล่งที่มา",
-        "Legacy": "Legacy",
-        "Modern": "Modern"
+        "Legacy": "แบบเก่า",
+        "Modern": "แบบใหม่"
       },
       "SubclassHint": "ลากซับคลาสมาวางที่นี่",
-      "TableCaption": "{class}",
+      "TableCaption": "ตาราง {class}",
       "TableOptionalCaption": "ความสามารถเสริมของ {class}",
       "Traits": {
         "Caption": "คุณลักษณะหลักของ {class}",
@@ -7191,7 +7191,7 @@
       }
     },
     "NPCS": {
-      "Name": "NPC",
+      "Name": "ตัวละครของ GM",
       "AutoRecharge": {
         "Name": "Recharge ความสามารถ",
         "Hint": "ทอย Recharge ความสามารถของ NPC อัตโนมัติตอนต้นเทิร์นของ NPC",

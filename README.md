@@ -19,7 +19,9 @@
 ## ความคืบหน้า
 - สภาวะ: 2014 ครบ 16 หน้า, 2024 ครบ 15 สภาวะหลัก
 - คาถา 2014: ครบ 319 ตัว (จับคู่ด้วย id ใน `data/spells.json`)
-- คาถา 2024, class/subclass features, เผ่า, ภูมิหลัง, feat, ไอเทม, มอนสเตอร์, ตัวละครสำเร็จรูป: ครบทุก pack ของ dnd5e (จับคู่ด้วย hash ของข้อความอังกฤษ ใน `data/texts.json` 4,239 ข้อความ)
+- คาถา 2024, class/subclass features, เผ่า, ภูมิหลัง, feat, ไอเทม, มอนสเตอร์, ตัวละครสำเร็จรูป: ครบทุก pack ของ dnd5e (จับคู่ด้วย hash ของข้อความอังกฤษ ใน `data/texts.json` 7,263 ข้อความ)
+- ฝั่ง GM (0.6.0): คำอธิบายเอฟเฟกต์ ประวัติมอนสเตอร์และตัวละคร ตารางสุ่มและผลลัพธ์ หนังสือกฎบทยาวใน compendium (2,390 ข้อความ)
+- ชื่อปุ่มแอคชัน 1,209 ชื่อเป็นไทยล้วน (`data/activities.json`), ชื่อคาถา/ไอเทม/สกิลเป็นอังกฤษ ชี้แล้วเห็นชื่อไทย (`data/names.json`), คำอังกฤษที่ปนในคำอธิบายแปลงเป็นไทย ชี้แล้วเห็นคำเดิม (`data/terms.json`)
 - หน้าตาระบบ dnd5e: `lang/th.json` 4,122 ข้อความ และหน้าตา Foundry core: `lang/th-core.json` 3,645 ข้อความ (เลือกภาษา "ภาษาไทย (Thai)" ใช้ได้เมื่อเข้าเกมแล้ว หน้า setup/join ยังเป็นอังกฤษ)
 - ที่ยังเป็นอังกฤษ: ชื่อทุกอย่าง (ตั้งใจ), หน้า setup/join ของ Foundry, คำที่ระบบเติมตอนแสดงผล (เช่น creature, Fire), อาวุธที่มีแต่ปุ่มทอยไม่มีคำบรรยาย
 
@@ -27,7 +29,8 @@
 - คาถา 2014: `tools/make_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_batch.py` → `tools/merge_batches.py --write`
 - ข้อความอื่น: `tools/make_text_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_text.py` → `tools/merge_text.py --write`
 - UI ของ Foundry core: `tools/core_batches.py make N` → แปล → `tools/check_ui.py` → `tools/core_batches.py build`
-- UI: `tools/ui_batches.py make N` → แปล → `tools/check_ui.py` → `tools/ui_batches.py build`
+- UI: `tools/ui_batches.py make N` → แปล → `tools/check_ui.py` → `tools/ui_batches.py build` → `tools/apply_uix.py`
+- ข้อความฝั่ง GM: `tools/make_text_batches.py gm N` (กลุ่ม gm) ขั้นตอนเหมือนข้อความอื่น
 - ทุกครั้งหลังรวม: `python tools/build_data.py` แล้วโหลดหน้า Foundry ใหม่
 
 เนื้อหาแปลมาจาก SRD 5.1 / 5.2 (CC-BY-4.0) ดูรายละเอียดที่ LICENSE.md
