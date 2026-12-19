@@ -84,14 +84,19 @@ function translatePage(page) {
   if ( html && page.text ) page.text.content = `<div class="thai-dnd5e" lang="th">${html}</div>`;
 }
 
+// Run after base data and again after derived data: dnd5e fills some descriptions
+// (e.g. items on premade heroes) only while deriving. A text already in Thai has no
+// entry, so the second pass leaves it alone.
 function wrapPrepare(cls, fn) {
   const proto = cls.prototype;
-  const original = proto.prepareBaseData;
-  proto.prepareBaseData = function(...args) {
-    const result = original.apply(this, args);
-    try { fn(this); } catch(err) { console.error(`${MODULE_ID} |`, err); }
-    return result;
-  };
+  for ( const method of ["prepareBaseData", "prepareDerivedData"] ) {
+    const original = proto[method];
+    proto[method] = function(...args) {
+      const result = original.apply(this, args);
+      try { fn(this); } catch(err) { console.error(`${MODULE_ID} |`, err); }
+      return result;
+    };
+  }
 }
 
 Hooks.once("init", () => {

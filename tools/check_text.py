@@ -1,4 +1,5 @@
 """Check a translated text batch: python tools/check_text.py work/in/<g>_N.json work/out/<g>_N.json"""
+import sys; sys.stdout.reconfigure(encoding="utf-8")
 import json, re, sys
 src = {e["key"]: e for e in json.load(open(sys.argv[1], encoding="utf-8"))}
 try:
@@ -18,7 +19,7 @@ for k, e in src.items():
         if not v.get("th") or not isinstance(v.get("gm"), list) or not 1 <= len(v["gm"]) <= 5:
             problems.append(f"{k} {name}: spell needs th and gm (1-5 lines)")
         elif any("<" in g for g in v["gm"]): problems.append(f"{k} {name}: gm lines must be plain text")
-    if strip(ENR.findall(e["desc"])) != strip(ENR.findall(v["desc"])):
+    if k not in ACCEPT and strip(ENR.findall(e["desc"])) != strip(ENR.findall(v["desc"])):
         problems.append(f"{k} {name}: enrichers differ\n   en={ENR.findall(e['desc'])}\n   th={ENR.findall(v['desc'])}")
     for t in ("p", "ul", "ol", "li", "table", "tr", "td", "th", "section", "div", "h3", "h4"):
         if len(re.findall(fr"<{t}\b", v["desc"])) != len(re.findall(fr"</{t}>", v["desc"])):

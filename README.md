@@ -18,9 +18,15 @@
 
 ## ความคืบหน้า
 - สภาวะ: 2014 ครบ 16 หน้า, 2024 ครบ 15 สภาวะหลัก
-- คาถา 2014: ครบ 319 ตัว (Spells (SRD))
-- ยังไม่ได้ทำ: คาถา 2024 (spells24), class features, ไอเทม, มอนสเตอร์, หน้าตาระบบ (UI)
+- คาถา 2014: ครบ 319 ตัว (จับคู่ด้วย id ใน `data/spells.json`)
+- คาถา 2024, class/subclass features, เผ่า, ภูมิหลัง, feat, ไอเทม, มอนสเตอร์, ตัวละครสำเร็จรูป: ครบทุก pack ของ dnd5e (จับคู่ด้วย hash ของข้อความอังกฤษ ใน `data/texts.json` 4,239 ข้อความ)
+- หน้าตาระบบ dnd5e: `lang/th.json` 4,122 ข้อความ (เลือกภาษา "ภาษาไทย (Thai)")
+- ที่ยังเป็นอังกฤษ: ชื่อทุกอย่าง (ตั้งใจ), ข้อความของ Foundry core, คำที่ระบบเติมตอนแสดงผล (เช่น creature, Fire), อาวุธที่มีแต่ปุ่มทอยไม่มีคำบรรยาย
 
-แปลเป็นชุดด้วย `tools/make_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_batch.py` → `tools/merge_batches.py --write`
+ขั้นตอนแปล:
+- คาถา 2014: `tools/make_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_batch.py` → `tools/merge_batches.py --write`
+- ข้อความอื่น: `tools/make_text_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_text.py` → `tools/merge_text.py --write`
+- UI: `tools/ui_batches.py make N` → แปล → `tools/check_ui.py` → `tools/ui_batches.py build`
+- ทุกครั้งหลังรวม: `python tools/build_data.py` แล้วโหลดหน้า Foundry ใหม่
 
 เนื้อหาแปลมาจาก SRD 5.1 / 5.2 (CC-BY-4.0) ดูรายละเอียดที่ LICENSE.md

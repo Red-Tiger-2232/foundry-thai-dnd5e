@@ -101,3 +101,5 @@ input เป็น array ของ `{key, path, en}` ผลลัพธ์เป
 - ถ้าตัวตรวจยังขึ้น looks untranslated ทั้งที่แปลครบแล้ว (ข้อความเป็นชื่อเฉพาะเกือบทั้งหมด) ให้ปล่อยไว้แล้วแจ้งในรายงาน ห้ามเติมคำเพื่อให้ผ่าน
 - บรรทัดประเภท/ความหายากของไอเทม (เช่น `Wondrous item, rare (requires attunement)`) ให้คงประเภทและความหายากเป็นอังกฤษ แปลแค่ส่วนเงื่อนไข เช่น `Wondrous item, rare (ต้อง attunement)`, `(ต้อง attunement กับ wizard)`
 - ทำงานเฉพาะในโฟลเดอร์ tmp ของตัวเอง ห้ามใช้ scratchpad ร่วม เพราะมี agent อื่นทำงานพร้อมกัน
+- Spellcasting ของมอนสเตอร์: At Will → "ร่ายได้ไม่จำกัด:", N/Day Each → "วันละ N ครั้ง ต่อคาถา:", N/Day → "วันละ N ครั้ง:", "(level N version)" → "(ฉบับระดับ N)", spell save DC → "DC เซฟคาถา"
+- ศัพท์เกม Emanation, Bloodied, Heavily Obscured, Lightly Obscured คงเป็นอังกฤษ
