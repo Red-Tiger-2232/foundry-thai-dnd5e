@@ -244,7 +244,7 @@ function thaiizeText(root, skip = SKIP) {
     node.replaceWith(frag);
   }
 }
-const TITLE_SEL = ".name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
+const TITLE_SEL = "td.attribution-label, .name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
 let showThaiNames = false;
 let showParen = false;
 const thaiName = en => PCS.has(en) ? undefined : (DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined));
@@ -253,7 +253,8 @@ function addThaiNames(root) {
     if ( el.dataset.thaiName ) continue;
     if ( !showThaiNames && el.matches(".document-name") && el.closest(".actor") ) continue;  // keep actor names
     const en = el.textContent.trim();
-    const th = thaiName(en);
+    // In the AC breakdown "Shield" is the armor, not the spell.
+    const th = (en === "Shield" && el.matches("td.attribution-label")) ? "โล่" : thaiName(en);
     if ( !th ) continue;
     el.dataset.thaiName = th;
     const inTooltip = !!el.closest("#tooltip");
@@ -264,8 +265,14 @@ function addThaiNames(root) {
       if ( inTooltip ) {
         const line = document.createElement("span");
         line.className = "thai-dnd5e-name"; line.textContent = en;
-        el.after(line);
+        if ( el.matches("td") ) { line.className = "thai-dnd5e-paren"; line.textContent = ` (${en})`; el.append(line); }
+        else el.after(line);
       } else if ( !el.parentElement?.closest("[data-tooltip], [data-tooltip-html]") ) { el.dataset.tooltip = en; el.dataset.thaiEn = ""; }
+    } else if ( el.matches("td.attribution-label") ) {
+      // AC / HP breakdown tooltip: "Chain Mail (ชุดเกราะโซ่)".
+      const paren = document.createElement("span");
+      paren.className = "thai-dnd5e-paren"; paren.textContent = ` (${th})`;
+      el.append(paren);
     } else if ( inTooltip ) {
       const line = document.createElement("span");
       line.className = "thai-dnd5e-name"; line.textContent = th;
