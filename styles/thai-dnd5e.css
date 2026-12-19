@@ -1,0 +1,14 @@
+.thai-dnd5e-gm {
+  border: 1px solid var(--dnd5e-color-gold, #9f9275);
+  border-left-width: 4px;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin: 0 0 8px;
+  background: rgba(159, 146, 117, 0.12);
+}
+.thai-dnd5e-gm .thai-dnd5e-gm-title { margin: 0 0 2px; font-weight: bold; }
+.thai-dnd5e-gm .thai-dnd5e-gm-title span { font-weight: normal; opacity: 0.75; }
+.thai-dnd5e-gm ul { margin: 0; padding-left: 1.2em; }
+.thai-dnd5e-gm li { margin: 1px 0; }
+/* Thai has no spaces between words: justified text stretches the few spaces it has. */
+.thai-dnd5e, .thai-dnd5e p, .thai-dnd5e li { text-align: left; }

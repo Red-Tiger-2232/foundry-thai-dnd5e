@@ -1,0 +1,84 @@
+// Thai translations for dnd5e SRD content.
+// Swaps descriptions in memory only (prepareBaseData); nothing is written to the world,
+// so turning the module off brings the English text back.
+import DATA from "./data.mjs";
+
+const MODULE_ID = "thai-dnd5e";
+const SPELL_PACK = "dnd5e.spells";
+const RULE_PACKS = new Set(["dnd5e.rules", "dnd5e.content24"]);
+
+let showGmBox = true;
+const spellsByIdentifier = new Map(
+  Object.entries(DATA.spells).map(([id, s]) => [s.identifier, id])
+);
+
+function escapeHTML(text) {
+  return String(text).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+/** Pack id of the SRD 2014 spell this item came from, or null. */
+function spellSourceId(item) {
+  if ( item.pack === SPELL_PACK ) return item.id;
+  const source = item._stats?.compendiumSource ?? item.flags?.core?.sourceId;
+  const match = source?.match(/^Compendium\.dnd5e\.spells\.(?:Item\.)?([A-Za-z0-9]{16})$/);
+  if ( match ) return match[1];
+  if ( source?.startsWith("Compendium.") ) return null; // from another pack (e.g. 2024 spells)
+  // Hand-made or imported copies: trust the identifier only for 2014 rules.
+  const rules = item.system?.source?.rules;
+  if ( rules && rules !== "2014" ) return null;
+  return spellsByIdentifier.get(item.system?.identifier) ?? null;
+}
+
+function spellHTML(entry) {
+  let box = "";
+  if ( showGmBox && entry.gm?.length ) {
+    const lines = entry.gm.map(l => `<li>${escapeHTML(l)}</li>`).join("");
+    box = `<div class="thai-dnd5e-gm"><p class="thai-dnd5e-gm-title">${escapeHTML(entry.th)}`
+      + ` <span>· ใครทอยอะไร</span></p><ul>${lines}</ul></div>`;
+  }
+  return `<div class="thai-dnd5e" lang="th">${box}${entry.desc}</div>`;
+}
+
+function translateItem(item) {
+  if ( item.type !== "spell" ) return;
+  if ( item.getFlag?.(MODULE_ID, "keepEnglish") ) return;
+  const id = spellSourceId(item);
+  const entry = id && DATA.spells[id];
+  if ( !entry || !item.system?.description ) return;
+  item.system.description.value = spellHTML(entry);
+}
+
+function translatePage(page) {
+  if ( !RULE_PACKS.has(page.parent?.pack) ) return;
+  const html = DATA.conditions[page.id];
+  if ( html && page.text ) page.text.content = `<div class="thai-dnd5e" lang="th">${html}</div>`;
+}
+
+function wrapPrepare(cls, fn) {
+  const proto = cls.prototype;
+  const original = proto.prepareBaseData;
+  proto.prepareBaseData = function(...args) {
+    const result = original.apply(this, args);
+    try { fn(this); } catch(err) { console.error(`${MODULE_ID} |`, err); }
+    return result;
+  };
+}
+
+Hooks.once("init", () => {
+  game.settings.register(MODULE_ID, "enabled", {
+    name: "แสดงคำอธิบายภาษาไทย",
+    hint: "แสดงคำอธิบายคาถาและสภาวะ (SRD) เป็นภาษาไทย ชื่อยังเป็นภาษาอังกฤษ ปิดแล้วกลับเป็นต้นฉบับ (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: true, requiresReload: true
+  });
+  game.settings.register(MODULE_ID, "gmBox", {
+    name: "กล่องสรุป \"ใครทอยอะไร\"",
+    hint: "แสดงกล่องสรุปสั้น ๆ ไว้บนสุดของคำอธิบายคาถา ให้ GM และผู้เล่นรู้ทันทีว่าต้องทอยอะไร (ต้องโหลดหน้าใหม่)",
+    scope: "client", config: true, type: Boolean, default: true, requiresReload: true
+  });
+  if ( !game.settings.get(MODULE_ID, "enabled") ) return;
+  showGmBox = game.settings.get(MODULE_ID, "gmBox");
+  wrapPrepare(CONFIG.Item.documentClass, translateItem);
+  wrapPrepare(CONFIG.JournalEntryPage.documentClass, translatePage);
+  console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
+    + `${Object.keys(DATA.conditions).length} condition pages`);
+});
