@@ -18,6 +18,9 @@
 
 ## ความคืบหน้า
 - สภาวะ: 2014 ครบ 16 หน้า, 2024 ครบ 15 สภาวะหลัก
-- คาถา 2014: 11 จาก 320 ตัว (ชุดของ Wizard เลเวล 1)
+- คาถา 2014: ครบ 319 ตัว (Spells (SRD))
+- ยังไม่ได้ทำ: คาถา 2024 (spells24), class features, ไอเทม, มอนสเตอร์, หน้าตาระบบ (UI)
+
+แปลเป็นชุดด้วย `tools/make_batches.py` → แปลตาม `work/STYLE.md` → `tools/check_batch.py` → `tools/merge_batches.py --write`
 
 เนื้อหาแปลมาจาก SRD 5.1 / 5.2 (CC-BY-4.0) ดูรายละเอียดที่ LICENSE.md
