@@ -273,7 +273,7 @@ function addThaiNames(root) {
     } else {
       if ( !el.closest("[data-tooltip], [data-tooltip-html]") || el.dataset.tooltip !== undefined ) el.dataset.tooltip = th;
       // Lists and chat cards: "Spear (หอก)".
-      if ( showParen && !el.matches(".subtitle, .document-name") && !el.querySelector(":scope > .thai-dnd5e-paren") ) {
+      if ( showParen && !el.matches(".subtitle, .document-name") && !el.querySelector(TITLE_SEL) && !el.querySelector(":scope > .thai-dnd5e-paren") ) {
         const paren = document.createElement("span");
         paren.className = "thai-dnd5e-paren"; paren.textContent = ` (${th})`;
         el.append(paren);
