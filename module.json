@@ -2,7 +2,7 @@
   "id": "thai-dnd5e",
   "title": "D&D 5e ภาษาไทย – คาถาและสภาวะ",
   "description": "<p>แสดงคำอธิบายคาถาและสภาวะ (conditions) ของ D&D 5e (SRD 5.1) เป็นภาษาไทย ชื่อยังเป็นภาษาอังกฤษ พร้อมกล่องสรุป \"ใครทอยอะไร\" ให้ GM อ่านได้ทันทีตอนร่ายคาถา ไม่แก้ข้อมูลในโลก ปิดโมดูลแล้วกลับเป็นภาษาอังกฤษ</p><p>Thai descriptions for D&D 5e SRD spells and conditions (dnd5e system).</p>",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -32,6 +32,11 @@
   ],
   "license": "LICENSE.md",
   "languages": [
+    {
+      "lang": "th",
+      "name": "ภาษาไทย (Thai)",
+      "path": "lang/th-core.json"
+    },
     {
       "lang": "th",
       "name": "ภาษาไทย (Thai)",

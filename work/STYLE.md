@@ -103,3 +103,9 @@ input เป็น array ของ `{key, path, en}` ผลลัพธ์เป
 - ทำงานเฉพาะในโฟลเดอร์ tmp ของตัวเอง ห้ามใช้ scratchpad ร่วม เพราะมี agent อื่นทำงานพร้อมกัน
 - Spellcasting ของมอนสเตอร์: At Will → "ร่ายได้ไม่จำกัด:", N/Day Each → "วันละ N ครั้ง ต่อคาถา:", N/Day → "วันละ N ครั้ง:", "(level N version)" → "(ฉบับระดับ N)", spell save DC → "DC เซฟคาถา"
 - ศัพท์เกม Emanation, Bloodied, Heavily Obscured, Lightly Obscured คงเป็นอังกฤษ
+
+# ส่วนเพิ่ม: หน้าตา Foundry core (ไฟล์ work/in/core_N.json)
+รูปแบบและวิธีตรวจเหมือน UI ของ dnd5e ข้างบน ตรวจด้วย `python -I tools/check_ui.py work/in/core_N.json work/out/core_N.json`
+- ศัพท์ Foundry: Actor → ตัวละคร, Item → ไอเทม, Scene → ฉาก, Journal / Journal Entry → บันทึก, Compendium → Compendium, Macro → มาโคร, Playlist → เพลย์ลิสต์, Roll Table → ตารางสุ่ม, Token → โทเค็น, Combat Encounter → การต่อสู้, Combatant → ผู้ร่วมต่อสู้, Turn → เทิร์น, Round → รอบ, Chat → แชท, Folder → โฟลเดอร์, Module → โมดูล, Game Settings → ตั้งค่าเกม, Gamemaster → Gamemaster, Player → ผู้เล่น, Canvas → แผนที่, Tile → ไทล์, Wall → กำแพง, Light → แสง, Sound → เสียง, Drawing → ภาพวาด, Region → พื้นที่, Ownership → สิทธิ์, Sheet → ชีต, Sidebar → แถบข้าง, Hotbar → แถบลัด
+- คงอังกฤษ: ชื่อผลิตภัณฑ์ (Foundry Virtual Tabletop), ชื่อปุ่มคีย์บอร์ด (Ctrl, Shift, Alt), ชื่อรูปแบบไฟล์ (JSON, PNG, WebP), หน่วย (px, ms)
+- ข้อความ error/คำเตือนแปลให้ชัด สั้น อ่านเข้าใจได้
