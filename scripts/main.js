@@ -108,9 +108,12 @@ function translatePage(page) {
 
 // ---- Display layer: Thai for English words left inside Thai text, Thai names on hover ----
 let wordRE = null, wordMap = null;
+// Player characters keep their own names (Randal stays Randal); monsters get Thai names.
+const PCS = new Set(DATA.pcs ?? []);
 function buildWords() {
+  for ( const a of game.actors ?? [] ) if ( a.type === "character" ) PCS.add(a.name);
   wordMap = new Map();
-  for ( const [en, th] of Object.entries(DATA.names ?? {}) ) if ( en.length >= 4 ) wordMap.set(en, th);
+  for ( const [en, th] of Object.entries(DATA.names ?? {}) ) if ( en.length >= 4 && !PCS.has(en) ) wordMap.set(en, th);
   for ( const [en, th] of Object.entries(DATA.terms ?? {}) ) {
     if ( en.startsWith("_") ) continue;
     wordMap.set(en, th); wordMap.set(en.toLowerCase(), th);
@@ -124,19 +127,33 @@ function lookupWord(m) {
   return wordMap.get(m) ?? (DATA.terms?.[m] || null) ?? wordMap.get(m.toLowerCase())
     ?? wordMap.get(m[0].toUpperCase() + m.slice(1).toLowerCase()) ?? null;
 }
-const SKIP = "script, style, code, [contenteditable], prose-mirror, textarea, .thai-dnd5e-term";
-function thaiizeText(root) {
+const SKIP = "script, style, code, [contenteditable], prose-mirror, textarea, .thai-dnd5e-term, .thai-dnd5e-name";
+// Whole-interface pass (Thai names mode): also leave tooltips (they show the English on purpose),
+// text being edited, and chat input alone.
+const SKIP_UI = SKIP + ", #tooltip, pre, .editor, #chat-message, .chat-form, [data-no-thai]";
+function thaiizeText(root, skip = SKIP) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const nodes = [];
   for ( let n = walker.nextNode(); n; n = walker.nextNode() ) {
-    if ( /[A-Za-z]{3}/.test(n.nodeValue) && !n.parentElement?.closest(SKIP) ) nodes.push(n);
+    if ( /[A-Za-z]{2}/.test(n.nodeValue) && !n.parentElement?.closest(skip) ) nodes.push(n);
   }
   for ( const node of nodes ) {
     const text = node.nodeValue;
     wordRE.lastIndex = 0;
     if ( !wordRE.test(text) ) continue;
     wordRE.lastIndex = 0;
-    const plain = !!node.parentElement.closest("a, #tooltip, [data-tooltip], [data-tooltip-html]");
+    const parent = node.parentElement;
+    const plain = !!parent.closest("a, #tooltip, [data-tooltip], [data-tooltip-html], option, button, label");
+    // The whole text is one name or term: swap it in place, English on the parent's hover.
+    const whole = text.trim();
+    const single = whole.length && lookupWord(whole);
+    if ( single && wordRE.exec(whole)?.[0].length === whole.length ) {
+      wordRE.lastIndex = 0;
+      node.nodeValue = text.replace(whole, single);
+      if ( !plain && !parent.childElementCount ) parent.dataset.tooltip = whole;
+      continue;
+    }
+    wordRE.lastIndex = 0;
     const frag = document.createDocumentFragment();
     let last = 0, changed = false;
     for ( const m of text.matchAll(wordRE) ) {
@@ -165,11 +182,11 @@ function thaiizeText(root) {
 }
 const TITLE_SEL = ".name-stacked .subtitle, .name-stacked .title, .item-name .title, .document-name, .card-header .title, h4.item-name, .item-name > .name";
 let showThaiNames = false;
-const thaiName = en => DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined);
+const thaiName = en => PCS.has(en) ? undefined : (DATA.names?.[en] ?? (showThaiNames ? DATA.terms?.[en] : undefined));
 function addThaiNames(root) {
   for ( const el of root.querySelectorAll(TITLE_SEL) ) {
     if ( el.dataset.thaiName ) continue;
-    if ( el.matches(".document-name") && el.closest(".actor") ) continue;  // keep character names
+    if ( !showThaiNames && el.matches(".document-name") && el.closest(".actor") ) continue;  // keep actor names
     const en = el.textContent.trim();
     const th = thaiName(en);
     if ( !th ) continue;
@@ -254,6 +271,7 @@ function processNode(el) {
   addThaiNames(el);
   const blocks = el.matches(".thai-dnd5e") ? [el] : el.querySelectorAll(".thai-dnd5e");
   for ( const b of blocks ) thaiizeText(b);
+  if ( showThaiNames && !el.closest("#tooltip") ) thaiizeText(el, SKIP_UI);
 }
 function startDisplayLayer() {
   buildWords();
@@ -342,10 +360,32 @@ function translateWelcome(message, html) {
     + `<p class="nue">${L(parts[2])}</p><footer class="nue">${L("FirstLaunchHint")}</footer>`;
 }
 
+function thaiCanvasNames() {
+  const T = foundry.canvas?.placeables?.Token ?? CONFIG.Token.objectClass;
+  const orig = T?.prototype?._refreshNameplate;
+  if ( !orig ) return;
+  T.prototype._refreshNameplate = function(...args) {
+    const r = orig.apply(this, args);
+    const th = thaiName(this.document.name);
+    if ( th && this.nameplate ) this.nameplate.text = th;
+    return r;
+  };
+}
+function spacedLists() {
+  const orig = game.i18n.getListFormatter.bind(game.i18n);
+  game.i18n.getListFormatter = function(options) {
+    const f = orig(options);
+    return new Proxy(f, { get(t, prop) {
+      if ( prop === "format" ) return list => t.format(list).replace(/(?<=\S)(และ|หรือ)/g, " $1").replace(/(และ|หรือ)(?=\S)/g, "$1 ");
+      const v = t[prop]; return typeof v === "function" ? v.bind(t) : v;
+    } });
+  };
+}
+
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "enabled", {
     name: "แสดงคำอธิบายภาษาไทย",
-    hint: "แสดงคำอธิบายคาถา สกิลของคลาส เผ่า ไอเทม มอนสเตอร์ และสภาวะ (SRD) เป็นภาษาไทย ชื่อยังเป็นภาษาอังกฤษ ปิดแล้วกลับเป็นต้นฉบับ (ต้องโหลดหน้าใหม่)",
+    hint: "แสดงคำอธิบายคาถา สกิลของคลาส เผ่า ไอเทม มอนสเตอร์ สภาวะ กฎ และตารางสุ่ม (SRD) เป็นภาษาไทย ปิดแล้วกลับเป็นต้นฉบับ (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
   game.settings.register(MODULE_ID, "gmBox", {
@@ -359,8 +399,8 @@ Hooks.once("init", () => {
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
   game.settings.register(MODULE_ID, "thaiNames", {
-    name: "ชื่อเป็นภาษาไทย (ชี้เมาส์เห็นชื่ออังกฤษ)",
-    hint: "แสดงชื่อค่าสถานะ สกิล คาถา ไอเทม และความสามารถเป็นภาษาไทย ชี้เมาส์ที่ชื่อแล้วเห็นชื่ออังกฤษเดิม (ต้องโหลดหน้าใหม่)",
+    name: "ไทยทั้งหมด: ชื่อเป็นภาษาไทย (ชี้เมาส์เห็นชื่ออังกฤษ)",
+    hint: "แสดงชื่อค่าสถานะ ทักษะ คาถา ไอเทม ความสามารถ เอฟเฟกต์ มอนสเตอร์ บทกฎ ตาราง และโฟลเดอร์เป็นภาษาไทย ชื่อตัวละครผู้เล่นคงเดิม ชี้เมาส์ที่ชื่อแล้วเห็นชื่ออังกฤษ ต้องตั้งภาษาเป็นไทย (ต้องโหลดหน้าใหม่)",
     scope: "client", config: true, type: Boolean, default: true, requiresReload: true
   });
   if ( !game.settings.get(MODULE_ID, "enabled") ) return;
@@ -374,6 +414,8 @@ Hooks.once("init", () => {
       thaiAbilitySkillNames();
     });
     Hooks.once("setup", relabelConfig);
+    Hooks.once("i18nInit", spacedLists);
+    thaiCanvasNames();
   }
   showGmBox = game.settings.get(MODULE_ID, "gmBox");
   wrapPrepare(CONFIG.Item.documentClass, translateItem);

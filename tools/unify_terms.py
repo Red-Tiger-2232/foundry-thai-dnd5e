@@ -4,6 +4,7 @@ Also used by merge_text.py so later merges stay consistent.
 Usage: python tools/unify_terms.py [--write]"""
 import json, pathlib, re, sys
 RULES = [
+    ("ออร์ก", "ออร์ค"), ("ตัวระบุ", "รหัสอ้างอิง"),
     # planes: ระนาบ family (พหุภพ for multiverse)
     ("พหุจักรวาล", "พหุภพ"), ("ระนาบภพ", "ระนาบ"), ("ภพอีเธอเรียล", "ระนาบอีเธอเรียล"),
     ("ภพเบื้องล่าง", "ระนาบเบื้องล่าง"), ("ระนาบชั้นล่าง", "ระนาบเบื้องล่าง"), ("ภพล่าง", "ระนาบเบื้องล่าง"),

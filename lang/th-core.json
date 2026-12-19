@@ -18,7 +18,7 @@
     "ExportEdit": "สร้างการผจญภัยใหม่อีกครั้ง",
     "ExportSubmit": "สร้างการผจญภัย",
     "ExportDropZone": "ลากเนื้อหาจากเวิลด์ของคุณมาวาง เพื่อใส่ลงในการผจญภัย",
-    "ExportPackNoSystem": "คุณกำลังส่งออกตัวละครหรือไอเทมไปยังการผจญภัยที่ไม่ผูกกับระบบใด Compendium ของการผจญภัยต้องมีช่อง system ที่ตรงกับระบบของตัวละครหรือไอเทมเหล่านี้",
+    "ExportPackNoSystem": "คุณกำลังส่งออกตัวละครหรือไอเทมไปยังการผจญภัยที่ไม่ผูกกับระบบใด คลังข้อมูลของการผจญภัยต้องมีช่องระบุระบบที่ตรงกับระบบของตัวละครหรือไอเทมเหล่านี้",
     "ExportPrimaryDocumentsOnly": "เพิ่มได้เฉพาะเอกสารหลักที่อยู่ในเวิลด์นี้เท่านั้น",
     "CreateSuccess": "สร้างการผจญภัย \"{name}\" สำเร็จแล้ว!",
     "UpdateSuccess": "อัปเดตการผจญภัย \"{name}\" สำเร็จแล้ว!",
@@ -383,8 +383,8 @@
     "PrivateRollContent": "{user} ทอยลูกเต๋าแบบส่วนตัว",
     "UnknownUser": "ผู้ใช้ไม่ทราบชื่อ",
     "MODES": {
-      "blind": "ซ่อนจาก Gamemaster",
-      "gm": "เฉพาะ Gamemaster",
+      "blind": "ส่งลับให้ผู้คุมเกม",
+      "gm": "เฉพาะผู้คุมเกม",
       "ic": "สาธารณะในนามตัวละคร",
       "public": "สาธารณะในนามผู้ใช้",
       "self": "เฉพาะตัวเอง"
@@ -397,8 +397,8 @@
     "EncounterPrevious": "ไปการต่อสู้ก่อนหน้า",
     "EncounterNext": "ไปการต่อสู้ถัดไป",
     "End": "จบการต่อสู้",
-    "InitiativeRoll": "ทอย Initiative",
-    "InitiativeReset": "รีเซ็ต Initiative",
+    "InitiativeRoll": "ทอยลำดับการเล่น",
+    "InitiativeReset": "รีเซ็ตลำดับการเล่น",
     "ClearMovementHistories": "ล้างประวัติการเคลื่อนที่",
     "EndTitle": "จบการต่อสู้",
     "EndConfirmation": "จบการต่อสู้นี้และล้างรายการเทิร์น?",
@@ -410,9 +410,9 @@
     "Rounds": "รอบ",
     "RoundPrev": "รอบก่อนหน้า",
     "RoundNext": "รอบถัดไป",
-    "RollNPC": "ทอยให้ NPC",
+    "RollNPC": "ทอยให้ตัวละครประกอบ",
     "RollAll": "ทอยทั้งหมด",
-    "RollsInitiative": "{name} ทอย Initiative!",
+    "RollsInitiative": "{name} ทอยลำดับการเล่น!",
     "Settings": "ตั้งค่าตัวติดตามการต่อสู้",
     "SettingsSave": "บันทึกการตั้งค่าตัวติดตาม",
     "SidebarTitle": "ตัวติดตามการต่อสู้",
@@ -506,14 +506,14 @@
       "defeated.label": "พ่ายแพ้",
       "hidden.label": "ซ่อน",
       "img.label": "ภาพย่อ",
-      "initiative.label": "ค่า Initiative"
+      "initiative.label": "ค่าลำดับการเล่น"
     },
     "ACTIONS": {
       "Create": "สร้างผู้ร่วมต่อสู้",
       "Update": "อัปเดตผู้ร่วมต่อสู้",
       "Remove": "นำผู้ร่วมต่อสู้ออก",
-      "Clear": "ล้าง Initiative",
-      "Reroll": "ทอย Initiative ใหม่",
+      "Clear": "ล้างลำดับการเล่น",
+      "Reroll": "ทอยลำดับการเล่นใหม่",
       "ClearMovementHistory": "ล้างประวัติการเคลื่อนที่"
     }
   },
@@ -533,56 +533,56 @@
     "Yes": "ใช่"
   },
   "COMPENDIUM": {
-    "Name": "ชื่อ Compendium",
-    "Create": "สร้าง Compendium",
-    "CreateHint": "สร้างแพ็ก Compendium ใหม่ในเวิลด์ปัจจุบันของคุณ",
+    "Name": "ชื่อคลังข้อมูล",
+    "Create": "สร้างคลังข้อมูล",
+    "CreateHint": "สร้างแพ็กคลังข้อมูลใหม่ในเวิลด์ปัจจุบันของคุณ",
     "FilterDocuments": "กรองเอกสารตามประเภท",
     "ClearFilters": "ล้างตัวกรอง",
     "Delete": {
       "Option": "ลบ",
-      "Title": "ลบ Compendium: {compendium}",
-      "Warning": "แพ็ก Compendium นี้จะถูกลบถาวรและกู้คืนไม่ได้"
+      "Title": "ลบคลังข้อมูล: {compendium}",
+      "Warning": "แพ็กคลังข้อมูลนี้จะถูกลบถาวรและกู้คืนไม่ได้"
     },
     "DeleteEntry": "ลบรายการ",
     "Duplicate": {
       "Option": "ทำสำเนา",
-      "Title": "ทำสำเนา Compendium: {compendium}",
-      "Label": "ชื่อ Compendium ใหม่",
-      "Hint": "ทำสำเนา Compendium นี้ลงในเวิลด์ของคุณ เพื่อได้สำเนาในเครื่องที่แก้ไขได้อย่างปลอดภัย",
+      "Title": "ทำสำเนาคลังข้อมูล: {compendium}",
+      "Label": "ชื่อคลังข้อมูลใหม่",
+      "Hint": "ทำสำเนาคลังข้อมูลนี้ลงในเวิลด์ของคุณ เพื่อได้สำเนาในเครื่องที่แก้ไขได้อย่างปลอดภัย",
       "Submit": "ทำสำเนา"
     },
-    "ErrorRequireTitle": "ต้องใส่ชื่อจึงจะสร้างแพ็ก Compendium ของเวิลด์ได้",
+    "ErrorRequireTitle": "ต้องใส่ชื่อจึงจะสร้างแพ็กคลังข้อมูลของเวิลด์ได้",
     "ImportAll": {
       "Option": "นำเข้าเนื้อหาทั้งหมด",
       "Title": "นำเข้าเนื้อหาทั้งหมด: {compendium}",
       "Submit": "นำเข้า",
-      "Hint": "นำเข้าเนื้อหาทั้งหมดจากแพ็ก Compendium นี้ลงในโฟลเดอร์ใหม่หรือโฟลเดอร์ที่มีอยู่ การนำเข้าแพ็ก Compendium ขนาดใหญ่จะทำให้โปรแกรมช้าลง",
+      "Hint": "นำเข้าเนื้อหาทั้งหมดจากแพ็กคลังข้อมูลนี้ลงในโฟลเดอร์ใหม่หรือโฟลเดอร์ที่มีอยู่ การนำเข้าแพ็กคลังข้อมูลขนาดใหญ่จะทำให้โปรแกรมช้าลง",
       "Start": "กำลังนำเข้า {type} {number} รายการ และโฟลเดอร์ {folderNumber} โฟลเดอร์ ลงในโฟลเดอร์ {folder} กรุณารอสักครู่",
       "Finish": "นำเข้า {type} {number} รายการ และโฟลเดอร์ {folderNumber} โฟลเดอร์ ลงในโฟลเดอร์ {folder} สำเร็จแล้ว"
     },
     "ImportFolder": {
-      "InvalidDocument": "นำเข้าเอกสารประเภท {type} ลงในคอลเลกชันโฟลเดอร์ของ Compendium {collection} ไม่ได้",
-      "InvalidDocuments": "นำเข้าได้เฉพาะเอกสารประเภทโฟลเดอร์ลงในคอลเลกชันโฟลเดอร์ของ Compendium {collection}"
+      "InvalidDocument": "นำเข้าเอกสารประเภท {type} ลงในคอลเลกชันโฟลเดอร์ของคลังข้อมูล {collection} ไม่ได้",
+      "InvalidDocuments": "นำเข้าได้เฉพาะเอกสารประเภทโฟลเดอร์ลงในคอลเลกชันโฟลเดอร์ของคลังข้อมูล {collection}"
     },
     "ImportEntry": "นำเข้ารายการ",
     "Locked": "{title} [ล็อก]",
     "Migration": {
-      "Begin": "เริ่มย้ายข้อมูลแพ็ก Compendium {collection} กรุณารอสักครู่",
-      "Complete": "ย้ายข้อมูลแพ็ก Compendium {collection} สำเร็จแล้ว"
+      "Begin": "เริ่มย้ายข้อมูลแพ็กคลังข้อมูล {collection} กรุณารอสักครู่",
+      "Complete": "ย้ายข้อมูลแพ็กคลังข้อมูล {collection} สำเร็จแล้ว"
     },
-    "SidebarTitle": "แพ็ก Compendium",
+    "SidebarTitle": "แพ็กคลังข้อมูล",
     "Type": "ประเภทเอกสาร",
-    "TypeHint": "แพ็ก Compendium แต่ละแพ็กเก็บเอกสารได้ประเภทเดียว",
+    "TypeHint": "แพ็กคลังข้อมูลแต่ละแพ็กเก็บเอกสารได้ประเภทเดียว",
     "ToggleLocked": {
       "Title": "สลับล็อกการแก้ไข: {compendium}",
       "Lock": "ล็อก",
       "Unlock": "ปลดล็อก",
-      "Warning": "คุณกำลังปลดล็อกเพื่อแก้ไข Compendium ที่ไม่ได้เป็นของเวิลด์นี้ การแก้ไขในแพ็ก Compendium นี้อาจหายไปเมื่อระบบหรือโมดูลเจ้าของถูกอัปเดต คุณอาจทำสำเนา Compendium ลงในเวิลด์ของคุณแทน ต้องการทำอย่างไร?"
+      "Warning": "คุณกำลังปลดล็อกเพื่อแก้ไขคลังข้อมูลที่ไม่ได้เป็นของเวิลด์นี้ การแก้ไขในแพ็กคลังข้อมูลนี้อาจหายไปเมื่อระบบหรือโมดูลเจ้าของถูกอัปเดต คุณอาจทำสำเนาคลังข้อมูลลงในเวิลด์ของคุณแทน ต้องการทำอย่างไร?"
     },
-    "CannotViewWarning": "คุณไม่มีสิทธิ์ดูแพ็ก Compendium นี้",
-    "ModifyLocked": "แก้ไขเนื้อหาในแพ็ก Compendium นี้ไม่ได้ เพราะถูกล็อกอยู่",
-    "ModifyPermissionDenied": "คุณไม่มีสิทธิ์แก้ไขแพ็ก Compendium นี้",
-    "CreatePermissionDenied": "คุณไม่มีสิทธิ์สร้างแพ็ก Compendium",
+    "CannotViewWarning": "คุณไม่มีสิทธิ์ดูแพ็กคลังข้อมูลนี้",
+    "ModifyLocked": "แก้ไขเนื้อหาในแพ็กคลังข้อมูลนี้ไม่ได้ เพราะถูกล็อกอยู่",
+    "ModifyPermissionDenied": "คุณไม่มีสิทธิ์แก้ไขแพ็กคลังข้อมูลนี้",
+    "CreatePermissionDenied": "คุณไม่มีสิทธิ์สร้างแพ็กคลังข้อมูล",
     "OwnershipInheritBelow": "สืบทอดจากด้านล่าง",
     "OwnershipReset": "คืนค่าเริ่มต้น",
     "ART": {
@@ -596,17 +596,17 @@
       },
       "SETTING": {
         "Hint": "ตั้งค่าว่าจะใช้ภาพที่มาจากระบบและโมดูลใดบ้าง",
-        "Label": "ภาพจาก Compendium",
-        "Title": "ภาพจาก Compendium"
+        "Label": "ภาพจากคลังข้อมูล",
+        "Title": "ภาพจากคลังข้อมูล"
       }
     },
-    "CopyId": "คัดลอก ID ของ Compendium",
-    "IdCopiedClipboard": "คัดลอก ID ของ Compendium \"{id}\" ไปที่คลิปบอร์ดแล้ว"
+    "CopyId": "คัดลอกรหัสของคลังข้อมูล",
+    "IdCopiedClipboard": "คัดลอกรหัสคลังข้อมูล \"{id}\" ไปที่คลิปบอร์ดแล้ว"
   },
   "CONTROLS": {
     "Title": "คู่มือปุ่มควบคุมเกม",
     "NavLabel": "แถบเครื่องมือแผนที่",
-    "Instructions": "หน้านี้อธิบายคำสั่งคีย์บอร์ดและเมาส์ที่ใช้บ่อยในการควบคุมส่วนต่าง ๆ ของ Foundry Virtual Tabletop บางคำสั่งใช้ได้เฉพาะ Game Master ซึ่งจะไฮไลต์ด้วยสีม่วงอ่อน",
+    "Instructions": "หน้านี้อธิบายคำสั่งคีย์บอร์ดและเมาส์ที่ใช้บ่อยในการควบคุมส่วนต่าง ๆ ของ Foundry Virtual Tabletop บางคำสั่งใช้ได้เฉพาะผู้คุมเกม ซึ่งจะไฮไลต์ด้วยสีม่วงอ่อน",
     "GroupToken": "ควบคุมโทเค็น",
     "CommonForceSnap": "บังคับให้ติดจุดตาราง",
     "BasicSelect": "เลือกโทเค็น",
@@ -689,7 +689,7 @@
     "RegionCircle": "วาดวงกลม",
     "RegionEllipse": "วาดวงรี",
     "RegionRing": "วาดวงแหวน",
-    "RegionEmanation": "วาด Emanation",
+    "RegionEmanation": "วาดรัศมีรอบตัว",
     "RegionCone": "วาดกรวย",
     "RegionLine": "วาดเส้นตรง",
     "RegionPolygon": "วาดรูปหลายเหลี่ยม",
@@ -743,8 +743,8 @@
     "Click": "คลิก",
     "ClickDrag": "คลิกค้างแล้วลาก",
     "ClickOrClickDrag": "<span class=\"reference\">คลิก</span> หรือ <span class=\"reference\">คลิกค้างแล้วลาก</span>",
-    "Control": "Control",
-    "Ctrl": "Control",
+    "Control": "Ctrl",
+    "Ctrl": "Ctrl",
     "CtrlAbbr": "CTRL",
     "CtrlClickDrag": "{mod} + คลิกค้างแล้วลาก",
     "Alt": "ALT",
@@ -758,7 +758,7 @@
     "ShiftScroll": "SHIFT + เลื่อนลูกกลิ้ง",
     "ShiftOrCtrlScroll": "<span class=\"reference\">SHIFT + เลื่อนลูกกลิ้ง</span> หรือ <span class=\"reference\">{mod} + เลื่อนลูกกลิ้ง</span>",
     "ShiftDrag": "SHIFT + ลาก",
-    "Spacebar": "SPACEBAR",
+    "Spacebar": "สเปซบาร์",
     "Delete": "DELETE",
     "Drag": "ลาก",
     "Drop": "วาง",
@@ -778,7 +778,7 @@
     "RulerPlaceWaypoint": "วางจุดแวะของไม้บรรทัด",
     "RulerRemoveWaypoint": "ลบจุดแวะของไม้บรรทัด",
     "ObjectSheet": "เปิดชีตของวัตถุที่อ้างถึง",
-    "ObjectHUD": "แสดง HUD ของวัตถุ (ถ้ามี)",
+    "ObjectHUD": "แสดงแถบควบคุมของวัตถุ (ถ้ามี)",
     "ObjectConfig": "เปิดหน้าตั้งค่าของวัตถุ",
     "ObjectDrag": "ย้ายวัตถุที่ควบคุมอยู่",
     "ObjectDragCancel": "ยกเลิกการลาก",
@@ -807,7 +807,7 @@
     "CommonHide": "ซ่อน",
     "CommonDelete": "ลบ",
     "CommonRotate": "หมุน",
-    "CommonToggleHUD": "เปิด/ปิด HUD",
+    "CommonToggleHUD": "เปิด/ปิดแถบควบคุม",
     "CommonDraw": "วาด",
     "CommonDrawProportional": "วาดตามสัดส่วน",
     "CommonPlace": "วาง",
@@ -822,7 +822,7 @@
     "CommonSelect": "เลือก",
     "CommonSelectMultiple": "เลือกหลายอัน",
     "CommonOpenSheet": "เปิดชีต",
-    "DisableToolclips": "ปิดคำแนะนำเครื่องมือ (Toolclips) เหล่านี้ได้ในตั้งค่า",
+    "DisableToolclips": "ปิดคำแนะนำเครื่องมือเหล่านี้ได้ในตั้งค่า",
     "CutObjects": "ตัดวัตถุ{type} {count} ชิ้น",
     "CopiedObjects": "คัดลอกวัตถุ{type} {count} ชิ้น",
     "PastedObjects": "วางวัตถุ{type} {count} ชิ้น",
@@ -849,7 +849,7 @@
     },
     "FULFILLMENT": {
       "Default": "ทอยดิจิทัลของ Foundry VTT",
-      "Mersenne": "ทอยดิจิทัล (Mersenne Twister)",
+      "Mersenne": "ทอยดิจิทัล (อัลกอริทึมเมอร์เซนน์ทวิสเตอร์)",
       "Manual": "ใส่ผลเอง",
       "UseDefault": "ใช้ค่าเริ่มต้น"
     }
@@ -868,7 +868,7 @@
     "ImportDataHint2": "การนี้จะเขียนทับข้อมูลของ {name} และย้อนกลับไม่ได้",
     "ImportSource": "ข้อมูลต้นทาง",
     "Imported": "นำเข้าข้อมูล{document} \"{name}\" จาก JSON สำเร็จ",
-    "ReplaceWarning": "มีเอกสาร {link} ที่ ID <code>{id}</code> อยู่ในคอลเลกชันนี้แล้ว จะแทนที่หรือสร้างสำเนา?",
+    "ReplaceWarning": "มีเอกสาร {link} ที่มีรหัส <code>{id}</code> อยู่ในคอลเลกชันนี้แล้ว จะแทนที่หรือสร้างสำเนา?",
     "SheetPermissionWarn": "คุณไม่มีสิทธิ์ดูชีต{document}นี้",
     "UsePermissionWarn": "คุณไม่มีสิทธิ์ใช้{document}นี้",
     "IdCopiedClipboard": "คัดลอก{label} {type} \"{id}\" ไปคลิปบอร์ดแล้ว",
@@ -1009,7 +1009,7 @@
       "fontSize.label": "ขนาดอักษร",
       "interface": {
         "label": "บทบาทของภาพวาด",
-        "hint": "ภาพวาดแบบ \"วัตถุ\" จะแสดงในกลุ่มแผนที่หลัก และได้รับผลจากแสงและหมอกสำรวจ (fog of war) ส่วนแบบ \"ข้อมูล\" จะแสดงในกลุ่มหน้าจอ และผู้เล่นทุกคนเห็นได้ถ้าไม่ได้ซ่อน"
+        "hint": "ภาพวาดแบบ \"วัตถุ\" จะแสดงในกลุ่มแผนที่หลัก และได้รับผลจากแสงและหมอกสำรวจ ส่วนแบบ \"ข้อมูล\" จะแสดงในกลุ่มหน้าจอ และผู้เล่นทุกคนเห็นได้ถ้าไม่ได้ซ่อน"
       },
       "name": {
         "hint": "ชื่อสำหรับช่วยระบุภาพวาด (ไม่ใส่ก็ได้)",
@@ -1038,37 +1038,37 @@
     "StatusAsleep": "หลับ",
     "StatusBleeding": "เลือดออก",
     "StatusBlessed": "ได้รับพร",
-    "StatusBlind": "Blind",
+    "StatusBlind": "ตาบอด",
     "StatusBurning": "ติดไฟ",
     "StatusBurrow": "มุดดิน",
     "StatusCorrode": "ถูกกัดกร่อน",
     "StatusCursed": "ต้องคำสาป",
     "StatusDead": "ตาย",
-    "StatusDeaf": "Deaf",
+    "StatusDeaf": "หูหนวก",
     "StatusDegen": "เสื่อมถอย",
     "StatusDisease": "ติดโรค",
     "StatusDowngrade": "อ่อนแอลง",
-    "StatusFear": "Frightened",
+    "StatusFear": "หวาดกลัว",
     "StatusFireShield": "โล่ไฟ",
     "StatusFlying": "บิน",
     "StatusFrozen": "แช่แข็ง",
     "StatusHolyShield": "โล่ศักดิ์สิทธิ์",
     "StatusHover": "ลอยตัว",
     "StatusIceShield": "โล่น้ำแข็ง",
-    "StatusInvisible": "Invisible",
+    "StatusInvisible": "ล่องหน",
     "StatusMagicShield": "โล่เวท",
     "StatusMarked": "ถูกหมายตัว",
-    "StatusParalysis": "Paralyzed",
-    "StatusPoison": "Poisoned",
-    "StatusProne": "Prone",
+    "StatusParalysis": "เป็นอัมพาต",
+    "StatusPoison": "ติดพิษ",
+    "StatusProne": "ล้มคว่ำ",
     "StatusRadiation": "กัมมันตรังสี",
     "StatusRegen": "ฟื้นตัว",
-    "StatusRestrained": "Restrained",
+    "StatusRestrained": "ถูกพันธนาการ",
     "StatusShocked": "ถูกช็อต",
     "StatusSilenced": "ถูกปิดเสียง",
-    "StatusStunned": "Stunned",
+    "StatusStunned": "มึนงง",
     "StatusTarget": "ถูกเล็งเป้า",
-    "StatusUnconscious": "Unconscious",
+    "StatusUnconscious": "หมดสติ",
     "StatusUpgrade": "เสริมพลัง",
     "Submit": "บันทึกการเปลี่ยนแปลง",
     "CHANGES": {
@@ -1182,7 +1182,7 @@
         "combatant.label": "ผู้ร่วมต่อสู้",
         "round.label": "รอบ",
         "turn.label": "เทิร์น",
-        "initiative.label": "Initiative",
+        "initiative.label": "ลำดับการเล่น",
         "time.label": "เวลาเริ่ม"
       },
       "duration": {
@@ -1200,7 +1200,7 @@
       "Header": "เริ่มเอฟเฟกต์",
       "Time": "เวลาเริ่ม",
       "Combat": "รอบ {round} เทิร์น {turn}",
-      "Combatant": "{combatant} (ทอย Initiative: {initiative})",
+      "Combatant": "{combatant} (ทอยลำดับการเล่น: {initiative})",
       "NoInitiative": "ยังไม่ทอย"
     },
     "TABS": {
@@ -1218,12 +1218,12 @@
     "InvalidAdminCredentials": "ชื่อผู้ใช้หรือรหัสผ่านผู้ดูแลเซิร์ฟเวอร์ไม่ถูกต้อง ถ้าลืม ต้องลบไฟล์ <strong>Config/admin.txt</strong> ในโฟลเดอร์ข้อมูลผู้ใช้ด้วยตัวเอง",
     "TooManyAdminAttempts": "ล็อกอินผู้ดูแลเซิร์ฟเวอร์ผิดหลายครั้งเกินไป โปรดลองใหม่ในอีกไม่กี่นาที",
     "LoadPackages": "เชื่อมต่อเซิร์ฟเวอร์ Foundry เพื่อดูแพ็กเกจไม่สำเร็จ โปรดตรวจว่าแอปอนุญาตการเชื่อมต่อขาออก",
-    "NoTargetUsersForWhisper": "ไม่พบผู้ใช้ที่จะกระซิบถึง ตรวจตัวสะกด หรือลองใช้ \"/w [User Name]\" แทน",
+    "NoTargetUsersForWhisper": "ไม่พบผู้ใช้ที่จะกระซิบถึง ตรวจตัวสะกด หรือลองใช้ \"/w [ชื่อผู้ใช้]\" แทน",
     "CantWhisper": "คุณไม่มีสิทธิ์ส่งข้อความกระซิบถึงผู้ใช้อื่น",
     "RendererNotDetected": "ระบุตัวเรนเดอร์ GPU ไม่ได้ ประสิทธิภาพอาจผิดปกติ",
     "NoHardwareAcceleration": "เบราว์เซอร์ของคุณไม่ได้เปิดการเร่งความเร็วด้วยฮาร์ดแวร์ ซึ่งจะทำให้ Foundry Virtual Tabletop ช้ามากและภาพผิดพลาด โปรดเปิดการเร่งความเร็วด้วยฮาร์ดแวร์ในตั้งค่าเบราว์เซอร์",
     "RequiresFullReinstall": "Foundry Virtual Tabletop เวอร์ชัน {version} พร้อมแล้ว แต่ติดตั้งจากในแอป Foundry Virtual Tabletop ไม่ได้ เพราะต้องอัปเดตส่วนประกอบหลักที่ได้มาจากการติดตั้งซอฟต์แวร์ใหม่จากเว็บ <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a> เท่านั้น",
-    "RequiresGenerationReinstall": "Foundry Virtual Tabletop เวอร์ชัน {version} พร้อมแล้ว แต่ติดตั้งจากในแอป Foundry Virtual Tabletop ไม่ได้ เพราะเป็นอัปเดตรุ่นใหม่ (generation) ที่ต้องติดตั้งเองโดยติดตั้งซอฟต์แวร์ใหม่จากเว็บ <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a>",
+    "RequiresGenerationReinstall": "Foundry Virtual Tabletop เวอร์ชัน {version} พร้อมแล้ว แต่ติดตั้งจากในแอป Foundry Virtual Tabletop ไม่ได้ เพราะเป็นอัปเดตข้ามรุ่นใหญ่ ที่ต้องติดตั้งเองโดยติดตั้งซอฟต์แวร์ใหม่จากเว็บ <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a>",
     "RequiresElectronReinstall": "Foundry Virtual Tabletop เวอร์ชัน {version} พร้อมแล้ว แต่ติดตั้งจากในแอป Foundry Virtual Tabletop ไม่ได้ เพราะมี Electron เวอร์ชันใหม่ที่ต้องติดตั้งเองโดยติดตั้งซอฟต์แวร์ใหม่จากเว็บ <a href=\"https://foundryvtt.com/me/licenses\" target=\"_blank\">foundryvtt.com</a>",
     "DETACHED": {
       "PopupBlocked": "แยกหน้าต่างไม่ได้ คุณอาจเปิดตัวบล็อกป๊อปอัปไว้",
@@ -1237,7 +1237,7 @@
   },
   "WARNING": {
     "GridConfigNoBG": "คุณกำลังใช้เครื่องมือตั้งค่ากริดกับฉากที่ไม่มีภาพพื้นหลัง ตอนนี้ไม่แนะนำ และผลอาจคาดเดาไม่ได้",
-    "ForegroundDimensionsMismatch": "ขนาดภาพชั้นหน้า (Foreground) ไม่ตรงกับภาพชั้นพื้นหลัง (Background) ของฉากนี้ ระบบปรับขนาดภาพชั้นหน้าแล้ว ซึ่งอาจได้ผลที่ไม่ต้องการ",
+    "ForegroundDimensionsMismatch": "ขนาดภาพชั้นหน้าไม่ตรงกับภาพชั้นพื้นหลังของฉากนี้ ระบบปรับขนาดภาพชั้นหน้าแล้ว ซึ่งอาจได้ผลที่ไม่ต้องการ",
     "ObjectDoesNotExist": "ไม่มี{name} \"{identifier}\"",
     "TilingSpriteDeprecation": "โมดูลหรือระบบกำลังใช้คลาส TilingSprite แบบเก่าที่ไม่รองรับแล้ว"
   },
@@ -1245,9 +1245,9 @@
     "Acknowledge": "รับทราบข้อตกลง",
     "Agree": "ยอมรับ",
     "AgreeLabel": "ฉันยอมรับเงื่อนไขเหล่านี้",
-    "AgreeHint": "การเลือกช่องด้านบนแปลว่าคุณได้อ่านและยอมรับเงื่อนไขในข้อตกลงอนุญาตใช้งาน (EULA) ของ Foundry Virtual Tabletop แล้ว",
+    "AgreeHint": "การเลือกช่องด้านบนแปลว่าคุณได้อ่านและยอมรับเงื่อนไขในข้อตกลงอนุญาตใช้งานสำหรับผู้ใช้ของ Foundry Virtual Tabletop แล้ว",
     "Decline": "ไม่ยอมรับ",
-    "Declined": "คุณไม่ยอมรับข้อตกลงอนุญาตใช้งาน (EULA) จึงใช้ซอฟต์แวร์นี้ไม่ได้",
+    "Declined": "คุณไม่ยอมรับข้อตกลงอนุญาตใช้งานสำหรับผู้ใช้ จึงใช้ซอฟต์แวร์นี้ไม่ได้",
     "ErrorAgreeRequired": "ต้องติ๊กช่องเพื่อยืนยันว่ายอมรับข้อตกลงนี้ก่อนจึงจะไปต่อได้"
   },
   "EDITOR": {
@@ -1376,7 +1376,7 @@
     "RemoveFavorite": "นำโฟลเดอร์ออกจากรายการโปรด",
     "DirectoryPathLabel": "ที่อยู่โฟลเดอร์",
     "FilterLabel": "กรองผลลัพธ์",
-    "S3Label": "S3 Bucket",
+    "S3Label": "บักเก็ต S3",
     "Selected": "ที่เลือก",
     "SelectFile": "เลือกไฟล์",
     "SelectFolder": "เลือกโฟลเดอร์",
@@ -1402,7 +1402,7 @@
     "TitleText": "เลือกเอกสาร",
     "TitleGraphics": "เลือกไฟล์ 3D",
     "BrowseTooltip": "เลือกไฟล์",
-    "ErrorDisallowedExtension": "ไฟล์ \"{name}\" มีนามสกุล \"{ext}\" ที่ไม่อนุญาตสำหรับ FilePicker ประเภทนี้\nนามสกุลที่อนุญาต: {allowed}",
+    "ErrorDisallowedExtension": "ไฟล์ \"{name}\" มีนามสกุล \"{ext}\" ที่ไม่อนุญาตสำหรับตัวเลือกไฟล์ประเภทนี้ นามสกุลที่อนุญาต: {allowed}",
     "TABS": {
       "data": "ข้อมูลผู้ใช้",
       "public": "ข้อมูลหลัก",
@@ -1417,7 +1417,7 @@
     "TypeHint": "ฟอนต์ชนิด 'ไฟล์' โหลดจากโฟลเดอร์ข้อมูลของคุณและผู้เล่นจะดาวน์โหลดไป ฟอนต์ชนิด 'ระบบ' ใช้ฟอนต์ในเครื่องของผู้ใช้แต่ละคน เบราว์เซอร์แสดงรายการให้ไม่ได้ด้วยเหตุผลด้านความปลอดภัย จึงต้องพิมพ์ชื่อให้ตรง ถ้าเครื่องใดไม่มีฟอนต์นั้นจะเห็นฟอนต์สำรองแทน",
     "Family": "แบบอักษร",
     "File": "ไฟล์ฟอนต์",
-    "FontPreview": "ตัวอย่างฟอนต์ภาษาไทย กขคง 0123 Sphinx of black quartz",
+    "FontPreview": "ตัวอย่างฟอนต์ภาษาไทย กขคง 0123",
     "RemoveFont": "นำฟอนต์ออก",
     "Style": "สไตล์ฟอนต์",
     "Weight": "ความหนาฟอนต์",
@@ -1580,7 +1580,7 @@
     "Conflict": "อาจชนกับ {conflicts}",
     "CoreKeybindings": "ปุ่มลัดหลัก",
     "CoreMouse": "การควบคุมเมาส์หลัก",
-    "Restricted": "เฉพาะ Gamemaster",
+    "Restricted": "เฉพาะผู้คุมเกม",
     "ReservedModifiers": "ปุ่มปรับพิเศษ: {modifiers}",
     "HowToEdit": "กด {icon} หรือดับเบิลคลิกที่ปุ่มลัดเพื่อเปลี่ยนค่า",
     "CycleView": "สลับมุมมองแผนที่หรือรูปแบบการเคลื่อนที่",
@@ -1623,7 +1623,7 @@
     "RulerWaypoint": "วางจุดแวะของไม้วัด",
     "ExecuteMacro": "ใช้ช่องแถบลัดที่ {number}",
     "SwapMacroPage": "สลับไปหน้าแถบลัดที่ {page}",
-    "MustBeArray": "ต้องส่งค่าเป็น Array",
+    "MustBeArray": "ต้องส่งค่าเป็นอาร์เรย์",
     "ErrorProtectedKey": "ไม่สามารถตั้งปุ่มสงวน \"{key}\" เป็นปุ่มลัดได้",
     "ErrorIllegalModifier": "ปุ่มปรับ \"{key}\" ที่ร้องขอไม่ใช่ค่าที่ใช้ได้ใน KeyboardManager.MODIFIER_KEYS",
     "ErrorReservedModifier": "ไม่สามารถตั้ง \"{key}\" เป็นปุ่มลัดได้ เพราะเป็นปุ่มปรับที่สงวนไว้สำหรับการกระทำนี้",
@@ -1783,11 +1783,11 @@
     "AuthoredBy": "โดย",
     "APPROVAL": {
       "Approve": "อนุมัติมาโคร",
-      "Required": "มาโคร \"{name}\" ต้องได้รับอนุมัติจาก Gamemaster ก่อนจึงจะเรียกใช้ได้",
+      "Required": "มาโคร \"{name}\" ต้องได้รับอนุมัติจากผู้คุมเกมก่อนจึงจะเรียกใช้ได้",
       "Risk": "สคริปต์ที่ประสงค์ร้ายอาจแก้ไขหรือลบข้อมูลใดก็ได้ที่ผู้ใช้ที่รันมันเข้าถึงได้ อนุมัติเฉพาะโค้ดที่คุณตรวจแล้วและเข้าใจเท่านั้น",
-      "Unapproved": "มาโครสคริปต์นี้ต้องได้รับอนุมัติจาก Gamemaster ก่อน ผู้ใช้อื่นจึงจะเรียกใช้ได้",
+      "Unapproved": "มาโครสคริปต์นี้ต้องได้รับอนุมัติจากผู้คุมเกมก่อน ผู้ใช้อื่นจึงจะเรียกใช้ได้",
       "UnknownAuthor": "ผู้ใช้ที่ไม่ทราบชื่อ",
-      "Warning": "การอนุมัติมาโคร \"<strong>{name}</strong>\" ที่เขียนโดย {author} จะทำให้ผู้ใช้ทุกคนที่มีสิทธิ์รันโค้ดนี้ในเครื่องของตนได้ รวมถึง Gamemaster โดยไม่ต้องยืนยันอีก"
+      "Warning": "การอนุมัติมาโคร \"<strong>{name}</strong>\" ที่เขียนโดย {author} จะทำให้ผู้ใช้ทุกคนที่มีสิทธิ์รันโค้ดนี้ในเครื่องของตนได้ รวมถึงผู้คุมเกม โดยไม่ต้องยืนยันอีก"
     },
     "FIELDS": {
       "approver.label": "ผู้อนุมัติ",
@@ -1891,8 +1891,8 @@
   "NUE.FirstLaunchHint": "<i class=\"fas fa-info-circle\"></i> การ์ดแชทนี้แยกออกมาเป็นหน้าต่างได้โดยคลิกขวาที่การ์ด หรือแยกแท็บแชททั้งแท็บโดยคลิกขวาที่ไอคอนกรอบคำพูดด้านบน แท็บอื่นในแถบข้างก็ทำแบบเดียวกันได้",
   "NUE.FirstLaunchInvite": "เชิญผู้เล่น",
   "NUE.FirstLaunchInviteBody": "เมื่อตั้งค่าทุกอย่างเรียบร้อยและพร้อมเชิญผู้เล่น ส่งลิงก์เข้าเวิลด์ของคุณให้พวกเขาได้จาก<a class=\"nue-action\" data-action=\"invite\">ลิงก์เชิญ</a>",
-  "NUE.FirstLaunchKB": "ลองสำรวจทุกแท็บในแถบข้างนี้ และหากต้องการข้อมูลเชิงลึก ดูชุด<a href=\"https://foundryvtt.com/article/tutorial/\" target=\"_blank\">บทเรียน Gamemaster</a> ใน<a href=\"https://foundryvtt.com/kb/\" target=\"_blank\">คลังความรู้</a>ของเรา",
-  "NUE.FirstLaunchTroubleshooting": "หากหน้าต่างลิงก์เชิญแจ้งว่าการเชื่อมต่อปิดอยู่ คุณอาจต้องตั้งค่า port forwarding ดูวิธีได้ใน<a href=\"https://foundryvtt.com/article/port-forwarding/\" target=\"_blank\">คู่มือ Port Forwarding</a> หากยังต้องการความช่วยเหลือ เข้าร่วม Discord ของเราแล้วโพสต์ใน <a href=\"https://discord.com/channels/170995199584108546/689889940590690323\" target=\"_blank\">#install-and-connection</a> สำหรับปัญหาการเชิญ <a href=\"https://discord.com/channels/170995199584108546/486930822465716249\" target=\"_blank\">#troubleshooting</a> สำหรับปัญหาทั่วไปของซอฟต์แวร์ หรือ <a href=\"https://discord.com/channels/170995199584108546/713259405667205193\" target=\"_blank\">#core-how-to</a> เพื่อดูวิธีทำสิ่งต่าง ๆ ใน Foundry VTT",
+  "NUE.FirstLaunchKB": "ลองสำรวจทุกแท็บในแถบข้างนี้ และหากต้องการข้อมูลเชิงลึก ดูชุด<a href=\"https://foundryvtt.com/article/tutorial/\" target=\"_blank\">บทเรียนผู้คุมเกม</a> ใน<a href=\"https://foundryvtt.com/kb/\" target=\"_blank\">คลังความรู้</a>ของเรา",
+  "NUE.FirstLaunchTroubleshooting": "หากหน้าต่างลิงก์เชิญแจ้งว่าการเชื่อมต่อปิดอยู่ คุณอาจต้องตั้งค่าการส่งต่อพอร์ต ดูวิธีได้ใน<a href=\"https://foundryvtt.com/article/port-forwarding/\" target=\"_blank\">คู่มือการส่งต่อพอร์ต</a> หากยังต้องการความช่วยเหลือ เข้าร่วม Discord ของเราแล้วโพสต์ใน <a href=\"https://discord.com/channels/170995199584108546/689889940590690323\" target=\"_blank\">#install-and-connection</a> สำหรับปัญหาการเชิญ <a href=\"https://discord.com/channels/170995199584108546/486930822465716249\" target=\"_blank\">#troubleshooting</a> สำหรับปัญหาทั่วไปของซอฟต์แวร์ หรือ <a href=\"https://discord.com/channels/170995199584108546/713259405667205193\" target=\"_blank\">#core-how-to</a> เพื่อดูวิธีทำสิ่งต่าง ๆ ใน Foundry VTT",
   "PLAYERS": {
     "Title": "ผู้เล่น",
     "List": "รายชื่อผู้เล่น",
@@ -1970,7 +1970,7 @@
     "description.label": "คำอธิบายเสียง"
   },
   "SCENE.Accessibility": "สิทธิ์",
-  "SCENE.AccessibilityGM": "เฉพาะ GM",
+  "SCENE.AccessibilityGM": "เฉพาะผู้คุมเกม",
   "SCENE.AccessibilityAll": "ผู้เล่นทุกคน",
   "SCENE.Activate": "เปิดใช้",
   "SCENE.Audio": "เสียง",
@@ -1995,7 +1995,7 @@
   "SCENE.Environment.Reset": "รีเซ็ตเป็นค่าเริ่มต้น",
   "SCENE.FogOfWar": "หมอกสงคราม",
   "SCENE.GenerateThumb": "สร้างภาพย่อ",
-  "SCENE.GenerateThumbNoCanvas": "สร้างภาพย่อฉากไม่ได้ขณะเปิดการตั้งค่า 'Disable Game Canvas'",
+  "SCENE.GenerateThumbNoCanvas": "สร้างภาพย่อฉากไม่ได้ขณะเปิดการตั้งค่า 'ปิดแผนที่เกม'",
   "SCENE.GenerateThumbUploadDenied": "สร้างภาพย่อฉากไม่ได้ เพราะผู้ใช้ไม่มีสิทธิ์อัปโหลดไฟล์",
   "SCENE.GenerateThumbProgress": "กำลังสร้างภาพย่อของฉาก {name}",
   "SCENE.GenerateThumbSuccess": "สร้างภาพย่อของฉาก {name} แล้ว",
@@ -2187,7 +2187,7 @@
     },
     "journal": {
       "label": "บันทึก",
-      "hint": "บันทึกที่ลิงก์ไว้ เป็นโน้ตสำหรับ Game Master เกี่ยวกับฉากนี้"
+      "hint": "บันทึกที่ลิงก์ไว้ เป็นโน้ตสำหรับผู้คุมเกมเกี่ยวกับฉากนี้"
     },
     "journalEntryPage": {
       "label": "หน้าบันทึก",
@@ -2233,7 +2233,7 @@
         "tint.label": "สีย้อม",
         "alphaThreshold": {
           "label": "เกณฑ์ความโปร่งใส",
-          "hint": "พิกเซลในเท็กซ์เจอร์พื้นหลังที่มีค่าความโปร่งใส (alpha) ต่ำกว่าเกณฑ์นี้จะไม่จำกัดแสงหรือสภาพอากาศ"
+          "hint": "พิกเซลในพื้นผิวพื้นหลังที่มีค่าความโปร่งใสต่ำกว่าเกณฑ์นี้จะไม่จำกัดแสงหรือสภาพอากาศ"
         }
       },
       "elevation": {
@@ -2304,21 +2304,21 @@
     "SSL": {
       "Content": {
         "Attempt": "Foundry Virtual Tabletop จะพยายามขอใบรับรองจากบริการภายนอก Let's Encrypt ก่อน เบราว์เซอร์เชื่อถือใบรับรองเหล่านี้โดยอัตโนมัติ จึงเป็นวิธีที่แนะนำสำหรับเปิด SSL บนเซิร์ฟเวอร์ การขอใบรับรองนี้ต้องให้เครื่องของคุณเข้าถึงได้จากภายนอกทางพอร์ต 80 ซึ่งบางกรณีอาจทำไม่ได้",
-        "Fallback": "หากขอใบรับรองที่เชื่อถือได้ไม่สำเร็จ ระบบจะออกใบรับรองแบบ self-signed แทน ซึ่งยังเข้ารหัสการเชื่อมต่อและเปิดใช้ API สมัยใหม่ของเบราว์เซอร์ได้ แต่เบราว์เซอร์จะไม่เชื่อถือโดยอัตโนมัติและจะแสดงคำเตือนชัดเจนแก่คุณและผู้เล่น คำเตือนนี้เพิกเฉยได้อย่างปลอดภัย",
-        "DoNotShare": "ระวังอย่าแชร์ไฟล์ private key ที่สร้างขึ้น (ลงท้ายด้วย <code>-key.pem</code>) ในโฟลเดอร์ Config ให้ใคร",
-        "Terms": "การขอใบรับรองจาก Let's Encrypt ต้องยอมรับ<a href=\"https://letsencrypt.org/repository/\">ข้อตกลงผู้ใช้บริการ (Subscriber Agreement)</a> ของเขา ต้องการทำต่อหรือไม่?"
+        "Fallback": "หากขอใบรับรองที่เชื่อถือได้ไม่สำเร็จ ระบบจะออกใบรับรองแบบลงนามเองแทน ซึ่งยังเข้ารหัสการเชื่อมต่อและเปิดใช้ความสามารถสมัยใหม่ของเบราว์เซอร์ได้ แต่เบราว์เซอร์จะไม่เชื่อถือโดยอัตโนมัติและจะแสดงคำเตือนชัดเจนแก่คุณและผู้เล่น คำเตือนนี้เพิกเฉยได้อย่างปลอดภัย",
+        "DoNotShare": "ระวังอย่าแชร์ไฟล์คีย์ส่วนตัวที่สร้างขึ้น (ลงท้ายด้วย <code>-key.pem</code>) ในโฟลเดอร์ Config ให้ใคร",
+        "Terms": "การขอใบรับรองจาก Let's Encrypt ต้องยอมรับ<a href=\"https://letsencrypt.org/repository/\">ข้อตกลงผู้ใช้บริการ</a>ของเขา ต้องการทำต่อหรือไม่?"
       },
       "ERRORS": {
-        "CertificateGenerationFailed": "สร้างใบรับรองไม่สำเร็จ ดูรายละเอียดใน log ของเซิร์ฟเวอร์",
-        "CouldNotBind": "ตอบ challenge ของผู้ออกใบรับรองไม่ได้ เพราะคำขอผูกพอร์ต 80 ถูกปฏิเสธ",
+        "CertificateGenerationFailed": "สร้างใบรับรองไม่สำเร็จ ดูรายละเอียดในบันทึกระบบของเซิร์ฟเวอร์",
+        "CouldNotBind": "ตอบการทดสอบยืนยันของผู้ออกใบรับรองไม่ได้ เพราะคำขอผูกพอร์ต 80 ถูกปฏิเสธ",
         "NoCandidates": "ไม่พบที่อยู่ที่ใช้สร้างใบรับรองได้เลย",
-        "NoChallenge": "Let's Encrypt ไม่ได้เสนอ challenge แบบ http-01 สำหรับที่อยู่ที่ระบุ",
+        "NoChallenge": "Let's Encrypt ไม่ได้เสนอการทดสอบยืนยันแบบ http-01 สำหรับที่อยู่ที่ระบุ",
         "PortUnreachable": "พอร์ต 80 เข้าถึงจากภายนอกไม่ได้",
-        "ProxySSL": "เครื่องนี้ไม่ต้องใช้ใบรับรอง SSL เพราะอยู่หลัง reverse proxy ที่จัดการ SSL ให้แล้ว"
+        "ProxySSL": "เครื่องนี้ไม่ต้องใช้ใบรับรอง SSL เพราะอยู่หลังพร็อกซีย้อนกลับที่จัดการ SSL ให้แล้ว"
       },
       "RenewalFailed": "ต่ออายุใบรับรอง SSL ที่ระบบจัดการไม่สำเร็จ: {error}",
-      "RenewalFailedInGame": "ต่ออายุใบรับรอง SSL ที่ระบบจัดการไม่สำเร็จ ตอนนี้น่าจะยังไม่มีปัญหา แต่ควรกลับไปหน้า Setup เมื่อสะดวกแล้วลองสร้างใบรับรองใหม่ หรือติดต่อผู้ดูแลเครื่อง Foundry Virtual Tabletop ของคุณ",
-      "SelfSigned": "ขอใบรับรองจาก Let's Encrypt ไม่ได้ จึงออกใบรับรองแบบ self-signed แทน: {error}",
+      "RenewalFailedInGame": "ต่ออายุใบรับรอง SSL ที่ระบบจัดการไม่สำเร็จ ตอนนี้น่าจะยังไม่มีปัญหา แต่ควรกลับไปหน้าเซ็ตอัปเมื่อสะดวกแล้วลองสร้างใบรับรองใหม่ หรือติดต่อผู้ดูแลเครื่อง Foundry Virtual Tabletop ของคุณ",
+      "SelfSigned": "ขอใบรับรองจาก Let's Encrypt ไม่ได้ จึงออกใบรับรองแบบลงนามเองแทน: {error}",
       "Title": "สร้างใบรับรองอัตโนมัติ",
       "Tooltip": "สร้าง (ใหม่) ใบรับรองและคีย์ SSL โดยอัตโนมัติ",
       "Trusted": "ได้ใบรับรองที่เชื่อถือได้แล้ว และจะต่ออายุอัตโนมัติ รีสตาร์ตเซิร์ฟเวอร์เพื่อใช้งาน",
@@ -2349,11 +2349,11 @@
     "FIELDS": {
       "adminUsername": {
         "label": "ชื่อผู้ใช้ผู้ดูแลระบบ",
-        "hint": "ชื่อผู้ใช้ผู้ดูแลระบบใช้ป้องกันการเข้าถึงหน้า Setup และการตั้งค่าของ Foundry Virtual Tabletop จะตั้งหรือไม่ก็ได้ แต่แนะนำให้ตั้ง"
+        "hint": "ชื่อผู้ใช้ผู้ดูแลระบบใช้ป้องกันการเข้าถึงหน้าเซ็ตอัปและการตั้งค่าของ Foundry Virtual Tabletop จะตั้งหรือไม่ก็ได้ แต่แนะนำให้ตั้ง"
       },
       "adminPassword": {
         "label": "รหัสผ่านผู้ดูแลระบบ",
-        "hint": "รหัสผ่านผู้ดูแลระบบใช้ป้องกันการเข้าถึงหน้า Setup และการตั้งค่าของ Foundry Virtual Tabletop แนะนำอย่างยิ่งให้ตั้งรหัสผ่านผู้ดูแลระบบสำหรับเซิร์ฟเวอร์ของคุณ"
+        "hint": "รหัสผ่านผู้ดูแลระบบใช้ป้องกันการเข้าถึงหน้าเซ็ตอัปและการตั้งค่าของ Foundry Virtual Tabletop แนะนำอย่างยิ่งให้ตั้งรหัสผ่านผู้ดูแลระบบสำหรับเซิร์ฟเวอร์ของคุณ"
       },
       "dataPath": {
         "label": "ที่เก็บข้อมูลผู้ใช้",
@@ -2364,8 +2364,8 @@
         "hint": "อนุญาตให้แชร์ข้อมูลการใช้งานกับเราเพื่อช่วยปรับปรุง Foundry Virtual Tabletop ข้อมูลที่เก็บเมื่อเปิดตัวเลือกนี้ระบุไว้ใน<a href=\"https://foundryvtt.com/article/privacy-policy/\" target=\"_blank\">นโยบายความเป็นส่วนตัว</a> ไม่มีข้อมูลที่ระบุตัวบุคคล และไม่แชร์ให้บุคคลอื่น ข้อมูลการใช้งานช่วยตอบคำถามอย่าง \"ซอฟต์แวร์ Foundry Virtual Tabletop เวอร์ชันไหนใช้มากที่สุด\" \"ระบบเกมไหนเล่นมากที่สุด\" และ \"โมดูลเวอร์ชันไหนติดตั้งบ่อย\" เราใช้ข้อมูลเชิงลึกนี้ปรับปรุงความเข้ากันได้ของซอฟต์แวร์ ให้บริการลูกค้าได้ดีขึ้น และแบ่งปันข้อมูลภาพรวมกับชุมชน หากปิดตัวเลือกนี้ จะไม่มีการแชร์ข้อมูลใด ๆ"
       },
       "cssTheme": {
-        "label": "ธีมหน้า Setup",
-        "hint": "เลือกธีมที่ใช้กำหนดรูปลักษณ์ของเมนู Setup ของแอป"
+        "label": "ธีมหน้าเซ็ตอัป",
+        "hint": "เลือกธีมที่ใช้กำหนดรูปลักษณ์ของเมนูเซ็ตอัปของแอป"
       },
       "world": {
         "label": "เวิลด์เริ่มต้น",
@@ -2381,33 +2381,33 @@
         "hint": "เลือกหมายเลขพอร์ตที่ Foundry Virtual Tabletop จะใช้สำหรับการเชื่อมต่อ TCP และเปิดหรือปิด Universal Plug and Play (UPnP) ได้"
       },
       "unixSocket": {
-        "label": "Unix Socket",
-        "hint": "ใส่ path ของไฟล์ Unix domain socket แทนหมายเลขพอร์ตได้ หากใส่ทั้งพอร์ตและ socket ระบบจะใช้ path ของ socket"
+        "label": "ซ็อกเก็ต Unix",
+        "hint": "ใส่เส้นทางไฟล์ซ็อกเก็ตโดเมน Unix แทนหมายเลขพอร์ตได้ หากใส่ทั้งพอร์ตและซ็อกเก็ต ระบบจะใช้เส้นทางของซ็อกเก็ต"
       },
       "compressStatic": {
         "label": "บีบอัดไฟล์สแตติก",
         "hint": "บีบอัดไฟล์ที่เว็บเซิร์ฟเวอร์ Foundry Virtual Tabletop ส่งก่อนส่งไปยังไคลเอนต์ เพื่อลดปริมาณข้อมูลที่รับส่ง"
       },
       "compressSocket": {
-        "label": "บีบอัดข้อมูล Web Socket",
-        "hint": "บีบอัดข้อมูลที่ส่งจากเซิร์ฟเวอร์ไปยังไคลเอนต์ผ่าน websocket แนะนำให้เปิดเพื่อประสิทธิภาพเครือข่าย"
+        "label": "บีบอัดข้อมูลเว็บซ็อกเก็ต",
+        "hint": "บีบอัดข้อมูลที่ส่งจากเซิร์ฟเวอร์ไปยังไคลเอนต์ผ่านเว็บซ็อกเก็ต แนะนำให้เปิดเพื่อประสิทธิภาพเครือข่าย"
       },
       "deleteNEDB": {
         "label": "ลบไฟล์ NEDB ที่ย้ายแล้ว",
         "hint": "ในเวอร์ชัน 11 ซอฟต์แวร์ของเราเปลี่ยนจากฐานข้อมูลแบบเก่า (NEDB) เป็นแบบใหม่ (LevelDB) เราย้ายไฟล์ฐานข้อมูลเก่าของคุณเป็นรูปแบบใหม่ให้อัตโนมัติ และเก็บไฟล์ NEDB เดิมไว้เผื่อต้องย้อนกลับหรือตรวจหาปัญหา มาตรการนี้ทำให้ Foundry Virtual Tabletop ใช้พื้นที่ฮาร์ดดิสก์มากขึ้น การเปิดตัวเลือกนี้จะลบไฟล์ NEDB อัตโนมัติหลังย้ายเสร็จ และจะเป็นค่าเริ่มต้นในเวอร์ชัน 12"
       },
       "hotReload": {
-        "label": "โหลดไฟล์แพ็กเกจใหม่ทันที (Hot-Reload)",
+        "label": "โหลดไฟล์แพ็กเกจใหม่ทันที",
         "hint": "ให้แพ็กเกจโหลดไฟล์บางชนิดใหม่ทันที เช่น CSS, HTML และไฟล์แปลภาษา โดยไม่ต้องรีเฟรชทั้งหน้า แนะนำเฉพาะนักพัฒนา"
       },
       "sslCert": {
         "label": "ใบรับรอง",
-        "hint": "ต้องตั้งค่า Secure socket layer (SSL) จึงจะใช้ความสามารถสมัยใหม่บางอย่างของเบราว์เซอร์ได้ เช่น WebRTC (สำหรับเสียงและวิดีโอ) หรือ WebBluetooth (สำหรับลูกเต๋าบลูทูธ) คุณสร้างใบรับรองและไฟล์คีย์เองเพื่อเปิด SSL ได้ หรือให้ระบบสร้างให้อัตโนมัติ path เป็นแบบเต็มหรือแบบสัมพัทธ์กับโฟลเดอร์ย่อย Config ในข้อมูลผู้ใช้ ดูรายละเอียดเพิ่มในบทความ <a href=\"https://foundryvtt.com/article/ssl/\" target=\"_blank\">SSL Certificates</a>"
+        "hint": "ต้องตั้งค่าการเข้ารหัส SSL จึงจะใช้ความสามารถสมัยใหม่บางอย่างของเบราว์เซอร์ได้ เช่น WebRTC (สำหรับเสียงและวิดีโอ) หรือ WebBluetooth (สำหรับลูกเต๋าบลูทูธ) คุณสร้างใบรับรองและไฟล์คีย์เองเพื่อเปิด SSL ได้ หรือให้ระบบสร้างให้อัตโนมัติ เส้นทางเป็นแบบเต็มหรือแบบสัมพัทธ์กับโฟลเดอร์ย่อย Config ในข้อมูลผู้ใช้ ดูรายละเอียดเพิ่มในบทความ <a href=\"https://foundryvtt.com/article/ssl/\" target=\"_blank\">ใบรับรอง SSL</a>"
       },
       "sslKey.label": "คีย์",
       "awsConfig": {
-        "label": "path ไฟล์ตั้งค่า AWS",
-        "hint": "ระบุไฟล์ตั้งค่า AWS สำหรับเชื่อมต่อ S3 ได้ path เป็นแบบเต็มหรือแบบสัมพัทธ์กับโฟลเดอร์ย่อย Config ของข้อมูลผู้ใช้"
+        "label": "เส้นทางไฟล์ตั้งค่า AWS",
+        "hint": "ระบุไฟล์ตั้งค่า AWS สำหรับเชื่อมต่อ S3 ได้ เส้นทางเป็นแบบเต็มหรือแบบสัมพัทธ์กับโฟลเดอร์ย่อย Config ของข้อมูลผู้ใช้"
       },
       "fullscreen": {
         "label": "โหมดเต็มจอ",
@@ -2425,9 +2425,9 @@
   "SETTINGS.Reset": "รีเซ็ตเป็นค่าเริ่มต้น",
   "SETTINGS.ResetInfo": "รีเซ็ตการตั้งค่าทั้งหมดกลับเป็นค่าเริ่มต้น คลิก \"บันทึกการเปลี่ยนแปลง\" เพื่อยืนยัน",
   "SETTINGS.Save": "บันทึกการเปลี่ยนแปลง",
-  "SETTINGS.Setup": "กลับไปหน้า Setup",
+  "SETTINGS.Setup": "กลับไปหน้าเซ็ตอัป",
   "SETTINGS.ShowToolclips": "แสดงคำแนะนำเครื่องมือเมื่อชี้เมาส์",
-  "SETTINGS.ShowToolclipsH": "ตั้งค่าว่าจะแสดง Toolclip เมื่อเลื่อนเมาส์ไปวางบนเครื่องมือในแถบข้างหรือไม่",
+  "SETTINGS.ShowToolclipsH": "ตั้งค่าว่าจะแสดงคำแนะนำเครื่องมือเมื่อเลื่อนเมาส์ไปวางบนเครื่องมือในแถบข้างหรือไม่",
   "SETTINGS.None": "ไม่มี",
   "SETTINGS.AnimVisionN": "แอนิเมชันการมองเห็นของโทเค็น",
   "SETTINGS.AnimVisionL": "เคลื่อนไหวการมองเห็น แสง และพื้นที่ที่ผูกไว้ของโทเค็นไปพร้อมแอนิเมชันการเคลื่อนที่ของโทเค็น ปิดไว้จะช่วยให้เครื่องสเปกต่ำทำงานเร็วขึ้น",
@@ -2435,8 +2435,8 @@
   "SETTINGS.AnimLightL": "เปิดใช้แอนิเมชันของแหล่งแสง ปิดไว้จะช่วยให้เครื่องสเปกต่ำทำงานเร็วขึ้น",
   "SETTINGS.FPSMeterN": "แสดงตัววัด FPS",
   "SETTINGS.FPSMeterL": "แสดงตัววัดเฟรมเรตที่มุมขวาล่างของจอ เพื่อบอกประสิทธิภาพการเรนเดอร์แผนที่เป็นเฟรมต่อวินาที",
-  "SETTINGS.ResolutionScaleN": "ปรับความละเอียดตาม Pixel Ratio",
-  "SETTINGS.ResolutionScaleL": "ปรับความละเอียดของแผนที่เกมตาม pixel ratio ที่เบราว์เซอร์ตรวจพบ สำหรับจอที่มีความหนาแน่นพิกเซลสูง (เช่น จอ retina) จะเรนเดอร์แผนที่ละเอียดขึ้นแลกกับประสิทธิภาพของแอป ระดับซูมของเบราว์เซอร์หรือการตั้งค่าการแสดงผลของระบบปฏิบัติการก็มีผลต่อการปรับนี้ด้วย ในกรณีนั้นการตั้งค่านี้จะเพิ่มหรือลดความละเอียดจริงของแผนที่ตามระดับซูมที่ใช้ การปิดการตั้งค่านี้อาจช่วยให้ทำงานเร็วขึ้น แต่ภาพจะคมน้อยลงบนจอความหนาแน่นพิกเซลสูง",
+  "SETTINGS.ResolutionScaleN": "ปรับความละเอียดตามอัตราส่วนพิกเซล",
+  "SETTINGS.ResolutionScaleL": "ปรับความละเอียดของแผนที่เกมตามอัตราส่วนพิกเซลที่เบราว์เซอร์ตรวจพบ สำหรับจอที่มีความหนาแน่นพิกเซลสูง (เช่น จอเรตินา) จะเรนเดอร์แผนที่ละเอียดขึ้นแลกกับประสิทธิภาพของแอป ระดับซูมของเบราว์เซอร์หรือการตั้งค่าการแสดงผลของระบบปฏิบัติการก็มีผลต่อการปรับนี้ด้วย ในกรณีนั้นการตั้งค่านี้จะเพิ่มหรือลดความละเอียดจริงของแผนที่ตามระดับซูมที่ใช้ การปิดการตั้งค่านี้อาจช่วยให้ทำงานเร็วขึ้น แต่ภาพจะคมน้อยลงบนจอความหนาแน่นพิกเซลสูง",
   "SETTINGS.LangN": "ภาษาที่ต้องการ",
   "SETTINGS.LangL": "เปลี่ยนภาษาที่แสดงใน Foundry Virtual Tabletop",
   "SETTINGS.LClickReleaseN": "คลิกซ้ายเพื่อปล่อยวัตถุ",
@@ -2458,7 +2458,7 @@
   "SETTINGS.PhotosensitiveModeN": "โหมดไวต่อแสง",
   "SETTINGS.PhotosensitiveModeL": "เปิดโหมดนี้เพื่อลดความถี่และความแรงของแอนิเมชันและเอฟเฟกต์ที่กะพริบ เคลื่อนไหวเร็ว หรือซ้ำไปมา",
   "SETTINGS.MipMapN": "ลดรอยหยักพื้นผิวเมื่อซูม",
-  "SETTINGS.MipMapL": "คำนวณ mipmap เพื่อลดรอยหยักของพื้นผิว sprite เมื่อซูมออก เป็นการตั้งค่าฝั่งผู้ใช้ เพราะแต่ละคนอาจชอบสไตล์ภาพต่างกัน",
+  "SETTINGS.MipMapL": "คำนวณมิปแมปเพื่อลดรอยหยักของพื้นผิวสไปรต์เมื่อซูมออก เป็นการตั้งค่าฝั่งผู้ใช้ เพราะแต่ละคนอาจชอบสไตล์ภาพต่างกัน",
   "SETTINGS.PerformanceModeN": "โหมดประสิทธิภาพ",
   "SETTINGS.PerformanceModeL": "เลือกโหมดประสิทธิภาพที่มีผลต่อคุณภาพการเรนเดอร์แผนที่และประสิทธิภาพของแอป โหมดที่ต่ำกว่าเหมาะกับเครื่องสเปกต่ำ",
   "SETTINGS.PerformanceModeLow": "ต่ำ",
@@ -2473,7 +2473,7 @@
   "SETTINGS.TabModule": "ตั้งค่าโมดูล",
   "SETTINGS.TabSystem": "ตั้งค่าระบบ",
   "SETTINGS.TokenAutoRotateN": "หมุนโทเค็นอัตโนมัติ",
-  "SETTINGS.TokenAutoRotateL": "เมื่อเปิด โทเค็นจะหมุนไปตามทิศที่เคลื่อนที่โดยอัตโนมัติ แต่ถ้าโทเค็นใดเปิด Lock Rotation ไว้ ภาพของโทเค็นนั้นจะยังไม่หมุน",
+  "SETTINGS.TokenAutoRotateL": "เมื่อเปิด โทเค็นจะหมุนไปตามทิศที่เคลื่อนที่โดยอัตโนมัติ แต่ถ้าโทเค็นใดเปิดล็อกการหมุนไว้ ภาพของโทเค็นนั้นจะยังไม่หมุน",
   "SETTINGS.TokenDragPreviewN": "การมองเห็นขณะลากโทเค็น",
   "SETTINGS.TokenDragPreviewL": "เมื่อเปิด จะแสดงตัวอย่างการมองเห็นและแสงของโทเค็นแบบเรียลไทม์ขณะคลิกซ้ายลาก ปิดไว้เป็นค่าเริ่มต้นเพราะอาจทำให้ผู้เล่นแอบใช้ข้อมูลนอกเกม",
   "SETTINGS.PrototypeTokenOverrides": {
@@ -2500,7 +2500,7 @@
   "SETTINGS.EditorAutosaveN": "ความถี่บันทึกอัตโนมัติของตัวแก้ไข",
   "SETTINGS.EditorAutosaveH": "จำนวนวินาทีระหว่างการบันทึกอัตโนมัติแต่ละครั้งของตัวแก้ไข ProseMirror ที่เปิดอยู่",
   "SETTINGS.EnableHighlightDocumentMatches": "เปิดการจับคู่ลิงก์เนื้อหา",
-  "SETTINGS.EnableHighlightDocumentMatchesH": "เปิดการจับคู่ลิงก์เนื้อหาเมื่อไฮไลต์ข้อความในตัวแก้ไข ProseMirror เมื่อเปิด ข้อความที่ไฮไลต์จะถูกตรวจหาเอกสารที่ตรงกันในเวิลด์หรือใน Compendium และเสนอให้แทนที่เป็นลิงก์",
+  "SETTINGS.EnableHighlightDocumentMatchesH": "เปิดการจับคู่ลิงก์เนื้อหาเมื่อไฮไลต์ข้อความในตัวแก้ไข ProseMirror เมื่อเปิด ข้อความที่ไฮไลต์จะถูกตรวจหาเอกสารที่ตรงกันในเวิลด์หรือในคลังข้อมูล และเสนอให้แทนที่เป็นลิงก์",
   "SETTINGS.ReloadPromptTitle": "โหลดแอปใหม่?",
   "SETTINGS.ReloadPromptBody": "การตั้งค่าบางอย่างที่เปลี่ยนต้องโหลดแอปใหม่จึงจะมีผล ต้องการโหลดใหม่ตอนนี้เลยไหม?",
   "SETTINGS.GridDiagonalsN": "การวัดแนวทแยงของกริด",
@@ -2591,41 +2591,41 @@
     "NoSystemsMessage": "ก่อนสร้างเวิลด์แรก ต้องติดตั้ง<a class=\"system-install\" data-query=\"\" title=\"Game System\">ระบบเกม</a>ก่อน ลองดูระบบที่มีแล้วเลือกติดตั้งสักอัน",
     "NoWorldsMessage": "เมื่อมีระบบเกมที่กำหนดกติกาการเล่นแล้ว ต่อไปก็สร้างเวิลด์ เวิลด์คือพื้นที่ที่เก็บตัวละคร ชีต บันทึก และแผนที่ทั้งหมดที่ใช้เล่น ไม่ว่าจะเป็นเกมจบในครั้งเดียวหรือแคมเปญยาว",
     "NueWorldDescription": "<p>ดูวิธีตั้งค่าเวิลด์เพิ่มเติมได้ในเอกสาร<a href='https://foundryvtt.com/article/game-worlds/' target='_blank'>เวิลด์</a></p>",
-    "SeeTutorial": "ดูคู่มือเริ่มต้นใช้ Foundry Virtual Tabletop แบบละเอียดได้ในชุด<a href=\"https://foundryvtt.com/article/tutorial/\" target=\"_blank\" title=\"Gamemaster Tutorial\">บทเรียน Gamemaster</a> ใน<a href=\"https://foundryvtt.com/kb/\" target=\"_blank\" title=\"Knowledge Base\">คลังความรู้</a>ของเรา",
+    "SeeTutorial": "ดูคู่มือเริ่มต้นใช้ Foundry Virtual Tabletop แบบละเอียดได้ในชุด<a href=\"https://foundryvtt.com/article/tutorial/\" target=\"_blank\" title=\"บทเรียนผู้คุมเกม\">บทเรียนผู้คุมเกม</a> ใน<a href=\"https://foundryvtt.com/kb/\" target=\"_blank\" title=\"คลังความรู้\">คลังความรู้</a>ของเรา",
     "Title": "ตั้งค่าและติดตั้ง",
     "Software": "ซอฟต์แวร์",
     "Update": "อัปเดตซอฟต์แวร์",
     "UpdateNewGeneration": "ต้องติดตั้งเอง",
     "PreviewCompatibility": "ดูความเข้ากันได้ล่วงหน้า",
     "SystemUpdate": "อัปเดตระบบ",
-    "CoreUpdateInstructions": "มีอัปเดตซอฟต์แวร์หลัก กลับไปหน้า Setup เพื่ออัปเดต!",
-    "SystemUpdateInstructions": "มีอัปเดตระบบ กลับไปหน้า Setup เพื่ออัปเดต!",
+    "CoreUpdateInstructions": "มีอัปเดตซอฟต์แวร์หลัก กลับไปหน้าเซ็ตอัปเพื่ออัปเดต!",
+    "SystemUpdateInstructions": "มีอัปเดตระบบ กลับไปหน้าเซ็ตอัปเพื่ออัปเดต!",
     "PackagesNoResults": "ไม่พบ {type} ที่ติดตั้งแล้วตรงกับคำค้น \"{name}\"",
     "PackagesNoResultsSearch": "ค้นหาแพ็กเกจที่ติดตั้งได้",
     "SaveConfiguration": "บันทึกการตั้งค่า",
     "MissingRequirements": "ไม่พบ {type} \"{id}\" ที่จำเป็น",
     "UpdateAll": "อัปเดตทั้งหมด",
     "UpdateChannel": "ช่องทางอัปเดตซอฟต์แวร์",
-    "UpdateChannelHint": "เลือกช่องทางอัปเดตเพื่อกำหนดประเภทอัปเดตของซอฟต์แวร์หลัก Foundry Virtual Tabletop ที่ต้องการรับ ถ้าไม่มีเหตุผลเฉพาะ แนะนำให้ใช้ช่อง Stable",
+    "UpdateChannelHint": "เลือกช่องทางอัปเดตเพื่อกำหนดประเภทอัปเดตของซอฟต์แวร์หลัก Foundry Virtual Tabletop ที่ต้องการรับ ถ้าไม่มีเหตุผลเฉพาะ แนะนำให้ใช้ช่องเสถียร",
     "UpdateCheck": "อัปเดต",
     "UpdateCheckFor": "ตรวจหาอัปเดต",
     "UpdatePerformIfAvailable": "อัปเดตถ้ามี",
     "UpdateHint": "อัปเดตซอฟต์แวร์ Foundry Virtual Tabletop เป็นเวอร์ชันใหม่ได้ด้วยการตรวจหาอัปเดตในช่องทางอัปเดตที่เลือก",
-    "UpdatePrototype": "Prototype",
-    "UpdatePrototypeHint": "Prototype: รุ่นสำหรับดูตัวอย่างการออกแบบฟีเจอร์ทดลองที่ยังพัฒนาไม่เสร็จ",
-    "UpdateDevelopment": "Development",
-    "UpdateDevelopmentHint": "API Development: รุ่นสำหรับทดสอบการออกแบบฟีเจอร์ใหม่และการเปลี่ยน API เพื่อรับความเห็นจากชุมชนนักพัฒนา",
-    "UpdateTesting": "Testing",
-    "UpdateTestingHint": "Feature Testing: รุ่นสำหรับทดสอบการทำงานของฟีเจอร์ใหม่เพื่อรับความเห็นจากชุมชนผู้ใช้ทั่วไป",
-    "UpdateStable": "Stable",
-    "UpdateStableHint": "Stable: รุ่นที่ทดสอบมาอย่างดีแล้ว แนะนำให้ใช้ในเกมจริง",
+    "UpdatePrototype": "ต้นแบบ",
+    "UpdatePrototypeHint": "ต้นแบบ: รุ่นสำหรับดูตัวอย่างการออกแบบฟีเจอร์ทดลองที่ยังพัฒนาไม่เสร็จ",
+    "UpdateDevelopment": "พัฒนา",
+    "UpdateDevelopmentHint": "พัฒนา API: รุ่นสำหรับทดสอบการออกแบบฟีเจอร์ใหม่และการเปลี่ยน API เพื่อรับความเห็นจากชุมชนนักพัฒนา",
+    "UpdateTesting": "ทดสอบ",
+    "UpdateTestingHint": "ทดสอบฟีเจอร์: รุ่นสำหรับทดสอบการทำงานของฟีเจอร์ใหม่เพื่อรับความเห็นจากชุมชนผู้ใช้ทั่วไป",
+    "UpdateStable": "เสถียร",
+    "UpdateStableHint": "เสถียร: รุ่นที่ทดสอบมาอย่างดีแล้ว แนะนำให้ใช้ในเกมจริง",
     "ForceUpdateHint": "ตัวเลือกบังคับอัปเดตจะเขียนทับซอฟต์แวร์ปัจจุบันโดยรีเซ็ตเป็นเวอร์ชันล่าสุดในช่องทางอัปเดตที่เลือก ใช้อย่างระมัดระวัง",
     "Install": "ติดตั้ง",
     "Uninstall": "ถอนการติดตั้ง",
     "Reinstall": "ติดตั้งใหม่",
-    "ReinstallPackageNotFound": "ติดตั้งแพ็กเกจใหม่ไม่สำเร็จ เพราะไม่พบแพ็กเกจที่มี ID นี้ในคลังแพ็กเกจกลาง ต้องติดตั้งใหม่เองผ่านลิงก์ manifest ของแพ็กเกจ",
+    "ReinstallPackageNotFound": "ติดตั้งแพ็กเกจใหม่ไม่สำเร็จ เพราะไม่พบแพ็กเกจที่มีรหัสนี้ในคลังแพ็กเกจกลาง ต้องติดตั้งใหม่เองผ่านลิงก์แมนิเฟสต์ของแพ็กเกจ",
     "WorldBlank": "เวิลด์เปล่า",
-    "WorldCancelConfirm": "ถ้ากลับไปหน้า Setup ตอนนี้ การเปลี่ยนแปลงที่ทำไว้ที่นี่จะหายทั้งหมด",
+    "WorldCancelConfirm": "ถ้ากลับไปหน้าเซ็ตอัปตอนนี้ การเปลี่ยนแปลงที่ทำไว้ที่นี่จะหายทั้งหมด",
     "WorldCreate": "สร้างเวิลด์",
     "WorldCreating": "กำลังสร้างเวิลด์...",
     "WorldCreateCancel": "ยกเลิกการสร้างเวิลด์",
@@ -2676,8 +2676,8 @@
     "CompatibilityRiskWithVersion": "เสี่ยงไม่เข้ากัน: ยืนยันล่าสุดกับเวอร์ชัน {version}",
     "CompatibilityRequireUpgrade": "แพ็กเกจที่จำเป็นนี้เก่ากว่าเวอร์ชันขั้นต่ำที่ต้องใช้ {version}",
     "CompatibilityRequireDowngrade": "แพ็กเกจที่จำเป็นนี้ใหม่กว่าเวอร์ชันขั้นต่ำที่ต้องใช้ {version}",
-    "ManifestURL": "URL ของ Manifest",
-    "InstallHint": "ติดตั้งแพ็กเกจใดก็ได้ด้วยการใส่ลิงก์ตรงไปยัง URL ของ Manifest",
+    "ManifestURL": "URL ของแมนิเฟสต์",
+    "InstallHint": "ติดตั้งแพ็กเกจใดก็ได้ด้วยการใส่ลิงก์ตรงไปยัง URL ของแมนิเฟสต์",
     "InstallModule": "ติดตั้งโมดูล",
     "InstallSystem": "ติดตั้งระบบ",
     "InstallSuccess": "ติดตั้ง {type} {id} สำเร็จ",
@@ -2763,7 +2763,7 @@
     "PackageIncompatibleWithSystems": "{module} <em>ไม่เข้ากับ</em> {systems}",
     "ConfirmCodeLabel": "พิมพ์ '{code}' ให้ตรงทุกตัวเพื่อดำเนินการต่อ",
     "ImportingAdventure": "กำลังนำเข้าการผจญภัย",
-    "QuickstartFailure": "Quick-Start ของโมดูล '{title}' ไม่สำเร็จ: {message} ดูรายละเอียดเพิ่มในคอนโซล (F12)",
+    "QuickstartFailure": "เริ่มด่วนโมดูล '{title}' ไม่สำเร็จ: {message} ดูรายละเอียดเพิ่มในคอนโซล (F12)",
     "WorldLaunchConnect": "กำลังโหลดข้อมูลเวิลด์",
     "WorldLaunchMigrate": "กำลังย้ายข้อมูลเวิลด์",
     "WorldLaunchConnectPackage": "กำลังโหลดข้อมูลแพ็กเกจ",
@@ -2784,13 +2784,13 @@
     "UpdateCompleteAuto": "อัปเดตสำเร็จ กำลังเริ่มแอป Foundry VTT ใหม่",
     "UpdateNoInternetError": "Foundry Virtual Tabletop ต้องเชื่อมต่ออินเทอร์เน็ตจึงจะอัปเดตได้",
     "UpdateWebsiteUnreachableError": "ตอนนี้เข้าถึง https://foundryvtt.com ไม่ได้ ลองใหม่ภายหลัง",
-    "UpdateRequestRefusedError": "https://foundryvtt.com ปฏิเสธคำขออัปเดตนี้ ไม่ใช่ปัญหาของ license key ลองใหม่ภายหลัง",
+    "UpdateRequestRefusedError": "https://foundryvtt.com ปฏิเสธคำขออัปเดตนี้ ไม่ใช่ปัญหาของคีย์ใบอนุญาต ลองใหม่ภายหลัง",
     "UpdateWebsiteSlowWarning": "ตอนนี้ https://foundryvtt.com มีผู้ใช้หนาแน่น แนะนำให้ลองใหม่ภายหลัง",
     "UpdateButtonDownload": "ดาวน์โหลดอัปเดต {display}",
     "UpdateInfoAvailable": "มีอัปเดตของ Foundry Virtual Tabletop {display} แล้ว!",
     "UpdateNotAvailable": "ตอนนี้ไม่มีอัปเดตซอฟต์แวร์ในช่องทางอัปเดตที่เลือก",
     "UpdateNoArchive": "ไม่มีไฟล์อัปเดตให้ติดตั้ง",
-    "UpdateLicenseInvalid": "license key ของ Foundry Virtual Tabletop ไม่ถูกต้อง",
+    "UpdateLicenseInvalid": "คีย์ใบอนุญาตของ Foundry Virtual Tabletop ไม่ถูกต้อง",
     "UpdatedPackages": "บันทึกการอัปเดตแพ็กเกจ",
     "NoUpdateMode": {
       "Label": "ปิดการอัปเดตอยู่",
@@ -2808,7 +2808,7 @@
     "WorldMigrationBegin": "เริ่มย้ายข้อมูล",
     "WorldMigrationInProcess": "กำลังย้ายข้อมูลเวิลด์ให้เข้ากับ {version} อาจใช้เวลาสักพัก รอให้เสร็จและอย่าปิดโปรแกรม",
     "AdminAccess": "ต้องมีสิทธิ์ผู้ดูแลระบบ",
-    "AdminPasswordPrompt": "ตอนนี้ไม่มีเกมที่เปิดอยู่บนเซิร์ฟเวอร์นี้ ต้องใส่รหัสผ่านผู้ดูแลเซิร์ฟเวอร์เพื่อเข้าเมนู Setup",
+    "AdminPasswordPrompt": "ตอนนี้ไม่มีเกมที่เปิดอยู่บนเซิร์ฟเวอร์นี้ ต้องใส่รหัสผ่านผู้ดูแลเซิร์ฟเวอร์เพื่อเข้าเมนูเซ็ตอัป",
     "AdminCredentialsForgot": "ถ้าลืมชื่อผู้ใช้หรือรหัสผ่านผู้ดูแล ผู้ดูแลเซิร์ฟเวอร์รีเซ็ตได้โดย<a href=\"https://foundryvtt.com/article/reset-admin-password/\" target=\"_blank\">ทำตามขั้นตอนนี้</a>",
     "AdminLogIn": "เข้าสู่ระบบ",
     "AdminLogout": "ออกจากระบบผู้ดูแล",
@@ -3014,7 +3014,7 @@
     },
     "TagJavaScript": "JavaScript",
     "TagCSS": "CSS",
-    "TagCompendium": "Compendium",
+    "TagCompendium": "คลังข้อมูล",
     "TagLocalization": "การแปลภาษา",
     "TagVersion": "เวอร์ชัน",
     "TagCoreVersion": "เวอร์ชันซอฟต์แวร์หลัก",
@@ -3037,15 +3037,15 @@
     "UpdateAllInProgress": "มีการ \"อัปเดตทั้งหมด\" ทำงานอยู่ ต้องรอให้เสร็จก่อนจึงจะอัปเดตแพ็กเกจประเภทอื่นได้",
     "Description": "คำอธิบาย",
     "ModuleCreate": "สร้างโมดูล",
-    "ModuleCreateHint": "ใช้ฟอร์มนี้สร้างโมดูลที่ใช้ร่วมกันได้หลายเวิลด์ หรือแพ็กไว้แจกจ่ายให้ผู้ใช้อื่น ฟอร์มนี้รองรับการตั้งค่าแพ็กเกจเพียงบางส่วน หลังสร้างแล้วจัดการและแก้แพ็กเกจต่อได้โดยแก้ไฟล์ JSON manifest",
+    "ModuleCreateHint": "ใช้ฟอร์มนี้สร้างโมดูลที่ใช้ร่วมกันได้หลายเวิลด์ หรือแพ็กไว้แจกจ่ายให้ผู้ใช้อื่น ฟอร์มนี้รองรับการตั้งค่าแพ็กเกจเพียงบางส่วน หลังสร้างแล้วจัดการและแก้แพ็กเกจต่อได้โดยแก้ไฟล์แมนิเฟสต์ JSON",
     "ModuleCreateSuccess": "สร้างโมดูลใหม่ \"{id}\" แล้ว พร้อมใช้งาน!",
     "ModuleCreateErrorAlreadyExists": "มีโมดูล \"{id}\" อยู่แล้ว! เลือกรหัสแพ็กเกจอื่น",
     "ConfigTitle": "โมดูล: {module}",
     "NewModuleTitle": "โมดูลใหม่ของฉัน",
     "ModuleEdit": "แก้ไขโมดูล",
-    "ModuleEditHint": "ใช้ฟอร์มนี้แก้ข้อมูล manifest ของโมดูล",
-    "ModuleEditWarning": "คุณกำลังแก้ข้อมูล manifest ของโมดูลที่ติดตั้งได้ การเปลี่ยนข้อมูลนี้อาจทำให้โมดูลทำงานผิดพลาดหรืออัปเดตต่อไม่ได้ โปรดระวัง",
-    "ModuleEditSuccess": "แก้ข้อมูล manifest ของโมดูล \"{id}\" แล้ว",
+    "ModuleEditHint": "ใช้ฟอร์มนี้แก้ข้อมูลแมนิเฟสต์ของโมดูล",
+    "ModuleEditWarning": "คุณกำลังแก้ข้อมูลแมนิเฟสต์ของโมดูลที่ติดตั้งได้ การเปลี่ยนข้อมูลนี้อาจทำให้โมดูลทำงานผิดพลาดหรืออัปเดตต่อไม่ได้ โปรดระวัง",
+    "ModuleEditSuccess": "แก้ข้อมูลแมนิเฟสต์ของโมดูล \"{id}\" แล้ว",
     "Relationship": {
       "Package": "แพ็กเกจที่เกี่ยวข้อง",
       "Category": "ประเภทความสัมพันธ์"
@@ -3071,15 +3071,15 @@
     "ACTIONS": {
       "AddAuthor": "เพิ่มผู้สร้าง",
       "RemoveAuthor": "ลบผู้สร้าง",
-      "AddPack": "เพิ่มแพ็ก Compendium",
-      "RemovePack": "ลบแพ็ก Compendium",
+      "AddPack": "เพิ่มแพ็กคลังข้อมูล",
+      "RemovePack": "ลบแพ็กคลังข้อมูล",
       "AddRelationship": "เพิ่มความสัมพันธ์",
       "RemoveRelationship": "ลบความสัมพันธ์"
     },
     "TABS": {
       "basics": "ข้อมูลพื้นฐาน",
       "authors": "ผู้สร้าง",
-      "packs": "แพ็ก Compendium",
+      "packs": "แพ็กคลังข้อมูล",
       "relationships": "ความสัมพันธ์"
     },
     "FIELDS": {
@@ -3115,14 +3115,14 @@
         "element": {
           "name": {
             "label": "ชื่อ",
-            "hint": "ตัวอักษรและตัวเลขที่ไม่ซ้ำ ไม่มีอักขระพิเศษ ใช้ระบุแพ็ก Compendium",
-            "disabledHint": "เปลี่ยนชื่อแพ็ก Compendium นี้ไม่ได้ เพราะมีอยู่แล้ว"
+            "hint": "ตัวอักษรและตัวเลขที่ไม่ซ้ำ ไม่มีอักขระพิเศษ ใช้ระบุแพ็กคลังข้อมูล",
+            "disabledHint": "เปลี่ยนชื่อแพ็กคลังข้อมูลนี้ไม่ได้ เพราะมีอยู่แล้ว"
           },
           "label.label": "ป้ายชื่อ",
           "type.label": "ประเภทเอกสาร",
           "system": {
             "label": "ระบบที่ต้องใช้",
-            "hint": "แพ็ก Compendium ของตัวละคร ไอเทม หรือการผจญภัย (ที่มีตัวละครหรือไอเทม) ต้องระบุว่าออกแบบมาสำหรับระบบเกมใด"
+            "hint": "แพ็กคลังข้อมูลของตัวละคร ไอเทม หรือการผจญภัย (ที่มีตัวละครหรือไอเทม) ต้องระบุว่าออกแบบมาสำหรับระบบเกมใด"
           }
         }
       },
@@ -3161,7 +3161,7 @@
     "ErrorTooManyAttempts": "{user} เข้าสู่ระบบผิดหลายครั้งเกินไป ลองใหม่ในอีกไม่กี่นาที",
     "ErrorBanned": "{user} ไม่มีสิทธิ์เข้าเวิลด์นี้!",
     "LoginSuccess": "เข้าสู่ระบบเป็น {user} สำเร็จ กำลังเข้าเกม!",
-    "WorldPendingSetup": "เวิลด์นี้ยังไม่พร้อม รอให้ Gamemaster เข้าสู่ระบบและตั้งค่าให้เสร็จก่อนเข้าร่วม"
+    "WorldPendingSetup": "เวิลด์นี้ยังไม่พร้อม รอให้ผู้คุมเกมเข้าสู่ระบบและตั้งค่าให้เสร็จก่อนเข้าร่วม"
   },
   "SHEETS.ConfigureSheet": "ตั้งค่าชีต",
   "SHEETS.ConfigureTitle": "{prefix}: ตั้งค่าชีต",
@@ -3170,7 +3170,7 @@
   "SHEETS.DefaultSheet": "ชีตเริ่มต้น",
   "SHEETS.DefaultDocumentSheet": "ชีต {document} เริ่มต้น",
   "SHEETS.DocumentSheetHint": "เลือกชนิดชีตที่จะใช้กับเอกสารนี้โดยเฉพาะ",
-  "SHEETS.TypeSheetHint": "ตั้งชนิดชีตเริ่มต้นของเอกสารประเภทนี้ (เฉพาะ GM)",
+  "SHEETS.TypeSheetHint": "ตั้งชนิดชีตเริ่มต้นของเอกสารประเภทนี้ (เฉพาะผู้คุมเกม)",
   "SHEETS.DocumentSheetPrivate": "คุณไม่มีสิทธิ์พอที่จะดูชีตของ {type} นี้",
   "SHEETS.Save": "บันทึกการตั้งค่าชีต",
   "SHEETS.FormNavLabel": "แถบนำทางฟอร์ม",
@@ -3181,9 +3181,9 @@
     "PathPlaceholder": "path/to/audio.mp3",
     "New": "เสียงใหม่",
     "EFFECTS": {
-      "LOWPASS": "ฟิลเตอร์ Lowpass",
-      "HIGHPASS": "ฟิลเตอร์ Highpass",
-      "REVERB": "เสียงก้อง (Reverb)"
+      "LOWPASS": "ฟิลเตอร์ผ่านความถี่ต่ำ",
+      "HIGHPASS": "ฟิลเตอร์ผ่านความถี่สูง",
+      "REVERB": "เสียงก้อง"
     }
   },
   "FOLDER.Clear": "ล้างโฟลเดอร์",
@@ -3192,7 +3192,7 @@
   "FOLDER.DeleteName": "ลบทั้งหมด: {name}",
   "FOLDER.DeleteWarning": "โฟลเดอร์นี้และเนื้อหาข้างในจะถูกลบถาวร กู้คืนไม่ได้",
   "FOLDER.Edit": "แก้ไขโฟลเดอร์",
-  "FOLDER.Export": "ส่งออกไป Compendium",
+  "FOLDER.Export": "ส่งออกไปคลังข้อมูล",
   "FOLDER.Remove": "นำโฟลเดอร์ออก",
   "FOLDER.RemoveName": "นำโฟลเดอร์ออก: {name}",
   "FOLDER.RemoveWarning": "โฟลเดอร์นี้จะถูกลบถาวร และเนื้อหาข้างในจะย้ายไปอยู่ในโฟลเดอร์แม่",
@@ -3200,17 +3200,17 @@
   "FOLDER.SortManual": "เรียงเอง",
   "FOLDER.Update": "อัปเดตโฟลเดอร์",
   "FOLDER.ExportTitle": "ส่งออกเนื้อหา",
-  "FOLDER.ExportHint": "ส่งออกเอกสารในโฟลเดอร์นี้ไปยังแพ็ก Compendium ประเภทเดียวกันที่ไม่ได้ล็อกได้",
+  "FOLDER.ExportHint": "ส่งออกเอกสารในโฟลเดอร์นี้ไปยังแพ็กคลังข้อมูลประเภทเดียวกันที่ไม่ได้ล็อกได้",
   "FOLDER.ExportOptions": "ตัวเลือกการส่งออก",
   "FOLDER.ExportDestination": "แพ็กปลายทาง",
-  "FOLDER.ExportKeepId": "คง ID ของเอกสาร",
+  "FOLDER.ExportKeepId": "คงรหัสของเอกสาร",
   "FOLDER.ExportMerge": "รวมตามชื่อ",
   "FOLDER.ExportKeepFolders": "คงโครงสร้างโฟลเดอร์",
-  "FOLDER.ExportWarningNone": "ไม่มีแพ็ก Compendium ที่ไม่ได้ล็อกสำหรับเอกสาร {type} ให้ส่งออกไป",
+  "FOLDER.ExportWarningNone": "ไม่มีแพ็กคลังข้อมูลที่ไม่ได้ล็อกสำหรับเอกสาร {type} ให้ส่งออกไป",
   "FOLDER.ExportExistingFolder": "โฟลเดอร์ที่มีอยู่",
   "FOLDER.ExportNewFolder": "โฟลเดอร์ใหม่",
-  "FOLDER.Exporting": "กำลังส่งออก {type} ไปยัง Compendium {compendium}",
-  "FOLDER.ExportDone": "ส่งออก {type} ไปยัง Compendium {compendium} เสร็จแล้ว",
+  "FOLDER.Exporting": "กำลังส่งออก {type} ไปยังคลังข้อมูล {compendium}",
+  "FOLDER.ExportDone": "ส่งออก {type} ไปยังคลังข้อมูล {compendium} เสร็จแล้ว",
   "FOLDER.CreateTable": "สร้างตารางสุ่ม",
   "FOLDER.CreateTableConfirm": {
     "Title": "สร้างตารางสุ่ม: {folder}",
@@ -3236,7 +3236,7 @@
     "HintFolder": "ตั้งสิทธิ์เข้าถึงของเอกสารทุกชิ้นในโฟลเดอร์นี้ การเปลี่ยนแปลงจะใช้กับเอกสารทั้งหมดข้างใน ยกเว้นเนื้อหาในโฟลเดอร์ย่อย",
     "HintDocument": "ตั้งสิทธิ์เข้าถึงเอกสารนี้โดยเฉพาะ กำหนดระดับการมองเห็นให้ผู้ใช้แต่ละคนต่างกันได้",
     "Configure": "ตั้งค่าสิทธิ์",
-    "ShowGM": "แสดงผู้ใช้ที่เป็น GM",
+    "ShowGM": "แสดงผู้ใช้ที่เป็นผู้คุมเกม",
     "Legend": "สิทธิ์",
     "Save": "บันทึกการเปลี่ยนแปลง"
   },
@@ -3244,7 +3244,7 @@
   "PERMISSION.Configure": "ตั้งค่าสิทธิ์ผู้ใช้",
   "PERMISSION.ConfigureLabel": "สิทธิ์ผู้ใช้",
   "PERMISSION.ConfigureHint": "ปรับละเอียดว่าผู้ใช้แต่ละบทบาททำอะไรได้บ้าง",
-  "PERMISSION.Instructions": "กำหนดว่าบทบาทผู้ใช้ใดมีสิทธิ์ทำอะไร บางอย่างปิดไม่ได้สำหรับ Game Master และการเปลี่ยนแปลงบางอย่างจะมีผลหลังโหลดเกมใหม่",
+  "PERMISSION.Instructions": "กำหนดว่าบทบาทผู้ใช้ใดมีสิทธิ์ทำอะไร บางอย่างปิดไม่ได้สำหรับผู้คุมเกม และการเปลี่ยนแปลงบางอย่างจะมีผลหลังโหลดเกมใหม่",
   "PERMISSION.Permission": "สิทธิ์",
   "PERMISSION.Setting": "สิทธิ์",
   "PERMISSION.Permissions": "สิทธิ์ตามบทบาทผู้ใช้",
@@ -3400,7 +3400,7 @@
         "label": "เฉพาะในเลเยอร์พื้นที่"
       },
       "GAMEMASTER": {
-        "label": "เสมอสำหรับ Gamemaster"
+        "label": "เสมอสำหรับผู้คุมเกม"
       },
       "OBSERVER": {
         "label": "เสมอสำหรับผู้ชม"
@@ -3543,7 +3543,7 @@
         "FIELDS": {
           "mode": {
             "label": "โหมด",
-            "hint": "วิธีปรับระดับความมืดในพื้นที่พฤติกรรมนี้เคารพเกณฑ์แสงสว่างทั่วทั้งฉาก (Global Illumination Threshold) ถ้าความมืดรวมของบริเวณใดเกินเกณฑ์ บริเวณนั้นจะไม่ได้แสงสว่างทั่วทั้งฉาก"
+            "hint": "วิธีปรับระดับความมืดในพื้นที่ พฤติกรรมนี้เคารพเกณฑ์แสงสว่างทั่วทั้งฉาก ถ้าความมืดรวมของบริเวณใดเกินเกณฑ์ บริเวณนั้นจะไม่ได้แสงสว่างทั่วทั้งฉาก"
           },
           "modifier": {
             "label": "ตัวปรับ",
@@ -3600,15 +3600,15 @@
           "sound.label": "กั้นเสียง",
           "occlusion": {
             "label": "การบัง",
-            "hint": "เมื่อโทเค็นที่ควบคุมหรือตรวจพบอยู่ใต้พื้นผิว ไทล์ที่ใช้โหมดการบัง \"Surface\" จะจางลงถ้าอยู่ที่ระดับหรือสูงกว่าพื้นผิวนั้น เช่นเดียวกับภาพพื้นหลังและภาพฉากหน้า สำหรับพื้นผิวที่อยู่ด้านบนของพื้นที่สามมิติ จะจางลงก็ต่อเมื่อโทเค็นอยู่ที่หรือสูงกว่าความสูงด้านล่างของพื้นที่ด้วย การชี้เมาส์บนพื้นที่หรือกดปุ่มลัด \"Highlight Objects\" ก็ทำให้เกิดผลนี้เช่นกัน"
+            "hint": "เมื่อโทเค็นที่ควบคุมหรือตรวจพบอยู่ใต้พื้นผิว ไทล์ที่ใช้โหมดการบัง \"พื้นผิว\" จะจางลงถ้าอยู่ที่ระดับหรือสูงกว่าพื้นผิวนั้น เช่นเดียวกับภาพพื้นหลังและภาพฉากหน้า สำหรับพื้นผิวที่อยู่ด้านบนของพื้นที่สามมิติ จะจางลงก็ต่อเมื่อโทเค็นอยู่ที่หรือสูงกว่าความสูงด้านล่างของพื้นที่ด้วย การชี้เมาส์บนพื้นที่หรือกดปุ่มลัด \"ไฮไลต์วัตถุ\" ก็ทำให้เกิดผลนี้เช่นกัน"
           },
           "exposure": {
             "label": "เผยพื้นผิวที่ยกสูง",
             "hint": "เผยบริเวณที่มองเห็นของพื้นผิวยกสูงนี้บางส่วนให้ผู้มองที่อยู่ข้างล่างและข้างนอก บริเวณที่เผยขึ้นกับมุมระหว่างผู้มองกับขอบพื้นผิว ยิ่งมุมชันยิ่งเผยน้อย เหมาะกับหลังคา ระเบียง หรือแท่นยกสูงอื่น ๆ"
           },
           "culling": {
-            "label": "ซ่อนโทเค็น (Cull)",
-            "hint": "ซ่อนโทเค็นที่ไม่ได้ควบคุมซึ่งอยู่นอกชั้นที่กำลังดูในมุมมอง GM หรือเมื่อปิดการมองเห็นของโทเค็น พื้นผิวด้านหลังซ่อนโทเค็นที่อยู่ใต้มัน ส่วนพื้นผิวด้านหน้าซ่อนโทเค็นที่อยู่บนหรือสูงกว่ามัน"
+            "label": "ซ่อนโทเค็น",
+            "hint": "ซ่อนโทเค็นที่ไม่ได้ควบคุมซึ่งอยู่นอกชั้นที่กำลังดูในมุมมองผู้คุมเกม หรือเมื่อปิดการมองเห็นของโทเค็น พื้นผิวด้านหลังซ่อนโทเค็นที่อยู่ใต้มัน ส่วนพื้นผิวด้านหน้าซ่อนโทเค็นที่อยู่บนหรือสูงกว่ามัน"
           }
         },
         "PLACEMENTS": {
@@ -3634,7 +3634,7 @@
         },
         "VISIBILITY_MODES": {
           "GAMEMASTER": {
-            "label": "Gamemaster"
+            "label": "ผู้คุมเกม"
           },
           "OBSERVER": {
             "label": "ผู้ชม"
@@ -3675,7 +3675,7 @@
         "FIELDS": {
           "destinations": {
             "label": "ปลายทาง",
-            "hint": "พื้นที่ปลายทางที่โทเค็นจะถูกเทเลพอร์ตไปเมื่อเคลื่อนเข้าพื้นที่นี้ ถ้าตั้งปลายทางไว้หลายพื้นที่ จะสุ่มเลือกหนึ่งแห่ง เว้นแต่อนุญาตให้เลือก และเทเลพอร์ตนี้ถูกเผยแล้วหรือผู้ใช้ที่ขยับโทเค็นเป็น GM"
+            "hint": "พื้นที่ปลายทางที่โทเค็นจะถูกเทเลพอร์ตไปเมื่อเคลื่อนเข้าพื้นที่นี้ ถ้าตั้งปลายทางไว้หลายพื้นที่ จะสุ่มเลือกหนึ่งแห่ง เว้นแต่อนุญาตให้เลือก และเทเลพอร์ตนี้ถูกเผยแล้วหรือผู้ใช้ที่ขยับโทเค็นเป็นผู้คุมเกม"
           },
           "placement": {
             "label": "ตำแหน่ง",
@@ -3687,7 +3687,7 @@
           },
           "choice": {
             "label": "ให้เลือกได้",
-            "hint": "ให้ผู้ใช้ที่ขยับโทเค็นเลือกได้ว่าจะเทเลพอร์ตหรือไม่ ถ้าตั้งปลายทางไว้หลายพื้นที่ ผู้ใช้จะเลือกพื้นที่ปลายทางได้เมื่อเทเลพอร์ตนี้ถูกเผยแล้วหรือผู้ใช้เป็น GM"
+            "hint": "ให้ผู้ใช้ที่ขยับโทเค็นเลือกได้ว่าจะเทเลพอร์ตหรือไม่ ถ้าตั้งปลายทางไว้หลายพื้นที่ ผู้ใช้จะเลือกพื้นที่ปลายทางได้เมื่อเทเลพอร์ตนี้ถูกเผยแล้วหรือผู้ใช้เป็นผู้คุมเกม"
           },
           "revealed": {
             "label": "เผยแล้ว",
@@ -3695,11 +3695,11 @@
           },
           "dialog.revealed": {
             "label": "กล่องยืนยัน (เผยแล้ว)",
-            "hint": "ข้อความในกล่องยืนยันเมื่อปลายทางถูกเผยแล้วหรือผู้ใช้เป็น GM {token} จะถูกแทนด้วยชื่อโทเค็น {region} จะถูกแทนด้วยชื่อพื้นที่ปลายทาง เว้นแต่เทเลพอร์ตนี้มีหลายปลายทาง {scene} จะถูกแทนด้วยชื่อฉากปลายทาง เว้นแต่เทเลพอร์ตนี้มีปลายทางอยู่ต่างฉากกัน"
+            "hint": "ข้อความในกล่องยืนยันเมื่อปลายทางถูกเผยแล้วหรือผู้ใช้เป็นผู้คุมเกม {token} จะถูกแทนด้วยชื่อโทเค็น {region} จะถูกแทนด้วยชื่อพื้นที่ปลายทาง เว้นแต่เทเลพอร์ตนี้มีหลายปลายทาง {scene} จะถูกแทนด้วยชื่อฉากปลายทาง เว้นแต่เทเลพอร์ตนี้มีปลายทางอยู่ต่างฉากกัน"
           },
           "dialog.unrevealed": {
             "label": "กล่องยืนยัน (ยังไม่เผย)",
-            "hint": "ข้อความในกล่องยืนยันเมื่อปลายทางยังไม่ถูกเผยและผู้ใช้ไม่ใช่ GM {token} จะถูกแทนด้วยชื่อโทเค็น"
+            "hint": "ข้อความในกล่องยืนยันเมื่อปลายทางยังไม่ถูกเผยและผู้ใช้ไม่ใช่ผู้คุมเกม {token} จะถูกแทนด้วยชื่อโทเค็น"
           },
           "transition.type": {
             "label": "ชนิดการเปลี่ยนภาพ",
@@ -3745,7 +3745,7 @@
   "SIDEBAR.Import": "นำเข้าข้อมูล",
   "SIDEBAR.NavLabel": "แท็บแถบข้าง",
   "SIDEBAR.TabJournal": "บันทึก",
-  "SIDEBAR.TabCompendium": "แพ็ก Compendium",
+  "SIDEBAR.TabCompendium": "แพ็กคลังข้อมูล",
   "SIDEBAR.TabPlaceables": "วัตถุบนแผนที่",
   "SIDEBAR.TabSettings": "ตั้งค่า",
   "SIDEBAR.TabTables": "ตารางสุ่ม",
@@ -3767,13 +3767,13 @@
   "SIDEBAR.Search": "ค้นหา{types}",
   "SIDEBAR.DirectoryTitle": "รายการ{type}",
   "SIDEBAR.Documentation": "คู่มือ Foundry VTT",
-  "SIDEBAR.Wiki": "Wiki ชุมชน Foundry VTT",
+  "SIDEBAR.Wiki": "วิกิชุมชน Foundry VTT",
   "SIDEBAR.ACTIONS.CREATE": {
     "ActiveEffect": "สร้างเอฟเฟกต์",
     "Actor": "สร้างตัวละคร",
-    "Adventure": "สร้าง Adventure",
+    "Adventure": "สร้างการผจญภัย",
     "Cards": "สร้างกองการ์ด",
-    "Compendium": "สร้าง Compendium",
+    "Compendium": "สร้างคลังข้อมูล",
     "Folder": "สร้างโฟลเดอร์",
     "Item": "สร้างไอเทม",
     "JournalEntry": "สร้างบันทึก",
@@ -3803,7 +3803,7 @@
     },
     "Categories": {
       "Player": "ของผู้เล่น",
-      "Gamemaster": "ของ Gamemaster",
+      "Gamemaster": "ของผู้คุมเกม",
       "NoAuthor": "ไม่มีผู้สร้าง",
       "NoLevel": "ไม่มีชั้น"
     },
@@ -3866,40 +3866,40 @@
       "Support": "ช่วยเหลือและแจ้งปัญหา",
       "Tours": "จัดการทัวร์",
       "ViewModules": "โมดูลที่เปิดใช้",
-      "Wiki": "Wiki ชุมชน"
+      "Wiki": "วิกิชุมชน"
     }
   },
   "SUPPORT": {
     "Title": "ช่วยเหลือและแจ้งปัญหา",
     "Places": "ช่องทางขอความช่วยเหลือ",
-    "Discord": "หากต้องการพบปะผู้ใช้ Foundry VTT คนอื่น หรือขอความช่วยเหลือจาก Community Helper ใจดีของเรา เข้าร่วม <a href=\"https://discord.gg/foundryvtt\" target=\"_blank\" rel=\"nofollow\">Discord</a> ของเราได้",
-    "BugReporting": "หากต้องการแจ้งบั๊ก โปรดใช้หมวด Bug Report ใน<a href=\"https://foundryvtt.com/contact-us?category=bug\" target=\"_blank\" rel=\"nofollow\">หน้าติดต่อเรา</a>",
+    "Discord": "หากต้องการพบปะผู้ใช้ Foundry VTT คนอื่น หรือขอความช่วยเหลือจากทีมอาสาของชุมชนผู้ใจดีของเรา เข้าร่วม <a href=\"https://discord.gg/foundryvtt\" target=\"_blank\" rel=\"nofollow\">Discord</a> ของเราได้",
+    "BugReporting": "หากต้องการแจ้งบั๊ก โปรดใช้หมวดแจ้งบั๊กใน<a href=\"https://foundryvtt.com/contact-us?category=bug\" target=\"_blank\" rel=\"nofollow\">หน้าติดต่อเรา</a>",
     "ReportPrelude": "เมื่อขอความช่วยเหลือบน Discord หรือ Github การรู้ว่าเกิดอะไรขึ้นในเวิลด์ของคุณจะช่วยเราได้มาก ด้านล่างคือรายงานที่คัดลอกไปวางได้ ขอให้แนบมาด้วย",
     "CopyReport": "คัดลอกรายงานไปคลิปบอร์ด",
     "ReportCopied": "คัดลอกรายงานแล้ว",
-    "OS": "OS",
+    "OS": "ระบบปฏิบัติการ",
     "Client": "ไคลเอนต์",
     "Screen": "ขนาดหน้าจอ",
     "Viewport": "ขนาดพื้นที่แสดงผล",
     "Dimensions": "{width} × {height}",
     "GPU": "GPU",
-    "MaxTextureSize": "ขนาด Texture สูงสุด",
-    "LargestTexture": "Texture ใหญ่สุด",
+    "MaxTextureSize": "ขนาดพื้นผิวสูงสุด",
+    "LargestTexture": "พื้นผิวที่ใหญ่สุด",
     "NoDocumentIssues": "ไม่พบปัญหาของเอกสาร",
     "NoClientIssues": "ไม่พบปัญหาของไคลเอนต์",
     "NoModuleIssues": "ไม่พบปัญหาของโมดูล",
     "NoViewedScene": "ไม่มีฉากที่กำลังดู",
     "ModuleSubTypesUnavailableName": "{document} <strong>{count}</strong> รายการใช้ไม่ได้ เพราะโมดูล '{name}' ไม่ได้เปิดใช้",
-    "ModuleSubTypesUnavailableNoName": "{document} <strong>{count}</strong> รายการใช้ไม่ได้ เพราะโมดูล ID '{name}' ไม่ได้เปิดใช้",
+    "ModuleSubTypesUnavailableNoName": "{document} <strong>{count}</strong> รายการใช้ไม่ได้ เพราะโมดูลรหัส '{name}' ไม่ได้เปิดใช้",
     "UnavailableDocuments": {
       "one": "เอกสาร {document} ที่ใช้ไม่ได้ 1 รายการ",
       "other": "เอกสาร {document} ที่ใช้ไม่ได้ {count} รายการ"
     },
     "WorldScripts": "สคริปต์ของเวิลด์",
     "GenerateFullReport": "สร้างรายงานฉบับเต็ม",
-    "GenerateFullReportHint": "รายงานฉบับเต็มมีข้อมูลละเอียดขึ้นเกี่ยวกับโมดูลและ Compendium ที่ติดตั้ง และอาจใช้เวลาสร้างสักพัก",
+    "GenerateFullReportHint": "รายงานฉบับเต็มมีข้อมูลละเอียดขึ้นเกี่ยวกับโมดูลและคลังข้อมูลที่ติดตั้ง และอาจใช้เวลาสร้างสักพัก",
     "WorldData": "ข้อมูลเวิลด์",
-    "CompendiumData": "ข้อมูล Compendium",
+    "CompendiumData": "ข้อมูลในคลังข้อมูล",
     "ActiveModules": "โมดูลที่เปิดใช้",
     "Errors": "ข้อผิดพลาด",
     "Warnings": "คำเตือน",
@@ -4006,8 +4006,8 @@
       "scaleY.label": "แนวตั้ง",
       "tint.label": "สีย้อม",
       "alphaThreshold": {
-        "label": "เกณฑ์ Alpha",
-        "hint": "พิกเซลในภาพไทล์ที่ค่า alpha ต่ำกว่าเกณฑ์นี้จะไม่กั้นแสงหรือสภาพอากาศ และไม่ทำให้จางเมื่อชี้เมาส์"
+        "label": "เกณฑ์ความโปร่งใส",
+        "hint": "พิกเซลในภาพไทล์ที่มีค่าความโปร่งใสต่ำกว่าเกณฑ์นี้จะไม่กั้นแสงหรือสภาพอากาศ และไม่ทำให้จางเมื่อชี้เมาส์"
       }
     },
     "alpha.label": "ความทึบไทล์",
@@ -4017,7 +4017,7 @@
     },
     "occlusion": {
       "modes.label": "โหมดการบัง",
-      "alpha.label": "Alpha ขณะบัง"
+      "alpha.label": "ความโปร่งใสขณะบัง"
     },
     "OCCLUSION_MODES": {
       "FADE.label": "จางลง",
@@ -4109,7 +4109,7 @@
   "TOKEN.ImageCycleNext": "ภาพโทเค็นถัดไป",
   "TOKEN.ImageCyclePrev": "ภาพโทเค็นก่อนหน้า",
   "TOKEN.ImagePreview": "ตัวอย่างภาพโทเค็น",
-  "TOKEN.ImagePathOverridden": "ภาพนี้ถูกแทนที่ด้วยภาพตัวโทเค็นของ Dynamic Token Ring",
+  "TOKEN.ImagePathOverridden": "ภาพนี้ถูกแทนที่ด้วยภาพตัวโทเค็นของวงแหวนโทเค็นแบบไดนามิก",
   "TOKEN.Mirror": "กลับภาพ",
   "TOKEN.MirrorX": "แนวนอน",
   "TOKEN.MirrorY": "แนวตั้ง",
@@ -4120,7 +4120,7 @@
   "TOKEN.WarningNoActor": "โทเค็นนี้อ้างถึงตัวละครที่ไม่มีอยู่ในเวิลด์แล้ว",
   "TOKEN.WarningNoVision": "ไม่มีโทเค็นในฉากนี้ที่ทำให้คุณมองเห็นบริเวณนี้",
   "TOKEN.PROTOTYPE": {
-    "OverridesWarning": "ช่องนี้กำหนดโดย Prototype Token Overrides แก้ตรงนี้ไม่ได้"
+    "OverridesWarning": "ช่องนี้กำหนดโดยค่าทับของโทเค็นต้นแบบ แก้ตรงนี้ไม่ได้"
   },
   "TOKEN.TABS": {
     "identity": "ข้อมูลระบุตัว",
@@ -4159,11 +4159,11 @@
     "displayName.label": "แสดงชื่อ",
     "appendNumber": {
       "label": "ต่อท้ายด้วยเลขลำดับ",
-      "hint": "ต่อท้ายชื่อโทเค็นที่ไม่ได้เชื่อมด้วยเลขที่นับขึ้นเอง เช่น \"Goblin 3\""
+      "hint": "ต่อท้ายชื่อโทเค็นที่ไม่ได้เชื่อมด้วยเลขที่นับขึ้นเอง เช่น \"ก็อบลิน 3\""
     },
     "prependAdjective": {
       "label": "เติมคำคุณศัพท์สุ่มหน้าชื่อ",
-      "hint": "เติมคำคุณศัพท์สุ่มหน้าชื่อโทเค็นที่ไม่ได้เชื่อม เช่น \"Goblin ขี้โมโห\""
+      "hint": "เติมคำคุณศัพท์สุ่มหน้าชื่อโทเค็นที่ไม่ได้เชื่อม เช่น \"ก็อบลินขี้โมโห\""
     },
     "occludable.radius": {
       "label": "รัศมีการบัง",
@@ -4184,7 +4184,7 @@
       "anchorY.label": "Y",
       "tint.label": "สีย้อม"
     },
-    "randomImg.label": "สุ่มภาพจาก wildcard",
+    "randomImg.label": "สุ่มภาพจากไวลด์การ์ด",
     "shape": {
       "label": "รูปทรง",
       "hint": "รูปทรงของโทเค็น"
@@ -4433,11 +4433,11 @@
   },
   "TOKEN.MOVEMENT": {
     "ACTIONS": {
-      "blink.label": "เทเลพอร์ต (Blink)",
+      "blink.label": "เทเลพอร์ต (วาบหาย)",
       "burrow.label": "ขุด",
       "climb.label": "ปีน",
       "crawl.label": "คลาน",
-      "displace.label": "เทเลพอร์ต (Displace)",
+      "displace.label": "เทเลพอร์ต (สลับตำแหน่ง)",
       "jump.label": "กระโดด",
       "fly.label": "บิน",
       "swim.label": "ว่ายน้ำ",
@@ -4506,8 +4506,8 @@
     }
   },
   "DETECTION.LightPerception": "รับรู้แสง",
-  "DETECTION.BasicSight": "Darkvision",
-  "DETECTION.SeeInvisibility": "See Invisibility",
+  "DETECTION.BasicSight": "มองในที่มืด",
+  "DETECTION.SeeInvisibility": "มองเห็นสิ่งล่องหน",
   "DETECTION.SenseInvisibility": "สัมผัสสิ่งล่องหน",
   "DETECTION.FeelTremor": "รับรู้แรงสั่นสะเทือน",
   "DETECTION.SenseAll": "รับรู้ทุกสิ่ง",
@@ -4543,7 +4543,7 @@
     "FIELDS": {
       "name": {
         "label": "ชื่อผู้เล่น",
-        "hint": "ชื่อผู้เล่นต้องตั้งโดย Gamemaster และแก้ได้ที่หน้าจัดการผู้ใช้"
+        "hint": "ชื่อผู้เล่นต้องตั้งโดยผู้คุมเกม และแก้ได้ที่หน้าจัดการผู้ใช้"
       },
       "avatar": {
         "label": "รูปโปรไฟล์ผู้เล่น",
@@ -4559,7 +4559,7 @@
       },
       "character": {
         "label": "ตัวละครผู้เล่น",
-        "hint": "เลือกตัวละครหลักของผู้ใช้นี้ จากตัวละครที่คุณมีสิทธิ์อย่างน้อยระดับ OBSERVER"
+        "hint": "เลือกตัวละครหลักของผู้ใช้นี้ จากตัวละครที่คุณมีสิทธิ์อย่างน้อยระดับผู้สังเกตการณ์"
       },
       "password": {
         "label": "รหัสผ่านผู้เล่น",
@@ -4593,9 +4593,9 @@
     "RoleNone": "ไม่มี",
     "RolePlayer": "ผู้เล่น",
     "RoleTrusted": "ผู้เล่นที่ไว้ใจ",
-    "RoleAssistant": "ผู้ช่วย Gamemaster",
-    "RoleGamemaster": "Gamemaster",
-    "GM": "GM"
+    "RoleAssistant": "ผู้ช่วยผู้คุมเกม",
+    "RoleGamemaster": "ผู้คุมเกม",
+    "GM": "ผู้คุมเกม"
   },
   "USERS.AccessKey": "รหัสผ่าน",
   "USERS.Role": "บทบาทผู้ใช้",
@@ -4604,22 +4604,22 @@
   "USERS.Create": "สร้างผู้ใช้เพิ่ม",
   "USERS.Delete": "ลบผู้ใช้",
   "USERS.LoginAs": "เข้าสู่ระบบเป็นผู้ใช้นี้",
-  "USERS.LoginAsGMRequired": "ต้องเป็น Gamemaster จึงจะเข้าสู่ระบบเป็นผู้ใช้อื่นได้",
+  "USERS.LoginAsGMRequired": "ต้องเป็นผู้คุมเกมจึงจะเข้าสู่ระบบเป็นผู้ใช้อื่นได้",
   "USERS.DeleteName": "ลบผู้ใช้: {name}",
   "USERS.Launch": "บันทึกแล้วกลับ",
   "USERS.FirstLaunch": "บันทึกแล้วไปต่อ",
   "USERS.ManageTitle": "จัดการผู้ใช้",
   "USERS.UpdateSuccess": "อัปเดตผู้ใช้เกมแล้ว กำลังกลับสู่เวิลด์เกม",
-  "USERS.NoGMError": "เวิลด์ต้องมีผู้ใช้ Gamemaster อย่างน้อยหนึ่งคน",
+  "USERS.NoGMError": "เวิลด์ต้องมีผู้ใช้ที่เป็นผู้คุมเกมอย่างน้อยหนึ่งคน",
   "USERS.DeleteWarning": "ผู้ใช้นี้จะถูกลบออกจากเวิลด์เกมถาวร",
-  "USERS.DeleteGMWarning": "คุณกำลังจะลบผู้ใช้ Gamemaster!",
-  "USERS.PasswordWarning": "แนะนำอย่างยิ่งให้ตั้งรหัสผ่านให้บัญชี Gamemaster",
+  "USERS.DeleteGMWarning": "คุณกำลังจะลบผู้ใช้ที่เป็นผู้คุมเกม!",
+  "USERS.PasswordWarning": "แนะนำอย่างยิ่งให้ตั้งรหัสผ่านให้บัญชีผู้คุมเกม",
   "VISION.ModeBlindness": "ตาบอด",
   "VISION.ModeBasicVision": "การมองเห็นพื้นฐาน",
   "VISION.ModeDetectInvisibility": "ตรวจจับสิ่งล่องหน",
-  "VISION.ModeDarkvision": "Darkvision",
+  "VISION.ModeDarkvision": "มองในที่มืด",
   "VISION.ModeMonochromatic": "ขาวดำ",
-  "VISION.ModeTremorsense": "Tremorsense",
+  "VISION.ModeTremorsense": "สัมผัสแรงสั่น",
   "VISION.ModeLightAmplification": "ขยายแสง",
   "WALL.FIELDS": {
     "c.label": "พิกัดกำแพง",
@@ -4719,10 +4719,10 @@
     },
     "UnavailableDevice": "อุปกรณ์ใช้งานไม่ได้ (จะใช้ค่าเริ่มต้น)",
     "TURNServerConfiguration": "ตั้งค่าเซิร์ฟเวอร์เอง",
-    "TURNServerProvisioned": "ใช้ของเซิร์ฟเวอร์ Signaling",
-    "CustomTURNServer": "เซิร์ฟเวอร์ Relay ที่กำหนดเอง",
-    "GeneralTabNotGM": "ตั้งค่าประชุมเสียง/วิดีโอทั่วไปแก้ได้เฉพาะ GM",
-    "AVModeNotes": "ตั้งค่านี้แก้ได้เฉพาะผู้ใช้ Gamemaster และต้องโหลด Foundry VTT ใหม่",
+    "TURNServerProvisioned": "ใช้ของเซิร์ฟเวอร์ส่งสัญญาณ",
+    "CustomTURNServer": "เซิร์ฟเวอร์รีเลย์ที่กำหนดเอง",
+    "GeneralTabNotGM": "ตั้งค่าประชุมเสียง/วิดีโอทั่วไปแก้ได้เฉพาะผู้คุมเกม",
+    "AVModeNotes": "ตั้งค่านี้แก้ได้เฉพาะผู้คุมเกม และต้องโหลด Foundry VTT ใหม่",
     "ModeDisabled": "ปิด",
     "ModeAudioOnly": "เสียงอย่างเดียว",
     "ModeVideoOnly": "วิดีโออย่างเดียว",
@@ -4732,10 +4732,10 @@
     "TooltipConfigure": "ตั้งค่า",
     "TooltipDock": "ส่งไปที่แถบ",
     "TooltipPopout": "แยกหน้าต่าง",
-    "PTTKeyWarn": "ปุ่ม Push-to-Talk ของคุณใช้ค่าเก่าและอาจทำงานไม่ถูกต้อง โปรดตั้งใหม่",
+    "PTTKeyWarn": "ปุ่มกดเพื่อพูดของคุณใช้ค่าเก่าและอาจทำงานไม่ถูกต้อง โปรดตั้งใหม่",
     "VoiceModeAlways": "เปิดตลอด",
     "VoiceModeActivity": "เปิดเมื่อมีเสียงพูด",
-    "VoiceModePtt": "Push-to-Talk",
+    "VoiceModePtt": "กดเพื่อพูด",
     "DockPositionTop": "บน",
     "DockPositionRight": "ขวา",
     "DockPositionBottom": "ล่าง",
@@ -4767,8 +4767,8 @@
     "CaptureErrorAudioVideo": "ดึงสัญญาณจากอุปกรณ์เสียงและวิดีโอไม่ได้",
     "CaptureErrorVideo": "ดึงภาพจากอุปกรณ์วิดีโอไม่ได้",
     "CaptureErrorAudio": "ดึงเสียงจากอุปกรณ์เสียงไม่ได้",
-    "ConnectError": "เชื่อมต่อเซิร์ฟเวอร์ Signaling ของเสียง/วิดีโอไม่ได้",
-    "ConnectionLostWarning": "การเชื่อมต่อเซิร์ฟเวอร์ Signaling ของเสียง/วิดีโอหลุด กำลังเชื่อมต่อใหม่",
+    "ConnectError": "เชื่อมต่อเซิร์ฟเวอร์ส่งสัญญาณของเสียง/วิดีโอไม่ได้",
+    "ConnectionLostWarning": "การเชื่อมต่อเซิร์ฟเวอร์ส่งสัญญาณของเสียง/วิดีโอหลุด กำลังเชื่อมต่อใหม่",
     "GenericError": "ข้อผิดพลาด WebRTC : ",
     "NoSSLError": "ใช้การโทรเสียง/วิดีโอไม่ได้ถ้าเซิร์ฟเวอร์ Foundry VTT ไม่ได้ใช้ใบรับรอง SSL ดูวิธีตั้งค่าในเอกสารออนไลน์",
     "Volume": "ระดับเสียง",
@@ -4781,7 +4781,7 @@
           "hint": "ตั้งค่าเฉพาะของระบบเสียง/วิดีโอ WebRTC ในตัว"
         },
         "turn": {
-          "type.label": "เซิร์ฟเวอร์ Relay",
+          "type.label": "เซิร์ฟเวอร์รีเลย์",
           "url.label": "URL",
           "username.label": "ชื่อผู้ใช้",
           "password.label": "รหัสผ่าน"
@@ -4793,7 +4793,7 @@
         "voice": {
           "mode": {
             "label": "การส่งเสียงพูด",
-            "hint": "เลือกวิธีส่งเสียงของคุณในการโทร AV"
+            "hint": "เลือกวิธีส่งเสียงของคุณในการโทรเสียง/วิดีโอ"
           }
         },
         "dockPosition.label": "ตำแหน่งแถบ",
@@ -4861,7 +4861,7 @@
           "hole.label": "เป็นช่องว่าง",
           "gridBased": {
             "label": "อิงกริด",
-            "hint": "รูปทรงแบบอิงกริดจะคิดระยะตามกฎกริด ตามที่ตั้งไว้ในตั้งค่าเกม Grid Diagonals"
+            "hint": "รูปทรงแบบอิงกริดจะคิดระยะตามกฎกริด ตามที่ตั้งไว้ในตั้งค่าเกม \"การนับแนวทแยงของกริด\""
           },
           "x.label": "จุดเริ่ม X",
           "y.label": "จุดเริ่ม Y",
@@ -4921,7 +4921,7 @@
         }
       },
       "emanation": {
-        "name": "Emanation",
+        "name": "รัศมีรอบตัว",
         "FIELDS": {
           "base.label": "ฐาน",
           "radius.label": "รัศมี"

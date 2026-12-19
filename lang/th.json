@@ -15,8 +15,8 @@
     "factionPl": "ฝ่าย",
     "group": "กลุ่ม",
     "groupPl": "กลุ่ม",
-    "npc": "ตัวละคร NPC",
-    "npcPl": "ตัวละคร NPC",
+    "npc": "ตัวละครประกอบ",
+    "npcPl": "ตัวละครประกอบ",
     "vehicle": "ยานพาหนะ",
     "vehiclePl": "ยานพาหนะ"
   },
@@ -67,27 +67,27 @@
   },
   "TYPES.RegionBehavior": {
     "dnd5e.antimagic": "ต้านเวทมนตร์",
-    "dnd5e.applyActiveEffect": "ใส่ Active Effect (5e)",
+    "dnd5e.applyActiveEffect": "ใส่เอฟเฟกต์ (5e)",
     "dnd5e.difficultTerrain": "พื้นที่เดินยาก",
     "dnd5e.rotateArea": "หมุนพื้นที่"
   },
   "TYPES.HINTS": {
     "RegionBehavior": {
       "dnd5e.antimagic": "ห้ามใช้ความสามารถหรือไอเทมเวทมนตร์ใด ๆ ภายในพื้นที่นี้",
-      "dnd5e.applyActiveEffect": "ใส่ Active Effect ให้โทเคนขณะอยู่ในพื้นที่และตรงตามเงื่อนไข",
+      "dnd5e.applyActiveEffect": "ใส่เอฟเฟกต์ให้โทเคนขณะอยู่ในพื้นที่และตรงตามเงื่อนไข",
       "dnd5e.difficultTerrain": "กำหนดพื้นที่เป็นพื้นที่เดินยาก พร้อมตั้งชนิดและผู้ที่ได้รับผล",
       "dnd5e.rotateArea": "หมุนโทเคน ไทล์ กำแพง และวัตถุอื่นรอบจุดหมุนกลาง"
     }
   },
   "DND5E.title": "Dungeon & Dragons Fifth Edition",
-  "DND5E.AbbreviationCR": "CR",
+  "DND5E.AbbreviationCR": "ค่าท้าทาย",
   "DND5E.AbbreviationConc": "สมาธิ",
-  "DND5E.AbbreviationDC": "DC",
-  "DND5E.AbbreviationKg": "kg",
-  "DND5E.AbbreviationLR": "LR",
+  "DND5E.AbbreviationDC": "ค่ายาก",
+  "DND5E.AbbreviationKg": "กก.",
+  "DND5E.AbbreviationLR": "พักยาว",
   "DND5E.AbbreviationLevel": "เลเวล",
   "DND5E.AbbreviationLbs": "ปอนด์",
-  "DND5E.AbbreviationSR": "SR",
+  "DND5E.AbbreviationSR": "พักสั้น",
   "DND5E.ABILITY": {
     "Configure": {
       "AttackLabel": "โจมตี {ability}",
@@ -110,7 +110,7 @@
                 "label": "ทอยโจมตีต่ำสุด"
               },
               "mode": {
-                "label": "โหมด Advantage โจมตี"
+                "label": "โหมดได้เปรียบ (โจมตี)"
               }
             }
           },
@@ -126,7 +126,7 @@
                 "label": "ทอยเช็กต่ำสุด"
               },
               "mode": {
-                "label": "โหมด Advantage เช็ก"
+                "label": "โหมดได้เปรียบ (ทดสอบ)"
               }
             }
           },
@@ -142,7 +142,7 @@
                 "label": "ทอยเซฟต่ำสุด"
               },
               "mode": {
-                "label": "โหมด Advantage เซฟ"
+                "label": "โหมดได้เปรียบ (เซฟ)"
               }
             }
           }
@@ -151,20 +151,20 @@
     },
     "Formatter": {
       "Attack": {
-        "AdvantageMode": "โหมด Advantage โจมตี {name}",
+        "AdvantageMode": "โหมดได้เปรียบ โจมตี {name}",
         "Bonus": "โบนัสโจมตี {name}",
         "Maximum": "ทอยโจมตี {name} สูงสุด",
         "Minimum": "ทอยโจมตี {name} ต่ำสุด"
       },
       "Check": {
-        "AdvantageMode": "โหมด Advantage เช็ก {name}",
+        "AdvantageMode": "โหมดได้เปรียบ ทดสอบ {name}",
         "Bonus": "โบนัสเช็ก {name}",
         "Maximum": "ทอยเช็ก {name} สูงสุด",
         "Minimum": "ทอยเช็ก {name} ต่ำสุด"
       },
       "Maximum": "{name} สูงสุด",
       "Save": {
-        "AdvantageMode": "โหมด Advantage เซฟ {name}",
+        "AdvantageMode": "โหมดได้เปรียบ เซฟ {name}",
         "Bonus": "โบนัสเซฟ {name}",
         "Maximum": "ทอยเซฟ {name} สูงสุด",
         "Minimum": "ทอยเซฟ {name} ต่ำสุด",
@@ -198,10 +198,10 @@
   "DND5E.AbilityWisAbbr": "wis",
   "DND5E.AbilityCha": "Charisma",
   "DND5E.AbilityChaAbbr": "cha",
-  "DND5E.AbilityHon": "Honor",
-  "DND5E.AbilityHonAbbr": "hon",
-  "DND5E.AbilitySan": "Sanity",
-  "DND5E.AbilitySanAbbr": "san",
+  "DND5E.AbilityHon": "เกียรติ",
+  "DND5E.AbilityHonAbbr": "เกียรติ",
+  "DND5E.AbilitySan": "สติ",
+  "DND5E.AbilitySanAbbr": "สติ",
   "DND5E.AbilityScore": "ค่าความสามารถ",
   "DND5E.AbilityScoreShort": "ค่า",
   "DND5E.AbilityScorePl": "ค่าความสามารถ",
@@ -255,7 +255,7 @@
         },
         "type": {
           "label": "ต้นทุนการใช้งาน",
-          "hint": "ประเภทการใช้งาน (เช่น แอคชัน legendary action นาที)"
+          "hint": "ประเภทการใช้งาน (เช่น แอคชัน แอคชันตำนาน นาที)"
         },
         "value": {
           "label": "ค่าการใช้งาน",
@@ -305,8 +305,8 @@
       },
       "Legendary": {
         "Counted": {
-          "one": "Legendary Action {number} ครั้ง",
-          "other": "Legendary Action {number} ครั้ง"
+          "one": "แอคชันตำนาน {number} ครั้ง",
+          "other": "แอคชันตำนาน {number} ครั้ง"
         },
         "Header": "แอคชันตำนาน",
         "Label": "แอคชันตำนาน"
@@ -320,8 +320,8 @@
       },
       "Mythic": {
         "Counted": {
-          "one": "Mythic Action {number} ครั้ง",
-          "other": "Mythic Action {number} ครั้ง"
+          "one": "แอคชันเทพปกรณ์ {number} ครั้ง",
+          "other": "แอคชันเทพปกรณ์ {number} ครั้ง"
         },
         "Header": "แอคชันปรัมปรา",
         "Label": "แอคชันปรัมปรา"
@@ -404,7 +404,7 @@
       },
       "visibility": {
         "identifier": {
-          "hint": "identifier ของคลาสที่ใช้จำกัดเลเวล ถ้าเว้นว่างจะใช้เลเวลตัวละคร",
+          "hint": "รหัสอ้างอิงของคลาสที่ใช้จำกัดเลเวล ถ้าเว้นว่างจะใช้เลเวลตัวละคร",
           "label": "รหัสคลาส"
         },
         "label": "การมองเห็น",
@@ -419,8 +419,8 @@
           }
         },
         "requireAttunement": {
-          "hint": "ใช้แอคทิวิตีไม่ได้ ถ้าไอเทมต้อง attunement แต่ยังไม่ได้ผูกพัน",
-          "label": "ต้อง Attunement"
+          "hint": "ใช้แอคทิวิตีไม่ได้ ถ้าไอเทมต้องผูกจิตแต่ยังไม่ได้ผูก",
+          "label": "ต้องผูกจิต"
         },
         "requireIdentification": {
           "hint": "ใช้แอคทิวิตีไม่ได้ ถ้ายังไม่ได้ระบุตัวไอเทม",
@@ -445,9 +445,9 @@
   },
   "DND5E.ACTOR": {
     "Warning": {
-      "CreateActor": "ต้องมีสิทธิ์ 'Create New Actors' จึงจะอัญเชิญจาก compendium โดยตรงได้",
+      "CreateActor": "ต้องมีสิทธิ์ 'สร้างตัวละครใหม่' จึงจะอัญเชิญจากคลังข้อมูลโดยตรงได้",
       "InvalidItem": "เพิ่มไอเทม{itemType}ให้{actorType}ไม่ได้",
-      "NoActor": "ไม่พบตัวละคร UUID '{uuid}' สำหรับอัญเชิญ",
+      "NoActor": "ไม่พบตัวละครรหัส '{uuid}' สำหรับอัญเชิญ",
       "Singleton": "{actorType}มี{itemType}ได้แค่ 1 อัน"
     }
   },
@@ -458,17 +458,17 @@
   "DND5E.ADVANCEMENT": {
     "AbilityScoreImprovement": {
       "Action": {
-        "Select": "เลือก Feat"
+        "Select": "เลือกพรสวรรค์"
       },
       "CapDisplay": {
         "one": "สูงสุด {points} แต้มต่อค่า",
         "other": "สูงสุด {points} แต้มต่อค่า"
       },
       "Details": "รายละเอียดการเพิ่มค่า",
-      "EffectTargetHint": "ค่านี้ถูกปรับโดย Active Effect ค่าสุดท้ายจะเป็น {value}",
+      "EffectTargetHint": "ค่านี้ถูกปรับโดยเอฟเฟกต์ ค่าสุดท้ายจะเป็น {value}",
       "Feat": {
         "ASIName": "ฟีต: เพิ่มค่าความสามารถ",
-        "Hint": "ลาก feat มาวางที่นี่เพื่อเลือก feat แทนการเพิ่มค่าความสามารถ"
+        "Hint": "ลากพรสวรรค์มาวางที่นี่เพื่อเลือกแทนการเพิ่มค่าความสามารถ"
       },
       "FIELDS": {
         "cap": {
@@ -496,19 +496,19 @@
           "label": "แต้ม"
         },
         "recommendation": {
-          "hint": "feat Epic Boon ที่คลาสนี้แนะนำ",
+          "hint": "พรสวรรค์พรมหากาพย์ที่คลาสนี้แนะนำ",
           "label": "คำแนะนำ"
         }
       },
-      "Hint": "ให้ผู้เล่นเพิ่มค่าความสามารถ 1 ค่าขึ้นไป หรือเลือก feat แทน",
+      "Hint": "ให้ผู้เล่นเพิ่มค่าความสามารถ 1 ค่าขึ้นไป หรือเลือกพรสวรรค์แทน",
       "Journal": {
-        "DescriptionEpic": "<p>คุณได้ feat Epic Boon หรือ feat อื่นที่คุณมีคุณสมบัติตามที่เลือก</p>",
-        "DescriptionEpicRecommendation": "<p>คุณได้ feat Epic Boon หรือ feat อื่นที่คุณมีคุณสมบัติตามที่เลือก แนะนำ {recommendation}</p>",
-        "DescriptionLegacy": "<p>เมื่อถึงเลเวล {firstLevelOrdinal} และอีกครั้งที่เลเวล {otherLevelsOrdinal} คุณเพิ่มค่าความสามารถที่เลือก 1 ค่าได้ 2 แต้ม หรือเพิ่ม 2 ค่า ค่าละ 1 แต้ม ตามปกติ ความสามารถนี้เพิ่มค่าความสามารถเกิน {maxAbilityScore} ไม่ได้</p><p>ถ้าใช้กฎ feat เสริม คุณเลือก feat ที่ต้องการแทนความสามารถนี้ได้</p>",
-        "DescriptionModern": "<p>คุณได้ feat Ability Score Improvement หรือ feat อื่นที่คุณมีคุณสมบัติตามที่เลือก และได้ความสามารถนี้อีกครั้งที่เลเวล {class} {otherLevels}</p>",
+        "DescriptionEpic": "<p>คุณได้พรสวรรค์พรมหากาพย์ หรือพรสวรรค์อื่นที่คุณมีคุณสมบัติตามที่เลือก</p>",
+        "DescriptionEpicRecommendation": "<p>คุณได้พรสวรรค์พรมหากาพย์ หรือพรสวรรค์อื่นที่คุณมีคุณสมบัติตามที่เลือก แนะนำ {recommendation}</p>",
+        "DescriptionLegacy": "<p>เมื่อถึงเลเวล {firstLevelOrdinal} และอีกครั้งที่เลเวล {otherLevelsOrdinal} คุณเพิ่มค่าความสามารถที่เลือก 1 ค่าได้ 2 แต้ม หรือเพิ่ม 2 ค่า ค่าละ 1 แต้ม ตามปกติ ความสามารถนี้เพิ่มค่าความสามารถเกิน {maxAbilityScore} ไม่ได้</p><p>ถ้าใช้กฎพรสวรรค์เสริม คุณเลือกพรสวรรค์ที่ต้องการแทนความสามารถนี้ได้</p>",
+        "DescriptionModern": "<p>คุณได้พรสวรรค์เพิ่มค่าความสามารถ หรือพรสวรรค์อื่นที่คุณมีคุณสมบัติตามที่เลือก และได้ความสามารถนี้อีกครั้งที่เลเวล {class} {otherLevels}</p>",
         "Name": "เพิ่มค่าความสามารถ"
       },
-      "LockedHint": "ปรับค่าไม่ได้เมื่อเลือก feat แล้ว",
+      "LockedHint": "ปรับค่าไม่ได้เมื่อเลือกพรสวรรค์แล้ว",
       "PointsRemaining": {
         "one": "เหลือ {points} แต้ม",
         "other": "เหลือ {points} แต้ม"
@@ -516,7 +516,7 @@
       "Title": "เพิ่มค่าความสามารถ",
       "TitleEpic": "พรระดับมหากาพย์",
       "Warning": {
-        "Type": "เลือกได้เฉพาะความสามารถประเภท \"feat\""
+        "Type": "เลือกได้เฉพาะความสามารถประเภท \"พรสวรรค์\""
       }
     },
     "Action": {
@@ -537,7 +537,7 @@
       "Title": "ตั้งค่าการเลื่อนขั้น {item}"
     },
     "Defaults": {
-      "BackgroundFeat": "Feat จากภูมิหลัง",
+      "BackgroundFeat": "พรสวรรค์จากภูมิหลัง",
       "BackgroundFeature": "ความสามารถจากภูมิหลัง",
       "BackgroundProficiencies": "ความชำนาญจากภูมิหลัง",
       "ChooseLanguages": "เลือกภาษา"
@@ -576,7 +576,7 @@
     },
     "HitPoints": {
       "Action": {
-        "RollClass": "ทอย HP {class}",
+        "RollClass": "ทอยพลังชีวิต {class}",
         "RollDie": "ทอย {die}"
       },
       "Average": "ค่าเฉลี่ย",
@@ -588,15 +588,15 @@
         "Previous": "ก่อนหน้า",
         "Roll": "ทอย"
       },
-      "Hint": "บันทึก HP ของผู้เล่นทุกเลเวลในคลาส",
+      "Hint": "บันทึกพลังชีวิตของผู้เล่นทุกเลเวลในคลาส",
       "MaxAtFirstLevel": "สูงสุดที่เลเวล 1: <strong>{max}</strong>",
       "Options": "ตัวเลือก",
-      "Starting": "HP ที่เลเวล 1",
+      "Starting": "พลังชีวิตที่เลเวล 1",
       "TakeAverage": "ใช้ค่าเฉลี่ย",
-      "Title": "HP",
+      "Title": "พลังชีวิต",
       "Warning": {
-        "Empty": "ต้องทอย HP หรือเลือกใช้ค่าเฉลี่ย",
-        "Invalid": "HP ต้องเป็นจำนวนเต็มที่ถูกต้อง"
+        "Empty": "ต้องทอยพลังชีวิตหรือเลือกใช้ค่าเฉลี่ย",
+        "Invalid": "พลังชีวิตต้องเป็นจำนวนเต็มที่ถูกต้อง"
       }
     },
     "ItemChoice": {
@@ -630,8 +630,8 @@
         },
         "restriction": {
           "level": {
-            "Available": "ทุกระดับที่ใช้ได้ (รวม cantrip)",
-            "AvailableNoCantrips": "ทุกระดับที่ใช้ได้ (ไม่รวม cantrip)",
+            "Available": "ทุกระดับที่ใช้ได้ (รวมคาถาระดับ 0)",
+            "AvailableNoCantrips": "ทุกระดับที่ใช้ได้ (ไม่รวมคาถาระดับ 0)",
             "hint": "ให้เลือกเฉพาะคาถาระดับนี้",
             "label": "ระดับคาถา"
           },
@@ -750,7 +750,7 @@
         "AddChange": "เพิ่มการเปลี่ยนแปลง",
         "DeleteChange": "ลบการเปลี่ยนแปลง"
       },
-      "DropHint": "ลาก Enchantment มาวางที่นี่",
+      "DropHint": "ลากมนตร์เสริมมาวางที่นี่",
       "Empty": {
         "WithDropdown": "ไม่มีการเปลี่ยนแปลง กดปุ่ม <i class=\"fa-solid fa-plus\"></i> ด้านบนเพื่อสร้าง หรือเลือกเอฟเฟกต์ที่มีอยู่จากเมนู",
         "WithoutDropdown": "ไม่มีการเปลี่ยนแปลง กดปุ่ม <i class=\"fa-solid fa-plus\"></i> ด้านบนเพื่อสร้าง"
@@ -759,10 +759,10 @@
         "changes": {
           "element": {
             "enchantment": {
-              "label": "Enchantmentที่ใส่"
+              "label": "มนตร์เสริมที่ใส่"
             },
             "identifiers": {
-              "hint": "identifier ของไอเทมที่จะถูกปรับด้วยEnchantmentนี้ ใส่ประเภทไอเทมนำหน้าได้ (เช่น \"spell:mage-hand\")",
+              "hint": "รหัสอ้างอิงของไอเทมที่จะถูกปรับด้วยมนตร์เสริมนี้ ใส่ประเภทไอเทมนำหน้าได้ (เช่น \"spell:mage-hand\")",
               "label": "ไอเทมที่ถูกปรับ"
             }
           },
@@ -776,7 +776,7 @@
       "Action": {
         "CopyFormula": "คัดลอกสูตร"
       },
-      "Details": "รายละเอียด Scale Value",
+      "Details": "รายละเอียดค่าตามเลเวล",
       "FIELDS": {
         "distance": {
           "units": {
@@ -793,16 +793,16 @@
           "label": "ประเภทสเกล"
         }
       },
-      "Hint": "ค่าเดียวที่เปลี่ยนตามเลเวลคลาส ใช้ในสูตรทอยได้ (เช่น ลูกเต๋า martial arts ของ Monk)",
+      "Hint": "ค่าเดียวที่เปลี่ยนตามเลเวลคลาส ใช้ในสูตรทอยได้ (เช่น ลูกเต๋าศิลปะการต่อสู้ของนักพรต)",
       "Title": "ค่าตามเลเวล",
       "Type": {
         "CR": {
           "FIELDS": {
             "value": {
-              "label": "CR"
+              "label": "ค่าท้าทาย"
             }
           },
-          "Hint": "ใช้แทน challenge rating ของสิ่งมีชีวิต สำหรับความสามารถอย่าง Wild Shape",
+          "Hint": "ใช้แทนค่าท้าทายของสิ่งมีชีวิต สำหรับความสามารถอย่างแปลงร่างสัตว์",
           "Label": "ระดับความท้าทาย"
         },
         "Dice": {
@@ -814,16 +814,16 @@
               "label": "จำนวน"
             }
           },
-          "Hint": "ใช้กับค่าลูกเต๋า เช่น bardic inspiration, sneak attack หรือ superiority dice",
+          "Hint": "ใช้กับค่าลูกเต๋า เช่น แรงบันดาลใจกวี ลอบโจมตี หรือลูกเต๋าเหนือชั้น",
           "Identifier": "ค่าสเกลของเลเวลปัจจุบันใช้ในสูตรได้ดังนี้:<br><copyable-text>@scale.{class}.{identifier}</copyable-text> - ทั้งสูตร (<code>4d6</code>)<br><copyable-text>@scale.{class}.{identifier}.die</copyable-text> - ลูกเต๋า (<code>d6</code>)<br><copyable-text>@scale.{class}.{identifier}.number</copyable-text> - จำนวนลูกเต๋า (<code>4</code>)<br><copyable-text>@scale.{class}.{identifier}.faces</copyable-text> - จำนวนหน้า (<code>6</code>)",
           "Label": "ลูกเต๋า"
         },
         "Distance": {
-          "Hint": "ใช้กับตัวเลขที่เป็นระยะ เช่น ความเร็วตอนไม่สวมเกราะ หรือรัศมี aura of protection",
+          "Hint": "ใช้กับตัวเลขที่เป็นระยะ เช่น ความเร็วตอนไม่สวมเกราะ หรือรัศมีของออร่าพิทักษ์",
           "Label": "ระยะ"
         },
         "Number": {
-          "Hint": "ใช้กับตัวเลขล้วน เช่น โบนัสความเสียหาย rage หรือจำนวนครั้งต่อวัน",
+          "Hint": "ใช้กับตัวเลขล้วน เช่น โบนัสความเสียหายตอนคลั่ง หรือจำนวนครั้งต่อวัน",
           "Label": "ตัวเลข"
         },
         "String": {
@@ -850,7 +850,7 @@
         }
       },
       "Warning": {
-        "DuplicateIdentifier": "มีค่าสเกลหลายอันใช้ identifier {identifier} ซ้ำกัน"
+        "DuplicateIdentifier": "มีค่าตามเลเวลหลายอันใช้รหัสอ้างอิง {identifier} ซ้ำกัน"
       }
     },
     "Size": {
@@ -942,26 +942,26 @@
           "label": "โหมด"
         }
       },
-      "Hint": "ให้คุณลักษณะแก่ตัวละคร หรือให้เลือกคุณลักษณะ (เช่น ความชำนาญ skill ภาษา)",
+      "Hint": "ให้คุณลักษณะแก่ตัวละคร หรือให้เลือกคุณลักษณะ (เช่น ความชำนาญ ทักษะ ภาษา)",
       "Mode": {
         "Default": {
           "Hint": "ได้คุณลักษณะหรือความชำนาญ",
           "Label": "ค่าเริ่มต้น"
         },
         "Expertise": {
-          "Hint": "ได้ expertise ในสิ่งที่ชำนาญอยู่แล้ว",
+          "Hint": "ได้ความเชี่ยวชาญในสิ่งที่ชำนาญอยู่แล้ว",
           "Label": "เชี่ยวชาญ"
         },
         "Force": {
-          "Hint": "ได้ expertise ไม่ว่าเดิมจะชำนาญระดับไหน",
-          "Label": "บังคับ Expertise"
+          "Hint": "ได้ความเชี่ยวชาญ ไม่ว่าเดิมจะชำนาญระดับไหน",
+          "Label": "บังคับเชี่ยวชาญ"
         },
         "Mastery": {
-          "Hint": "ได้ mastery กับอาวุธที่ชำนาญอยู่แล้ว",
+          "Hint": "ได้วิชาอาวุธกับอาวุธที่ชำนาญอยู่แล้ว",
           "Label": "ท่าเฉพาะอาวุธ"
         },
         "Upgrade": {
-          "Hint": "ได้ความชำนาญถ้ายังไม่มี ถ้ามีแล้วจะได้ expertise",
+          "Hint": "ได้ความชำนาญถ้ายังไม่มี ถ้ามีแล้วจะได้ความเชี่ยวชาญ",
           "Label": "อัปเกรด"
         }
       },
@@ -970,7 +970,7 @@
     }
   },
   "DND5E.Advantage": "ได้เปรียบ",
-  "DND5E.AdvantageMode": "โหมด Advantage",
+  "DND5E.AdvantageMode": "โหมดได้เปรียบ",
   "DND5E.ADVENTURE": {
     "Finished": {
       "one": "เตรียม {adventure} เสร็จแล้ว",
@@ -1004,11 +1004,11 @@
   "DND5E.AttributeScores": "ค่าคุณสมบัติ",
   "DND5E.Attunement": "ผูกพัน",
   "DND5E.AttunementMax": "ไอเทมที่ผูกพันได้สูงสุด",
-  "DND5E.AttunementNone": "ไม่ต้อง Attunement",
-  "DND5E.AttunementOptional": "Attunement ไม่บังคับ",
-  "DND5E.AttunementRequired": "ต้อง Attunement",
+  "DND5E.AttunementNone": "ไม่ต้องผูกจิต",
+  "DND5E.AttunementOptional": "ผูกจิตหรือไม่ก็ได้",
+  "DND5E.AttunementRequired": "ต้องผูกจิต",
   "DND5E.AttunementAttuned": "ผูกพันแล้ว",
-  "DND5E.AttunementOverride": "แทนที่ attunement",
+  "DND5E.AttunementOverride": "แทนที่การผูกจิต",
   "DND5E.Attuned": "ผูกพันแล้ว",
   "DND5E.AreaOfEffect": {
     "Description": {
@@ -1065,27 +1065,27 @@
             "label": "ค่าเกราะที่สวมใส่"
           },
           "base": {
-            "label": "AC พื้นฐาน"
+            "label": "ค่าเกราะพื้นฐาน"
           },
           "bonus": {
-            "label": "โบนัส AC"
+            "label": "โบนัสค่าเกราะ"
           },
           "calc": {
-            "label": "วิธีคำนวณ AC"
+            "label": "วิธีคำนวณค่าเกราะ"
           },
           "calcs": {
-            "hint": "สูตรเหล่านี้จะใช้คำนวณ AC",
+            "hint": "สูตรเหล่านี้จะใช้คำนวณค่าเกราะ",
             "label": "สูตรที่เลือก"
           },
           "cover": {
-            "label": "AC จากที่กำบัง"
+            "label": "ค่าเกราะจากที่กำบัง"
           },
           "flat": {
-            "hint": "ตัวเลขที่ใช้ในสูตร AC ได้ด้วย @attributes.ac.flat",
+            "hint": "ตัวเลขที่ใช้ในสูตรค่าเกราะได้ด้วย @attributes.ac.flat",
             "label": "ค่าคงที่"
           },
           "formula": {
-            "label": "สูตร AC เพิ่มเติม"
+            "label": "สูตรค่าเกราะเพิ่มเติม"
           },
           "formulas": {
             "element": {
@@ -1106,14 +1106,14 @@
                 "required": "ต้องถือโล่"
               }
             },
-            "label": "สูตร AC"
+            "label": "สูตรค่าเกราะ"
           },
-          "label": "AC",
+          "label": "ค่าเกราะ",
           "min": {
-            "label": "AC ต่ำสุด"
+            "label": "ค่าเกราะต่ำสุด"
           },
           "override": {
-            "hint": "ค่าที่ใช้แทน AC ที่คำนวณ ไม่นับที่กำบัง โล่ และโบนัสอื่นทั้งหมด",
+            "hint": "ค่าที่ใช้แทนค่าเกราะที่คำนวณ ไม่นับที่กำบัง โล่ และโบนัสอื่นทั้งหมด",
             "label": "แทนที่"
           },
           "shield": {
@@ -1125,12 +1125,12 @@
     "Flat": "ค่าคงที่",
     "Formula": "สูตร"
   },
-  "DND5E.ArmorClass": "AC",
+  "DND5E.ArmorClass": "ค่าเกราะ",
   "DND5E.ArmorHeavyProficiency": "หนัก",
   "DND5E.ArmorLightProficiency": "เบา",
   "DND5E.ArmorMediumProficiency": "กลาง",
   "DND5E.ArmorValue": "ค่าเกราะ",
-  "DND5E.AC": "AC",
+  "DND5E.AC": "ค่าเกราะ",
   "DND5E.ATTACK": {
     "Attack": {
       "mwak": "โจมตีระยะประชิด",
@@ -1244,8 +1244,8 @@
     "Message": "{name} ได้รับ {award}",
     "NoDestinations": "ไม่มีผู้รับ",
     "NoPrimaryParty": "ยังไม่ได้ตั้งปาร์ตี้หลัก แสดงตัวละครที่ผูกกับผู้เล่นแทน",
-    "NotGMError": "คำสั่ง /award ใช้ได้เฉพาะ GM",
-    "UnrecognizedWarning": "อ่าน {commands} ไม่ได้ คำสั่ง /award ต้องใส่ค่า XP และเงิน เช่น '/award 10gp 50xp'"
+    "NotGMError": "คำสั่ง /award ใช้ได้เฉพาะผู้คุมเกม",
+    "UnrecognizedWarning": "อ่าน {commands} ไม่ได้ คำสั่ง /award ต้องใส่ค่าแต้มประสบการณ์และเงิน เช่น '/award 10gp 50xp'"
   },
   "DND5E.Background": "ภูมิหลัง",
   "DND5E.BackgroundAdd": "เพิ่มภูมิหลัง",
@@ -1257,8 +1257,8 @@
   },
   "DND5E.Bastion": {
     "Action": {
-      "Advance": "ผ่านเทิร์น Bastion",
-      "Maintain": "ดูแล Bastion"
+      "Advance": "ผ่านเทิร์นป้อมปราการ",
+      "Maintain": "ดูแลป้อมปราการ"
     },
     "Attack": {
       "Automatic": "ตัดสินอัตโนมัติ",
@@ -1268,37 +1268,37 @@
       "Result": {
         "Damaged": "{link} เสียหายจากการโจมตี",
         "Deaths": {
-          "one": "ผู้ป้องกัน <strong>{deaths}</strong> คนถูกสังหารเมื่อ bastion ถูกโจมตี!",
-          "other": "ผู้ป้องกัน <strong>{deaths}</strong> คนถูกสังหารเมื่อ bastion ถูกโจมตี!"
+          "one": "ผู้พิทักษ์ <strong>{deaths}</strong> คนถูกสังหารเมื่อป้อมปราการถูกโจมตี!",
+          "other": "ผู้พิทักษ์ <strong>{deaths}</strong> คนถูกสังหารเมื่อป้อมปราการถูกโจมตี!"
         },
-        "NoDeaths": "ป้องกัน bastion จากการโจมตีได้โดยไม่มีผู้เสียชีวิต!",
-        "Undefended": "bastion ที่ไม่มีผู้ป้องกันถูกโจมตี!"
+        "NoDeaths": "ต้านการโจมตีป้อมปราการได้โดยไม่มีผู้เสียชีวิต!",
+        "Undefended": "ป้อมปราการที่ไม่มีผู้พิทักษ์ถูกโจมตี!"
       },
-      "Title": "Bastion ถูกโจมตี"
+      "Title": "ป้อมปราการถูกโจมตี"
     },
     "Configuration": {
       "Name": "ป้อมปราการ",
-      "Label": "ตั้งค่า Bastion",
-      "Hint": "ตัวเลือกตั้งค่าต่าง ๆ ของระบบ Bastion ตาม DMG 2024"
+      "Label": "ตั้งค่าป้อมปราการ",
+      "Hint": "ตัวเลือกตั้งค่าต่าง ๆ ของระบบป้อมปราการ ตามคู่มือผู้คุมเกม 2024"
     },
     "Confirm": {
-      "Advance": "จะเดินความคืบหน้าคำสั่งของ facility ทุกอันใน bastion ไป {duration} สั่ง maintain ให้ facility ที่ว่างทั้งหมด และซ่อม facility ที่ใช้ไม่ได้ ทำต่อหรือไม่?",
-      "Maintain": "จะสั่ง maintain ให้ facility ที่ว่างทั้งหมดใน bastion และซ่อม facility ที่ใช้ไม่ได้ ทำต่อหรือไม่?"
+      "Advance": "จะเดินความคืบหน้าคำสั่งของสิ่งปลูกสร้างทุกแห่งในป้อมปราการไป {duration} สั่งดูแลสิ่งปลูกสร้างที่ว่างทั้งหมด และซ่อมสิ่งปลูกสร้างที่ใช้ไม่ได้ ทำต่อหรือไม่?",
+      "Maintain": "จะสั่งดูแลสิ่งปลูกสร้างที่ว่างทั้งหมดในป้อมปราการ และซ่อมสิ่งปลูกสร้างที่ใช้ไม่ได้ ทำต่อหรือไม่?"
     },
     "FIELDS": {
       "button": {
-        "hint": "แสดงปุ่มผ่านเทิร์น bastion ในหน้าเกมหลัก",
-        "label": "แสดงปุ่มเทิร์น Bastion"
+        "hint": "แสดงปุ่มผ่านเทิร์นป้อมปราการในหน้าเกมหลัก",
+        "label": "แสดงปุ่มเทิร์นป้อมปราการ"
       },
       "duration": {
-        "label": "ระยะเวลาเทิร์น Bastion (วัน)"
+        "label": "ระยะเวลาเทิร์นป้อมปราการ (วัน)"
       },
       "enabled": {
-        "hint": "เมื่อเปิด ตัวละครผู้เล่นจะมีแท็บ Bastion ในชีตเมื่อถึงเลเวล 5 และสร้าง facility กับสั่งงานได้",
-        "label": "เปิดใช้ระบบ Bastion"
+        "hint": "เมื่อเปิด ตัวละครผู้เล่นจะมีแท็บป้อมปราการในชีตเมื่อถึงเลเวล 5 และสร้างสิ่งปลูกสร้างกับสั่งงานได้",
+        "label": "เปิดใช้ระบบป้อมปราการ"
       },
       "reminder": {
-        "hint": "แสดงข้อความเตือนในแชทเมื่อถึงเวลาเทิร์น bastion ถัดไปตามเวลาที่ผ่านไป",
+        "hint": "แสดงข้อความเตือนในแชทเมื่อถึงเวลาเทิร์นป้อมปราการถัดไปตามเวลาที่ผ่านไป",
         "label": "เตือนเทิร์นอัตโนมัติ"
       }
     },
@@ -1309,13 +1309,13 @@
     },
     "Label": "ป้อมปราการ",
     "Reminder": {
-      "Elapsed": "ผ่านมา {time} แล้วตั้งแต่เทิร์น bastion ล่าสุด",
-      "Triggered": "ถึงเทิร์น bastion แล้ว",
-      "Unknown": "ผ่านมาสักพักแล้วตั้งแต่เทิร์น bastion ล่าสุด"
+      "Elapsed": "ผ่านมา {time} แล้วตั้งแต่เทิร์นป้อมปราการล่าสุด",
+      "Triggered": "ถึงเทิร์นป้อมปราการแล้ว",
+      "Unknown": "ผ่านมาสักพักแล้วตั้งแต่เทิร์นป้อมปราการล่าสุด"
     },
     "Summary": {
       "Gold": "{value} (รับแล้ว {claimed})",
-      "NoOrders": "เทิร์นนี้ไม่ได้สั่งงาน facility พิเศษ",
+      "NoOrders": "เทิร์นนี้ไม่ได้สั่งงานสิ่งปลูกสร้างพิเศษ",
       "Order": "{link} ทำคำสั่ง <strong>{order}</strong> เสร็จแล้ว"
     },
     "Trade": {
@@ -1339,7 +1339,7 @@
   "DND5E.Bonds": "สายสัมพันธ์",
   "DND5E.Bonus": "โบนัส",
   "DND5E.BonusAction": "แอคชันเสริม",
-  "DND5E.BonusActionAbbr": "BA",
+  "DND5E.BonusActionAbbr": "แอคชันโบนัส",
   "DND5E.BonusAttack": "โบนัสโจมตี",
   "DND5E.BonusDamage": "โบนัสความเสียหาย",
   "DND5E.BonusSaveForm": "อัปเดตโบนัส",
@@ -1352,7 +1352,7 @@
         "spell": {
           "label": "โบนัสคาถารวม",
           "dc": {
-            "label": "โบนัส DC คาถารวม"
+            "label": "โบนัสค่ายากคาถารวม"
           }
         }
       }
@@ -1372,8 +1372,8 @@
       "Year": "ปี"
     },
     "Configuration": {
-      "DisabledMessage": "DM ต้องเปิดใช้ปฏิทินก่อน ผู้เล่นจึงจะใช้ได้",
-      "Hint": "กำหนดว่าจะแสดง HUD ปฏิทินหรือไม่และทำงานอย่างไร",
+      "DisabledMessage": "ผู้คุมเกมต้องเปิดใช้ปฏิทินก่อน ผู้เล่นจึงจะใช้ได้",
+      "Hint": "กำหนดว่าจะแสดงแถบปฏิทินหรือไม่และทำงานอย่างไร",
       "Label": "ตั้งค่าปฏิทิน",
       "Name": "ปฏิทิน",
       "Preferences": "การตั้งค่าปฏิทิน",
@@ -1404,7 +1404,7 @@
         }
       },
       "visible": {
-        "label": "แสดง HUD ปฏิทิน"
+        "label": "แสดงแถบปฏิทิน"
       }
     },
     "Formatters": {
@@ -1481,7 +1481,7 @@
         "Readyreat": "เดือนเตรียมถอย",
         "Sunsebb": "เดือนตะวันลับ"
       },
-      "Name": "ปฏิทิน Greyhawk",
+      "Name": "ปฏิทินเกรย์ฮอว์ก",
       "Season": {
         "Spring": "ฤดูใบไม้ผลิ",
         "Summer": "ฤดูร้อน",
@@ -1512,8 +1512,8 @@
       },
       "Formatters": {
         "DayMonth": "{d} {B}",
-        "DayMonthYear": "{d} {B} {y} DR",
-        "FestivalDayYear": "{day} ปี {y} DR"
+        "DayMonthYear": "{d} {B} ปี {y} ศักราชเดล",
+        "FestivalDayYear": "{day} ปี {y} ศักราชเดล"
       },
       "Month": {
         "Hammer": "เดือนค้อน",
@@ -1541,7 +1541,7 @@
         "Nightal": "ไนทัล",
         "NightalCommon": "ฟ้ามืดเร็ว"
       },
-      "Name": "ปฏิทิน Harptos (Forgotten Realms)",
+      "Name": "ปฏิทินฮาร์ปตอส (ฟอร์กอตเทนเรล์มส์)",
       "Season": {
         "Spring": "ฤดูใบไม้ผลิ",
         "Summer": "ฤดูร้อน",
@@ -1561,7 +1561,7 @@
       },
       "Formatters": {
         "DayMonth": "{d} {B}",
-        "DayMonthYear": "{d} {B} {y} YK"
+        "DayMonthYear": "{d} {B} ปี {y} ศักราชอาณาจักร"
       },
       "Month": {
         "Zarantyr": "ซารันเทียร์",
@@ -1577,7 +1577,7 @@
         "Aryth": "อาริธ",
         "Vult": "วุลท์"
       },
-      "Name": "ปฏิทิน Khorvaire (Eberron)",
+      "Name": "ปฏิทินคอร์แวร์ (เอเบอร์รอน)",
       "Season": {
         "Spring": "ฤดูใบไม้ผลิ",
         "Summer": "ฤดูร้อน",
@@ -1618,12 +1618,12 @@
             "hint": "โบนัสโจมตีตายตัวแทนโบนัสโจมตีปกติของคาถา"
           },
           "save": {
-            "label": "DC เซฟ",
-            "hint": "DC ตายตัวแทน DC เซฟปกติของคาถา"
+            "label": "ค่ายากเซฟ",
+            "hint": "ค่ายากตายตัวที่ใช้แทนค่ายากเซฟปกติของคาถา"
           },
           "override": {
             "label": "แทนที่ค่า",
-            "hint": "ใช้ค่าแทนโบนัสโจมตีและ DC ปกติของคาถาตอนร่าย"
+            "hint": "ใช้ค่าแทนโบนัสโจมตีและค่ายากปกติของคาถาตอนร่าย"
           }
         },
         "level": {
@@ -1636,7 +1636,7 @@
         },
         "spellbook": {
           "label": "แสดงในแท็บคาถา",
-          "hint": "แสดงคาถาในแท็บคาถาของชีตตัวละคร ไอเทมต้องมีคุณสมบัติ Magical และต้องผูกพันแล้วถ้าต้อง attunement"
+          "hint": "แสดงคาถาในแท็บคาถาของชีตตัวละคร ไอเทมต้องมีคุณสมบัติเวทมนตร์ และต้องผูกจิตแล้วถ้าไอเทมนั้นต้องผูกจิต"
         },
         "uuid": {
           "label": "คาถาที่จะร่าย"
@@ -1706,7 +1706,7 @@
         "weaponProf": {
           "mastery": {
             "bonus": {
-              "label": "Weapon Mastery โบนัส"
+              "label": "วิชาอาวุธโบนัส"
             },
             "value": {
               "label": "ท่าเฉพาะอาวุธ"
@@ -1720,7 +1720,7 @@
   "DND5E.Charges": "ชาร์จ",
   "DND5E.ChatContextDamage": "ใช้เป็นความเสียหาย",
   "DND5E.ChatContextHealing": "ใช้เป็นการฟื้นฟู",
-  "DND5E.ChatContextTempHP": "ใช้เป็น HP ชั่วคราว",
+  "DND5E.ChatContextTempHP": "ใช้เป็นพลังชีวิตชั่วคราว",
   "DND5E.ChatContextDoubleDamage": "ใช้เป็นความเสียหาย 2 เท่า",
   "DND5E.ChatContextHalfDamage": "ใช้เป็นความเสียหายครึ่งเดียว",
   "DND5E.ChatContextSelectHit": "เลือกเป้าที่โดน",
@@ -1796,22 +1796,22 @@
           "hint": "ความสามารถที่ใช้ตอนเช็ก"
         },
         "associated": {
-          "label": "Skill หรือเครื่องมือที่เกี่ยวข้อง",
-          "hint": "ให้เช็กความสามารถโดยใช้ความชำนาญและโบนัสของ skill หรือเครื่องมือเหล่านี้"
+          "label": "ทักษะหรือเครื่องมือที่เกี่ยวข้อง",
+          "hint": "ให้ทดสอบความสามารถโดยใช้ความชำนาญและโบนัสของทักษะหรือเครื่องมือเหล่านี้"
         },
         "bonus": {
           "label": "โบนัสเช็ก",
           "hint": "โบนัสที่บวกเข้าทุกเช็กจากแอคทิวิตีนี้"
         },
         "dc": {
-          "label": "ค่าความยาก (DC)",
+          "label": "ค่ายาก",
           "calculation": {
-            "label": "วิธีคิด DC",
-            "hint": "วิธีหรือความสามารถที่ใช้คิด DC"
+            "label": "วิธีคิดค่ายาก",
+            "hint": "วิธีหรือค่าความสามารถที่ใช้คิดค่ายาก"
           },
           "formula": {
-            "label": "สูตร DC",
-            "hint": "สูตรกำหนดเองหรือค่าคงที่สำหรับ DC ของเช็ก"
+            "label": "สูตรค่ายาก",
+            "hint": "สูตรกำหนดเองหรือค่าคงที่สำหรับค่ายากของการทดสอบ"
           }
         },
         "visible": {
@@ -1820,7 +1820,7 @@
         }
       }
     },
-    "Hint": "ขอให้เช็กความสามารถ โดยอาจใช้ skill หรือเครื่องมือช่วย",
+    "Hint": "ขอให้ทดสอบความสามารถ โดยอาจใช้ทักษะหรือเครื่องมือช่วย",
     "ThisTool": "เครื่องมือนี้",
     "Title": "เช็ก"
   },
@@ -1830,13 +1830,13 @@
     },
     "FIELDS": {
       "hd": {
-        "label": "ลูกเต๋า HP",
+        "label": "ลูกเต๋าพลังชีวิต",
         "additional": {
-          "label": "Hit Dice เพิ่มเติม",
-          "hint": "สูตร Hit Dice ที่คลาสนี้มีเพิ่มจากจำนวนปกติ"
+          "label": "ลูกเต๋าพลังชีวิตเพิ่มเติม",
+          "hint": "สูตรลูกเต๋าพลังชีวิตที่คลาสนี้มีเพิ่มจากจำนวนปกติ"
         },
         "spent": {
-          "label": "Hit Dice ที่ใช้ไป"
+          "label": "ลูกเต๋าพลังชีวิตที่ใช้ไป"
         }
       },
       "levels": {
@@ -1880,9 +1880,9 @@
     }
   },
   "DND5E.CompendiumBrowser": {
-    "Title": "ตัวค้น Compendium",
+    "Title": "ตัวค้นคลังข้อมูล",
     "Action": {
-      "Open": "เปิดตัวค้น Compendium"
+      "Open": "เปิดตัวค้นคลังข้อมูล"
     },
     "Column": {
       "Icon": "ไอคอน",
@@ -1893,7 +1893,7 @@
     "Filters": {
       "Label": "ตัวกรอง",
       "Grouped": "{type} (กลุ่ม {group})",
-      "HasDarkvision": "มี Darkvision",
+      "HasDarkvision": "มองในที่มืดได้",
       "HasSpellcasting": "ร่ายเวทได้",
       "SearchResults": "ผลการค้นหา"
     },
@@ -1918,10 +1918,10 @@
       }
     },
     "Sources": {
-      "Name": "แหล่งข้อมูลของ Compendium Browser",
+      "Name": "แหล่งข้อมูลของตัวค้นคลังข้อมูล",
       "Label": "ตั้งค่าแหล่งข้อมูล",
       "FilterPackages": "กรองแพ็กเกจ",
-      "Hint": "เลือกว่า compendium pack ใดจะแสดงเนื้อหาใน compendium browser"
+      "Hint": "เลือกว่าชุดคลังข้อมูลใดจะแสดงเนื้อหาในตัวค้นคลังข้อมูล"
     },
     "Tabs": {
       "Feat.other": "ฟีต",
@@ -1956,7 +1956,7 @@
   "DND5E.ContextMenuActionCharge": "เติมชาร์จ",
   "DND5E.ContextMenuActionUnprepare": "เลิกเตรียม",
   "DND5E.ContextMenuActionAttune": "ผูกพัน",
-  "DND5E.ContextMenuActionUnattune": "เลิก Attune",
+  "DND5E.ContextMenuActionUnattune": "เลิกผูกจิต",
   "DND5E.ContextMenuActionEnable": "เปิดใช้",
   "DND5E.ContextMenuActionDisable": "ปิดใช้",
   "DND5E.ContextMenuActionView": "ดู",
@@ -1982,76 +1982,76 @@
     "Abbreviation": "C",
     "Action": {
       "Break": {
-        "Full": "หยุด Concentration",
+        "Full": "หยุดสมาธิ",
         "Short": "หยุด"
       },
-      "End": "จบ Concentration"
+      "End": "จบสมาธิ"
     },
-    "Description": "คุณกำลังรักษา Concentration กับผลของ {type} '{name}'",
+    "Description": "คุณกำลังรักษาสมาธิกับผลของ{type} '{name}'",
     "Duration": {
-      "Scalar": "Concentration นานสุด {duration}",
+      "Scalar": "สมาธิ นานสุด {duration}",
       "Special": "ใช้สมาธิ {durationLc}"
     },
-    "EndChoice": "คุณกำลัง Concentration กับผลจากมากกว่า 1 แหล่ง เลือกผลที่จะจบ",
+    "EndChoice": "คุณกำลังรักษาสมาธิกับผลจากมากกว่า 1 แหล่ง เลือกผลที่จะจบ",
     "FIELDS": {
       "attributes": {
         "concentration": {
           "label": "สมาธิ",
           "limit": {
-            "label": "จำนวน Concentration สูงสุด"
+            "label": "จำนวนสมาธิสูงสุด"
           },
           "roll": {
             "ability": {
-              "label": "ความสามารถที่ใช้ทอย Concentration"
+              "label": "ค่าความสามารถที่ใช้ทอยสมาธิ"
             },
             "bonus": {
-              "label": "โบนัส Concentration"
+              "label": "โบนัสสมาธิ"
             },
             "max": {
-              "label": "ค่าทอย Concentration สูงสุด"
+              "label": "ค่าทอยสมาธิสูงสุด"
             },
             "min": {
-              "label": "ค่าทอย Concentration ต่ำสุด"
+              "label": "ค่าทอยสมาธิต่ำสุด"
             },
             "mode": {
-              "label": "โหมด Advantage ของ Concentration"
+              "label": "โหมดได้เปรียบของสมาธิ"
             }
           }
         }
       }
     },
     "Limit": {
-      "Hard": "คุณรักษา Concentration กับผลเพิ่มอีกไม่ได้!",
-      "Optional": "คุณจบ Concentration กับผลที่รักษาอยู่ 1 อย่างเพื่อใช้ไอเทมนี้ได้",
-      "Reached": "คุณเริ่ม Concentration กับผลเพิ่มอีกไม่ได้",
-      "Zero": "คุณรักษา Concentration กับผลใดไม่ได้เลย!"
+      "Hard": "คุณรักษาสมาธิกับผลเพิ่มอีกไม่ได้!",
+      "Optional": "คุณจบสมาธิกับผลที่รักษาอยู่ 1 อย่างเพื่อใช้ไอเทมนี้ได้",
+      "Reached": "คุณเริ่มสมาธิกับผลเพิ่มอีกไม่ได้",
+      "Zero": "คุณรักษาสมาธิกับผลใดไม่ได้เลย!"
     },
-    "Lost": "เสีย Concentration",
-    "NoSource": "Concentration ที่ไม่มีแหล่งที่มา",
+    "Lost": "เสียสมาธิ",
+    "NoSource": "สมาธิที่ไม่มีแหล่งที่มา",
     "Warning": {
-      "BreakWithoutGM": "การหยุด Concentration กับผลที่ติดอยู่บนสิ่งมีชีวิตอื่น ต้องมี GM ออนไลน์อยู่",
-      "MissingItem": "ไม่พบผลที่กำลัง Concentration และจะถูกแทนที่"
+      "BreakWithoutGM": "การหยุดสมาธิกับผลที่ติดอยู่บนสิ่งมีชีวิตอื่น ต้องมีผู้คุมเกมออนไลน์อยู่",
+      "MissingItem": "ไม่พบผลที่กำลังรักษาสมาธิและจะถูกแทนที่"
     }
   },
   "DND5E.ConsumeTitle": "การใช้ทรัพยากร",
   "DND5E.ConsumeAmount": "จำนวนที่ใช้",
   "DND5E.ConsumeHint": {
     "Attribute": "ค่าที่จะใช้ (เช่น currency.gp)",
-    "Item": "UUID ของเป้าใน compendium"
+    "Item": "รหัส UUID ของเป้าในคลังข้อมูล"
   },
   "DND5E.ConsumeTarget": "เป้าที่ใช้",
   "DND5E.ConsumeType": "หมวดการใช้",
   "DND5E.ConsumeAmmunition": "กระสุน",
   "DND5E.ConsumeAttribute": "ค่าคุณสมบัติ",
-  "DND5E.ConsumeHitDice": "ลูกเต๋า HP",
+  "DND5E.ConsumeHitDice": "ลูกเต๋าพลังชีวิต",
   "DND5E.ConsumeHitDiceLargest": "ใหญ่สุดที่มี",
-  "DND5E.ConsumeHitDiceLargestLong": "Hit Dice ใหญ่สุดที่มี",
+  "DND5E.ConsumeHitDiceLargestLong": "ลูกเต๋าพลังชีวิตใหญ่สุดที่มี",
   "DND5E.ConsumeHitDiceSmallest": "เล็กสุดที่มี",
-  "DND5E.ConsumeHitDiceSmallestLong": "Hit Dice เล็กสุดที่มี",
+  "DND5E.ConsumeHitDiceSmallestLong": "ลูกเต๋าพลังชีวิตเล็กสุดที่มี",
   "DND5E.ConsumeMaterial": "วัตถุดิบ",
   "DND5E.ConsumeCharges": "จำนวนครั้งของไอเทม",
   "DND5E.ConsumeResource": "ใช้ทรัพยากร?",
-  "DND5E.ConsumeRecharge": "ใช้ Recharge?",
+  "DND5E.ConsumeRecharge": "ใช้การชาร์จใหม่?",
   "DND5E.ConsumeScaling": "การเพิ่มระดับตามทรัพยากร",
   "DND5E.ConsumeScalingLabel": "ใช้ทรัพยากร",
   "DND5E.ConsumeScalingTooltip": "ถ้าเลือก การใช้ทรัพยากรเพิ่มจะเพิ่มระดับที่ร่ายคาถา",
@@ -2137,10 +2137,10 @@
         "Injury": "บาดแผล"
       },
       "Potion": {
-        "Label": "ยา (Potion)"
+        "Label": "ยาวิเศษ"
       },
       "Rod": {
-        "Label": "คทา (Rod)"
+        "Label": "คทา"
       },
       "Scroll": {
         "Label": "ม้วนคัมภีร์"
@@ -2170,7 +2170,7 @@
           "label": "การเพิ่มระดับการใช้",
           "allowed": {
             "label": "อนุญาตเพิ่มระดับ",
-            "hint": "activity ที่ไม่ใช่คาถา ใช้ที่ระดับสูงขึ้นได้หรือไม่?"
+            "hint": "แอคทิวิตีที่ไม่ใช่คาถา ใช้ที่ระดับสูงขึ้นได้หรือไม่?"
           },
           "max": {
             "label": "ระดับเพิ่มสูงสุด",
@@ -2179,11 +2179,11 @@
         },
         "spellSlot": {
           "label": "ใช้ช่องคาถา",
-          "hint": "ใช้ activity นี้แล้วหักช่องคาถาสำหรับคาถานี้หรือไม่?"
+          "hint": "ใช้แอคทิวิตีนี้แล้วหักช่องคาถาสำหรับคาถานี้หรือไม่?"
         },
         "targets": {
           "label": "เป้าที่ใช้",
-          "hint": "สิ่งที่อาจถูกหักเมื่อใช้ activity นี้",
+          "hint": "สิ่งที่อาจถูกหักเมื่อใช้แอคทิวิตีนี้",
           "FIELDS": {
             "type": {
               "label": "ประเภทการใช้",
@@ -2241,16 +2241,16 @@
         "PromptHint": "ใช้ {cost} (มี {available})"
       },
       "ActivityUses": {
-        "Label": "จำนวนครั้งของ activity",
-        "PromptDecrease": "ใช้จำนวนครั้งของ activity?",
-        "PromptIncrease": "คืนจำนวนครั้งของ activity?",
-        "PromptHintDecrease": "ใช้ <strong>{cost}</strong> {use} ของ activity นี้ (เหลือ {available} {availableUse})",
-        "PromptHintIncrease": "คืน <strong>{cost}</strong> {use} ของ activity นี้",
-        "Warning": "จำนวนครั้งของ activity {activity} ของ {item}"
+        "Label": "จำนวนครั้งของแอคทิวิตี",
+        "PromptDecrease": "ใช้จำนวนครั้งของแอคทิวิตี?",
+        "PromptIncrease": "คืนจำนวนครั้งของแอคทิวิตี?",
+        "PromptHintDecrease": "ใช้ <strong>{cost}</strong> {use} ของแอคทิวิตีนี้ (เหลือ {available} {availableUse})",
+        "PromptHintIncrease": "คืน <strong>{cost}</strong> {use} ของแอคทิวิตีนี้",
+        "Warning": "จำนวนครั้งของแอคทิวิตี {activity} ของ {item}"
       },
       "Attribute": {
         "Label": "ค่าคุณสมบัติ",
-        "NonEmbeddedHint": "path ของค่าที่จะใช้ (เช่น attributes.exhaustion, spells.pact.value)",
+        "NonEmbeddedHint": "ตำแหน่งของค่าที่จะใช้ (เช่น attributes.exhaustion, spells.pact.value)",
         "PromptDecrease": "ใช้ค่าคุณสมบัติ?",
         "PromptIncrease": "คืนค่าคุณสมบัติ?",
         "PromptHintDecrease": "ลด <code>{attribute}</code> ลง <strong>{cost}</strong> (ตอนนี้ {current})",
@@ -2258,20 +2258,20 @@
         "Warning": "ค่า {attribute}"
       },
       "HitDice": {
-        "Label": "ลูกเต๋า HP",
-        "PromptDecrease": "ใช้ Hit Die?",
-        "PromptIncrease": "คืน Hit Die?",
+        "Label": "ลูกเต๋าพลังชีวิต",
+        "PromptDecrease": "ใช้ลูกเต๋าพลังชีวิต?",
+        "PromptIncrease": "คืนลูกเต๋าพลังชีวิต?",
         "PromptHintDecrease": "ใช้ <strong>{cost}</strong> {denomination} {die} (เหลือ {available})",
         "PromptHintIncrease": "คืน <strong>{cost}</strong> {denomination} {die}",
-        "Warning": "ลูกเต๋า HP {denomination}"
+        "Warning": "ลูกเต๋าพลังชีวิต {denomination}"
       },
       "HitDie": {
-        "one": "ลูกเต๋า HP",
-        "other": "ลูกเต๋า HP"
+        "one": "ลูกเต๋าพลังชีวิต",
+        "other": "ลูกเต๋าพลังชีวิต"
       },
       "ItemUses": {
         "Label": "จำนวนครั้งของไอเทม",
-        "NonEmbeddedHint": "identifier ของไอเทมหรือ UUID ของไอเทมใน compendium ที่จะลิงก์กับไอเทมที่ตรงกันบนชีตอัตโนมัติ",
+        "NonEmbeddedHint": "รหัสอ้างอิงของไอเทม หรือรหัส UUID ของไอเทมในคลังข้อมูล ที่จะลิงก์กับไอเทมที่ตรงกันบนชีตอัตโนมัติ",
         "PromptDecrease": "ใช้จำนวนครั้งของไอเทม?",
         "PromptIncrease": "คืนจำนวนครั้งของไอเทม?",
         "PromptHintDecrease": "ใช้ <strong>{cost}</strong> {use} ของ {item} (เหลือ {available} {availableUse})",
@@ -2280,7 +2280,7 @@
       },
       "Material": {
         "Label": "วัตถุดิบ",
-        "NonEmbeddedHint": "identifier ของไอเทมหรือ UUID ของไอเทมใน compendium ที่จะลิงก์กับไอเทมที่ตรงกันบนชีตอัตโนมัติ",
+        "NonEmbeddedHint": "รหัสอ้างอิงของไอเทม หรือรหัส UUID ของไอเทมในคลังข้อมูล ที่จะลิงก์กับไอเทมที่ตรงกันบนชีตอัตโนมัติ",
         "PromptDecrease": "ใช้วัตถุดิบ?",
         "PromptIncrease": "คืนวัตถุดิบ?",
         "PromptHintDecrease": "ลดจำนวน {item} ลง <strong>{cost}</strong> (เหลือ {quantity})",
@@ -2305,9 +2305,9 @@
       }
     },
     "Warning": {
-      "MissingAttribute": "ไม่พบค่า {attribute} ที่ตั้งให้ activity {activity} ของ {item} ใช้",
-      "MissingHitDice": "ตัวละครไม่มีคลาสที่ใช้ Hit Die {denomination}",
-      "MissingItem": "ไม่พบไอเทมที่ตั้งให้ activity {activity} ของ {item} ใช้",
+      "MissingAttribute": "ไม่พบค่า {attribute} ที่ตั้งให้แอคทิวิตี {activity} ของ {item} ใช้",
+      "MissingHitDice": "ตัวละครไม่มีคลาสที่ใช้ลูกเต๋าพลังชีวิต {denomination}",
+      "MissingItem": "ไม่พบไอเทมที่ตั้งให้แอคทิวิตี {activity} ของ {item} ใช้",
       "MissingSpellSlot": "ไม่มีช่อง{level}เหลือ",
       "None": "ไม่มี {type} ให้ใช้ ต้องใช้ {cost}",
       "NotEnough": "{type} ไม่พอ ต้องใช้ {cost} แต่มีแค่ {available}",
@@ -2322,7 +2322,7 @@
   "DND5E.CoverThreeQuarters": "สามในสี่",
   "DND5E.CoverTotal": "ทั้งตัว",
   "DND5E.Cost": "ราคา",
-  "DND5E.CostGP": "ราคา (GP)",
+  "DND5E.CostGP": "ราคา (เหรียญทอง)",
   "DND5E.CreatureAberration": "สิ่งวิปลาส",
   "DND5E.CreatureAberrationPl": "สิ่งวิปลาส",
   "DND5E.CreatureBeast": "สัตว์",
@@ -2351,7 +2351,7 @@
   "DND5E.CreaturePlantPl": "พืช",
   "DND5E.CreatureType": "ประเภทสิ่งมีชีวิต",
   "DND5E.CreatureTypeTitle": "ตั้งค่าประเภทสิ่งมีชีวิต",
-  "DND5E.CreatureSwarm": "ฝูง (Swarm)",
+  "DND5E.CreatureSwarm": "ฝูง",
   "DND5E.CreatureSwarmSize": "ขนาดฝูง",
   "DND5E.CreatureSwarmPhrase": "ฝูง {type} ขนาด {size}",
   "DND5E.CreatureTag": "{type} ขนาด {size}, {alignment}",
@@ -2364,13 +2364,13 @@
   "DND5E.Critical": "คริติคอล",
   "DND5E.CriticalHit": "คริติคอล",
   "DND5E.PowerfulCritical": "คริติคอลรุนแรง",
-  "DND5E.CRLabel": "CR {cr}",
+  "DND5E.CRLabel": "ค่าท้าทาย {cr}",
   "DND5E.Currency": "เงิน",
-  "DND5E.CurrencyAbbrCP": "cp",
-  "DND5E.CurrencyAbbrEP": "ep",
-  "DND5E.CurrencyAbbrGP": "gp",
-  "DND5E.CurrencyAbbrPP": "pp",
-  "DND5E.CurrencyAbbrSP": "sp",
+  "DND5E.CurrencyAbbrCP": "ทองแดง",
+  "DND5E.CurrencyAbbrEP": "อิเล็กตรัม",
+  "DND5E.CurrencyAbbrGP": "ทอง",
+  "DND5E.CurrencyAbbrPP": "แพลทินัม",
+  "DND5E.CurrencyAbbrSP": "เงิน",
   "DND5E.CurrencyCP": "ทองแดง",
   "DND5E.CurrencyEP": "อิเล็กตรัม",
   "DND5E.CurrencyGP": "ทอง",
@@ -2478,7 +2478,7 @@
     "PhysicalBypass": {
       "Description": "{damageTypes} จากการโจมตีที่ไม่ใช่ {bypassTypes}",
       "DescriptionShort": "ทะลุได้ด้วยแหล่ง {type}",
-      "Hint": "คุณสมบัติอาวุธเหล่านี้จะทะลุ resistance ต่อความเสียหายกายภาพ",
+      "Hint": "คุณสมบัติอาวุธเหล่านี้จะทะลุการต้านทานความเสียหายกายภาพ",
       "Label": "การทะลุความเสียหายกายภาพ"
     },
     "Resistance": {
@@ -2487,10 +2487,10 @@
     },
     "Scaling": {
       "Half": "ทุก 2 เลเวล",
-      "HalfCantrip": "เพิ่มแบบ cantrip ครึ่งหนึ่ง",
+      "HalfCantrip": "เพิ่มแบบคาถาระดับ 0 ครึ่งหนึ่ง",
       "None": "ไม่เพิ่มระดับ",
       "Whole": "ทุกเลเวล",
-      "WholeCantrip": "เพิ่มแบบ cantrip"
+      "WholeCantrip": "เพิ่มแบบคาถาระดับ 0"
     },
     "Title": "ความเสียหาย",
     "Type": {
@@ -2514,12 +2514,12 @@
     "Back": "กลับไปหน้าก่อน",
     "Change": {
       "Modification": "ปรับความเสียหาย {type}",
-      "Immunity": "Immunity ต่อ {type}",
-      "Resistance": "Resistance ต่อ {type}",
+      "Immunity": "ภูมิคุ้มกัน{type}",
+      "Resistance": "ต้านทาน{type}",
       "Threshold": "เกณฑ์ความเสียหาย",
-      "Vulnerability": "Vulnerability ต่อ {type}"
+      "Vulnerability": "แพ้ทาง{type}"
     },
-    "Downgrading": "ลด {source} เหลือ Resistance",
+    "Downgrading": "ลด{source}เหลือต้านทาน",
     "Ignoring": "ไม่สนใจ {source}",
     "Multiplier": "ตัวคูณความเสียหาย",
     "Section": {
@@ -2561,7 +2561,7 @@
   "DND5E.DeathSaveFailures": "ล้มเหลว",
   "DND5E.DeathSaveRoll": "ทอยเซฟความตาย",
   "DND5E.DeathSavingThrow": "ทอยเซฟความตาย",
-  "DND5E.DeathSaveUnnecessary": "ไม่ต้องทอยเซฟความตาย เพราะ HP ยังมากกว่า 0 หรือสำเร็จหรือล้มเหลวครบ 3 ครั้งแล้ว",
+  "DND5E.DeathSaveUnnecessary": "ไม่ต้องทอยเซฟความตาย เพราะพลังชีวิตยังมากกว่า 0 หรือสำเร็จหรือล้มเหลวครบ 3 ครั้งแล้ว",
   "DND5E.DEATH": {
     "FIELDS": {
       "attributes": {
@@ -2577,7 +2577,7 @@
               "label": "ค่าทอยเซฟความตายต่ำสุด"
             },
             "mode": {
-              "label": "โหมด Advantage ของเซฟความตาย"
+              "label": "โหมดได้เปรียบของเซฟความตาย"
             }
           }
         }
@@ -2585,8 +2585,8 @@
     },
     "Outcome": {
       "death": "{name} ตายแล้ว เพราะเซฟความตายล้มเหลว 3 ครั้ง!",
-      "revive": "{name} ทอยเซฟความตายได้คริติคอล และฟื้น 1 HP!",
-      "stable": "{name} รอดแล้ว เซฟความตายสำเร็จ 3 ครั้ง ตอนนี้อาการคงที่ (stable)!"
+      "revive": "{name} ทอยเซฟความตายได้คริติคอล และฟื้นพลังชีวิต 1 แต้ม!",
+      "stable": "{name} รอดแล้ว เซฟความตายสำเร็จ 3 ครั้ง ตอนนี้อาการทรงตัว!"
     }
   },
   "DND5E.Default": "ค่าเริ่มต้น",
@@ -2608,13 +2608,13 @@
   "DND5E.DisplayCard": "แสดงในแชต",
   "DND5E.DistAny": "ใดก็ได้",
   "DND5E.DistFt": "ฟุต",
-  "DND5E.DistFtAbbr": "ft",
+  "DND5E.DistFtAbbr": "ฟุต",
   "DND5E.DistKm": "กิโลเมตร",
-  "DND5E.DistKmAbbr": "km",
+  "DND5E.DistKmAbbr": "กม.",
   "DND5E.DistM": "เมตร",
   "DND5E.DistMAbbr": "m",
   "DND5E.DistMi": "ไมล์",
-  "DND5E.DistMiAbbr": "mi",
+  "DND5E.DistMiAbbr": "ไมล์",
   "DND5E.DistSelf": "ตัวเอง",
   "DND5E.DistTouch": "สัมผัส",
   "DND5E.DocumentUseWarn": "คุณไม่มีสิทธิ์ใช้ไอเทมกับเอกสารนี้",
@@ -2625,7 +2625,7 @@
         "label": "ระยะเวลา",
         "concentration": {
           "label": "สมาธิ",
-          "hint": "สิ่งมีชีวิตต้องรักษา Concentration ระหว่างที่ทำงาน"
+          "hint": "สิ่งมีชีวิตต้องรักษาสมาธิระหว่างที่ผลยังอยู่"
         },
         "expiry": {
           "label": "เหตุการณ์หมดอายุ",
@@ -2633,7 +2633,7 @@
         },
         "override": {
           "label": "แทนที่ระยะเวลา",
-          "hint": "ใช้ระยะเวลานี้แทนของไอเทมเมื่อใช้ activity นี้"
+          "hint": "ใช้ระยะเวลานี้แทนของไอเทมเมื่อใช้แอคทิวิตีนี้"
         },
         "special": {
           "label": "ระยะเวลาพิเศษ",
@@ -2687,7 +2687,7 @@
         "Ownership": "ใช้เอฟเฟกต์กับโทเคนที่คุณไม่ได้เป็นเจ้าของไม่ได้"
       }
     },
-    "AttributeKeyTooltip": "ดูรายการ key ที่ใช้บ่อยและค่าที่รับได้ที่ <a href=\"{url}\">wiki</a>",
+    "AttributeKeyTooltip": "ดูรายการคีย์ที่ใช้บ่อยและค่าที่รับได้ที่ <a href=\"{url}\">วิกิ</a>",
     "BASE": {
       "FIELDS": {
         "changes": {
@@ -2708,7 +2708,7 @@
             },
             "replacement": {
               "label": "การแทนค่า",
-              "hint": "ตั้งว่าจะแทนค่า roll data ใน Value ก่อนใช้หรือไม่ และใช้ข้อมูลของใคร"
+              "hint": "ตั้งว่าจะแทนข้อมูลการทอยในช่องค่าก่อนใช้หรือไม่ และใช้ข้อมูลของใคร"
             },
             "type": {
               "label": "ประเภท"
@@ -2754,22 +2754,22 @@
       "Title": "{effect} การเปลี่ยนแปลง #{number}",
       "Type": {
         "Advantage": {
-          "Label": "โหมด Advantage"
+          "Label": "โหมดได้เปรียบ"
         },
         "Bonus": {
           "Label": "โบนัส"
         },
         "DowngradeImmunityResistance": {
-          "Label": "ลดระดับ Immunity และ Resistance"
+          "Label": "ลดระดับภูมิคุ้มกันและต้านทาน"
         },
         "IgnoreImmunity": {
-          "Label": "ไม่สนใจ Immunity"
+          "Label": "ไม่สนภูมิคุ้มกัน"
         },
         "IgnoreResistance": {
-          "Label": "ไม่สนใจ Resistance"
+          "Label": "ไม่สนการต้านทาน"
         },
         "IgnoreVulnerability": {
-          "Label": "ไม่สนใจ Vulnerability"
+          "Label": "ไม่สนการแพ้ทาง"
         },
         "Maximum": {
           "Label": "ค่าทอยสูงสุด"
@@ -2780,10 +2780,10 @@
       }
     },
     "DisabledTooltip": {
-      "Disabled": "เอฟเฟกต์นี้ถูกเลือกใช้ใน activity ของไอเทมอย่างน้อย 1 อัน จึงพักไว้ไม่ได้",
-      "Transfer": "เอฟเฟกต์นี้ถูกเลือกใช้ใน activity ของไอเทมอย่างน้อย 1 อัน จึงใช้กับตัวละครเจ้าของไอเทมแบบถาวรไม่ได้"
+      "Disabled": "เอฟเฟกต์นี้ถูกเลือกใช้ในแอคทิวิตีของไอเทมอย่างน้อย 1 อัน จึงพักไว้ไม่ได้",
+      "Transfer": "เอฟเฟกต์นี้ถูกเลือกใช้ในแอคทิวิตีของไอเทมอย่างน้อย 1 อัน จึงใช้กับตัวละครเจ้าของไอเทมแบบถาวรไม่ได้"
     },
-    "DropHint": "ลาก Active Effect มาวางที่นี่",
+    "DropHint": "ลากเอฟเฟกต์มาวางที่นี่",
     "Empty": "ยังไม่มีเอฟเฟกต์ กดปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้าง หรือเลือกเอฟเฟกต์ที่มีอยู่จากรายการ",
     "Expired": "หมดอายุ",
     "Expiry": {
@@ -2809,7 +2809,7 @@
     "FIELDS": {
       "statuses": {
         "label": "สภาวะ",
-        "hint": "ระหว่างที่ติด Active Effect นี้ เป้าจะนับว่าติดสภาวะเหล่านี้เพิ่มด้วย"
+        "hint": "ระหว่างที่ติดเอฟเฟกต์นี้ เป้าจะนับว่าติดสภาวะเหล่านี้เพิ่มด้วย"
       }
     },
     "Label": "เอฟเฟกต์ที่มี",
@@ -2820,12 +2820,12 @@
       "Target": "เป้า"
     },
     "RIDER": {
-      "Activity": "activity ที่แนบกับ Enchantment",
-      "Effect": "เอฟเฟกต์ที่แนบกับ Enchantment",
+      "Activity": "แอคทิวิตีที่แนบกับมนตร์เสริม",
+      "Effect": "เอฟเฟกต์ที่แนบกับมนตร์เสริม",
       "FIELDS": {
         "rider": {
           "statuses": {
-            "hint": "เมื่อใช้ Active Effect นี้ สภาวะเหล่านี้จะถูกใส่แยกต่างหาก",
+            "hint": "เมื่อใช้เอฟเฟกต์นี้ สภาวะเหล่านี้จะถูกใส่แยกต่างหาก",
             "label": "สภาวะแยก"
           }
         }
@@ -2844,11 +2844,11 @@
       "Unavailable": "ใช้ไม่ได้"
     },
     "Suppressed": {
-      "Hint": "ต้องสวมใส่หรือ attune ไอเทมต้นทางก่อนจึงจะทำงาน"
+      "Hint": "ต้องสวมใส่หรือผูกจิตกับไอเทมต้นทางก่อนจึงจะทำงาน"
     },
     "Tab": "เอฟเฟกต์",
     "Warning": {
-      "DependentsWithoutGM": "การลบ {name} จะลบไอเทม activity หรือเอฟเฟกต์ที่เกี่ยวข้องด้วย และต้องมี GM ออนไลน์อยู่",
+      "DependentsWithoutGM": "การลบ {name} จะลบไอเทม แอคทิวิตี หรือเอฟเฟกต์ที่เกี่ยวข้องด้วย และต้องมีผู้คุมเกมออนไลน์อยู่",
       "RollCondition": "เงื่อนไขเอฟเฟกต์อ้างถึงค่า 'roll.' ไม่ได้ ให้ย้ายเงื่อนไขนี้ไปไว้ในแต่ละการเปลี่ยนแปลงของเอฟเฟกต์",
       "StatusCondition": "เอฟเฟกต์ที่ให้สภาวะ ตั้งเงื่อนไขตามสภาวะไม่ได้ ให้ย้ายเงื่อนไขนี้ไปไว้ในแต่ละการเปลี่ยนแปลงของเอฟเฟกต์"
     }
@@ -2858,7 +2858,7 @@
       "effects.element": {
         "level": {
           "label": "จำกัดเลเวล",
-          "hint": "ช่วงเลเวลที่ต้องมีเพื่อใช้ enchantment นี้",
+          "hint": "ช่วงเลเวลที่ต้องมีเพื่อใช้มนตร์เสริมนี้",
           "max": {
             "label": "เลเวลสูงสุด"
           },
@@ -2869,108 +2869,108 @@
         "riders": {
           "label": "ที่แนบมา",
           "activity": {
-            "label": "activity เพิ่มเติม",
-            "hint": "activity เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่ enchantment นี้ และถูกลบเมื่อเอา enchantment ออก"
+            "label": "แอคทิวิตีเพิ่มเติม",
+            "hint": "แอคทิวิตีเหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่มนตร์เสริมนี้ และถูกลบเมื่อเอามนตร์เสริมออก"
           },
           "effect": {
             "label": "เอฟเฟกต์เพิ่มเติม",
-            "hint": "เอฟเฟกต์เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่ enchantment นี้ และถูกลบเมื่อเอา enchantment ออก"
+            "hint": "เอฟเฟกต์เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่มนตร์เสริมนี้ และถูกลบเมื่อเอามนตร์เสริมออก"
           },
           "item": {
             "label": "ไอเทมเพิ่มเติม",
-            "hint": "ไอเทมเหล่านี้จะถูกเพิ่มให้สิ่งมีชีวิตเมื่อไอเทมชิ้นหนึ่งของมันถูก enchant และจะถูกลบถ้าเอา enchantment ออก"
+            "hint": "ไอเทมเหล่านี้จะถูกเพิ่มให้สิ่งมีชีวิตเมื่อไอเทมชิ้นหนึ่งของมันถูกเสกมนตร์ และจะถูกลบถ้าเอามนตร์เสริมออก"
           }
         }
       },
       "enchant": {
-        "label": "ตั้งค่า Enchantment",
+        "label": "ตั้งค่ามนตร์เสริม",
         "identifier": {
-          "label": "Identifier ของคลาส",
-          "hint": "identifier ที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดในการจำกัดเลเวลของ enchantment"
+          "label": "รหัสอ้างอิงคลาส",
+          "hint": "รหัสอ้างอิงที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดในการจำกัดเลเวลของมนตร์เสริม"
         },
         "self": {
-          "label": "Enchant ตัวเองอัตโนมัติ",
-          "hint": "ใส่ enchantment ที่เลือกให้ไอเทมที่มี activity นี้อัตโนมัติเมื่อใช้ และเอาออกเมื่อใช้ activity อีกครั้ง"
+          "label": "เสกมนตร์ใส่ตัวเองอัตโนมัติ",
+          "hint": "ใส่มนตร์เสริมที่เลือกให้ไอเทมที่มีแอคทิวิตีนี้อัตโนมัติเมื่อใช้ และเอาออกเมื่อใช้แอคทิวิตีอีกครั้ง"
         }
       },
       "restrictions": {
         "label": "ข้อจำกัด",
-        "hint": "ข้อจำกัดของประเภทไอเทมที่ใส่ enchantment นี้ได้",
+        "hint": "ข้อจำกัดของประเภทไอเทมที่ใส่มนตร์เสริมนี้ได้",
         "allowMagical": {
           "label": "อนุญาตไอเทมเวทมนตร์",
-          "hint": "อนุญาตให้ enchant ไอเทมที่เป็นเวทมนตร์อยู่แล้ว"
+          "hint": "อนุญาตให้เสกมนตร์ใส่ไอเทมที่เป็นเวทมนตร์อยู่แล้ว"
         },
         "categories": {
           "label": "หมวดที่ใช้ได้",
-          "hint": "หมวดไอเทมที่ใส่ enchantment นี้ได้"
+          "hint": "หมวดไอเทมที่ใส่มนตร์เสริมนี้ได้"
         },
         "properties": {
           "label": "คุณสมบัติที่ใช้ได้",
-          "hint": "คุณสมบัติไอเทมที่ต้องมีจึงจะใส่ enchantment นี้ได้"
+          "hint": "คุณสมบัติไอเทมที่ต้องมีจึงจะใส่มนตร์เสริมนี้ได้"
         },
         "type": {
           "label": "ประเภทไอเทม",
-          "hint": "ประเภทไอเทมที่ใส่ enchantment นี้ได้",
-          "Any": "ทุกประเภทที่ enchant ได้"
+          "hint": "ประเภทไอเทมที่ใส่มนตร์เสริมนี้ได้",
+          "Any": "ทุกประเภทที่เสกมนตร์ได้"
         }
       }
     },
-    "DropArea": "วางไอเทมที่นี่เพื่อ enchant…",
-    "Enchanted": "enchant แล้ว {current} &sol; {max}",
+    "DropArea": "วางไอเทมที่นี่เพื่อเสกมนตร์…",
+    "Enchanted": "เสกมนตร์แล้ว {current} &sol; {max}",
     "Enchantment": {
       "Action": {
-        "Create": "สร้าง Enchantment",
-        "Delete": "ลบ Enchantment",
-        "Dissociate": "แยก Enchantment ออก"
+        "Create": "สร้างมนตร์เสริม",
+        "Delete": "ลบมนตร์เสริม",
+        "Dissociate": "แยกมนตร์เสริมออก"
       },
       "Active": "{name} (ทำงาน)",
-      "Empty": "ยังไม่มี enchantment กดปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้าง หรือเลือก enchantment ที่มีอยู่จากรายการ"
+      "Empty": "ยังไม่มีมนตร์เสริม กดปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้าง หรือเลือกมนตร์เสริมที่มีอยู่จากรายการ"
     },
-    "Hint": "ใส่ enchantment ให้ไอเทมเพื่อเปลี่ยนค่าหรือการทำงานของมัน",
+    "Hint": "ใส่มนตร์เสริมให้ไอเทมเพื่อเปลี่ยนค่าหรือการทำงานของมัน",
     "SECTIONS": {
-      "Enchanting": "การ Enchant",
+      "Enchanting": "การเสกมนตร์",
       "Enchantments": "การเสริมเวท",
       "Restrictions": "ข้อจำกัด"
     },
     "Title": "เสริมเวท",
     "Warning": {
-      "ConcentrationEnded": "ใส่ enchantment นี้ไม่ได้ เพราะ Concentration จบแล้ว",
-      "MissingProperty": "ไอเทมต้องมีคุณสมบัติอย่างใดอย่างหนึ่งนี้จึงจะ enchant ได้: {validProperties}",
-      "NoMagicalItems": "ไอเทมที่เป็นเวทมนตร์อยู่แล้ว enchant ไม่ได้",
-      "NoTargetActor": "การ enchant จาก compendium ต้องมีตัวละครที่ผูกไว้หรือเลือกโทเคนไว้",
-      "NoSubtype": "enchantment นี้ใช้ได้เฉพาะไอเทม {allowedType} แต่ไอเทมนี้ไม่มีประเภทย่อย",
-      "WrongType": "enchantment นี้ใช้กับไอเทม {incorrectType} ไม่ได้ ใช้ได้เฉพาะไอเทม {allowedType}"
+      "ConcentrationEnded": "ใส่มนตร์เสริมนี้ไม่ได้ เพราะสมาธิจบแล้ว",
+      "MissingProperty": "ไอเทมต้องมีคุณสมบัติอย่างใดอย่างหนึ่งนี้จึงจะเสกมนตร์ได้: {validProperties}",
+      "NoMagicalItems": "ไอเทมที่เป็นเวทมนตร์อยู่แล้วเสกมนตร์ใส่ไม่ได้",
+      "NoTargetActor": "การเสกมนตร์จากคลังข้อมูลต้องมีตัวละครที่ผูกไว้หรือเลือกโทเคนไว้",
+      "NoSubtype": "มนตร์เสริมนี้ใช้ได้เฉพาะไอเทม{allowedType} แต่ไอเทมนี้ไม่มีประเภทย่อย",
+      "WrongType": "มนตร์เสริมนี้ใช้กับไอเทม{incorrectType}ไม่ได้ ใช้ได้เฉพาะไอเทม{allowedType}"
     }
   },
   "DND5E.ENCHANTMENT": {
     "Action": {
-      "Apply": "ใส่ Enchantment",
-      "Disable": "ปิด Enchantment",
-      "Edit": "แก้ไข Enchantment",
-      "Enable": "เปิด Enchantment",
-      "Remove": "เอา Enchantment ออก"
+      "Apply": "ใส่มนตร์เสริม",
+      "Disable": "ปิดมนตร์เสริม",
+      "Edit": "แก้ไขมนตร์เสริม",
+      "Enable": "เปิดมนตร์เสริม",
+      "Remove": "เอามนตร์เสริมออก"
     },
     "Category": {
-      "Active": "Enchantment ที่ทำงาน",
+      "Active": "มนตร์เสริมที่ทำงาน",
       "General": "การเสริมเวท",
-      "Inactive": "Enchantment ที่ไม่ทำงาน"
+      "Inactive": "มนตร์เสริมที่ไม่ทำงาน"
     },
     "FIELDS": {
       "magical": {
-        "hint": "enchantment นี้เป็นเวทมนตร์ และควรถูกปิดเมื่อใช้เวทมนตร์ไม่ได้",
+        "hint": "มนตร์เสริมนี้เป็นเวทมนตร์ และควรถูกปิดเมื่อใช้เวทมนตร์ไม่ได้",
         "label": "เวทมนตร์"
       },
       "rider": {
         "activities": {
-          "hint": "activity เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่ enchantment นี้ และถูกลบเมื่อเอา enchantment ออก",
-          "label": "activity เพิ่มเติม"
+          "hint": "แอคทิวิตีเหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่มนตร์เสริมนี้ และถูกลบเมื่อเอามนตร์เสริมออก",
+          "label": "แอคทิวิตีเพิ่มเติม"
         },
         "effects": {
-          "hint": "เอฟเฟกต์เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่ enchantment นี้ และถูกลบเมื่อเอา enchantment ออก",
+          "hint": "เอฟเฟกต์เหล่านี้จะถูกเพิ่มให้ไอเทมเมื่อใส่มนตร์เสริมนี้ และถูกลบเมื่อเอามนตร์เสริมออก",
           "label": "เอฟเฟกต์เพิ่มเติม"
         },
         "items": {
-          "hint": "ไอเทมเหล่านี้จะถูกเพิ่มให้สิ่งมีชีวิตเมื่อไอเทมชิ้นหนึ่งของมันถูก enchant และจะถูกลบถ้าเอา enchantment ออก",
+          "hint": "ไอเทมเหล่านี้จะถูกเพิ่มให้สิ่งมีชีวิตเมื่อไอเทมชิ้นหนึ่งของมันถูกเสกมนตร์ และจะถูกลบถ้าเอามนตร์เสริมออก",
           "label": "ไอเทมเพิ่มเติม"
         },
         "label": "ที่แนบมา"
@@ -2987,22 +2987,22 @@
       "ShortRest": "พักสั้น"
     },
     "Rider": {
-      "Activity": "activity ที่แนบกับ Enchantment"
+      "Activity": "แอคทิวิตีที่แนบกับมนตร์เสริม"
     },
     "Transfer": {
-      "DisabledTooltip": "Enchantment นี้ถูกเลือกใช้ใน activity Enchant ของไอเทมอย่างน้อย 1 อัน จึงใส่ให้ไอเทมโดยตรงไม่ได้",
-      "Hint": "ถ้าเลือก Enchantment นี้จะใส่ให้ไอเทมแม่โดยตรง",
-      "Label": "ใส่ Enchantment ให้ไอเทม"
+      "DisabledTooltip": "มนตร์เสริมนี้ถูกเลือกใช้ในแอคทิวิตีเสกมนตร์ของไอเทมอย่างน้อย 1 อัน จึงใส่ให้ไอเทมโดยตรงไม่ได้",
+      "Hint": "ถ้าเลือก มนตร์เสริมนี้จะใส่ให้ไอเทมแม่โดยตรง",
+      "Label": "ใส่มนตร์เสริมให้ไอเทม"
     },
     "Warning": {
-      "NotOnActor": "ใส่ Enchantment ได้เฉพาะไอเทม ใส่ให้ตัวละครโดยตรงไม่ได้",
-      "Override": "ค่านี้ถูก Enchantment ปรับอยู่ จึงแก้ไม่ได้ ปิด enchantment ในแท็บเอฟเฟกต์ก่อนจึงจะแก้ได้"
+      "NotOnActor": "ใส่มนตร์เสริมได้เฉพาะไอเทม ใส่ให้ตัวละครโดยตรงไม่ได้",
+      "Override": "ค่านี้ถูกมนตร์เสริมปรับอยู่ จึงแก้ไม่ได้ ปิดมนตร์เสริมในแท็บเอฟเฟกต์ก่อนจึงจะแก้ได้"
     }
   },
   "DND5E.ENCOUNTER": {
     "Action": {
       "AddCreature": "เพิ่มสิ่งมีชีวิต",
-      "Award": "แจก XP และเงิน"
+      "Award": "แจกแต้มประสบการณ์และเงิน"
     },
     "Difficulty": {
       "high": "ความยากสูง",
@@ -3022,10 +3022,10 @@
         "encumbrance": {
           "bonuses": {
             "encumbered": {
-              "label": "โบนัสเกณฑ์ Encumbered"
+              "label": "โบนัสเกณฑ์แบกหนัก"
             },
             "heavilyEncumbered": {
-              "label": "โบนัสเกณฑ์ Heavily Encumbered"
+              "label": "โบนัสเกณฑ์แบกหนักมาก"
             },
             "maximum": {
               "label": "โบนัสน้ำหนักบรรทุกสูงสุด"
@@ -3036,10 +3036,10 @@
           },
           "multipliers": {
             "encumbered": {
-              "label": "ตัวคูณเกณฑ์ Encumbered"
+              "label": "ตัวคูณเกณฑ์แบกหนัก"
             },
             "heavilyEncumbered": {
-              "label": "ตัวคูณเกณฑ์ Heavily Encumbered"
+              "label": "ตัวคูณเกณฑ์แบกหนักมาก"
             },
             "maximum": {
               "label": "ตัวคูณน้ำหนักบรรทุกสูงสุด"
@@ -3062,7 +3062,7 @@
         "Label": "แหวน"
       },
       "Rod": {
-        "Label": "คทา (Rod)"
+        "Label": "คทา"
       },
       "Trinket": {
         "Label": "ของจุกจิก"
@@ -3087,23 +3087,23 @@
   "DND5E.EquipmentShieldProficiency": "โล่",
   "DND5E.Equipped": "สวมใส่",
   "DND5E.Exhaustion": "เหนื่อยล้า",
-  "DND5E.ExhaustionLevel": "Exhaustion ระดับ {n}",
+  "DND5E.ExhaustionLevel": "ความอ่อนล้าระดับ {n}",
   "DND5E.ExperiencePoints": {
-    "Abbreviation": "XP",
+    "Abbreviation": "แต้มประสบการณ์",
     "Boons": {
       "one": "พร {number} อย่าง",
       "other": "พร {number} อย่าง"
     },
-    "Current": "XP ปัจจุบัน",
+    "Current": "แต้มประสบการณ์ปัจจุบัน",
     "Format": "{value} แต้มประสบการณ์",
     "Label": "ค่าประสบการณ์",
-    "Pool": "XP รวม",
+    "Pool": "แต้มประสบการณ์รวม",
     "Progress": "ความคืบหน้าสู่เลเวลถัดไป",
     "StatBlock": {
       "Standard": "แต้มประสบการณ์ {value}",
-      "Lair": "XP {value} หรือ {lair} ในรัง"
+      "Lair": "แต้มประสบการณ์ {value} หรือ {lair} ในรัง"
     },
-    "Value": "ค่า XP"
+    "Value": "ค่าแต้มประสบการณ์"
   },
   "DND5E.Expertise": "เชี่ยวชาญ",
   "DND5E.Eyes": "ตา",
@@ -3223,7 +3223,7 @@
       }
     },
     "Goods": "สินค้า",
-    "NoDefenders": "Bastion ไม่มีผู้พิทักษ์",
+    "NoDefenders": "ป้อมปราการไม่มีผู้พิทักษ์",
     "Occupants": "ผู้อยู่อาศัย",
     "Order": {
       "Execute": "ทำตามคำสั่ง",
@@ -3378,7 +3378,7 @@
   "DND5E.FavoriteDrop": "ลากมาเป็นรายการโปรด",
   "DND5E.FavoriteRemove": "เอาออกจากรายการโปรด",
   "DND5E.Favorites": "รายการโปรด",
-  "DND5E.FeatureActionRecharge": "Recharge แอคชัน",
+  "DND5E.FeatureActionRecharge": "ชาร์จแอคชันใหม่",
   "DND5E.FEATURE": {
     "FIELDS": {
       "cover": {
@@ -3386,15 +3386,15 @@
         "hint": "ที่กำบังที่ความสามารถของยานพาหนะนี้ให้กับลูกเรือ"
       },
       "enchant": {
-        "label": "ตั้งค่า Enchantment",
+        "label": "ตั้งค่ามนตร์เสริม",
         "items": {
           "max": {
             "label": "จำนวนไอเทมสูงสุด",
-            "hint": "สูตรจำนวน enchantment ประเภทนี้สูงสุดที่ทำงานพร้อมกันได้"
+            "hint": "สูตรจำนวนมนตร์เสริมประเภทนี้สูงสุดที่ทำงานพร้อมกันได้"
           },
           "period": {
             "label": "รอบการเปลี่ยน",
-            "hint": "ย้าย enchantment ประเภทนี้ไปผูกกับไอเทมอื่นได้บ่อยแค่ไหน"
+            "hint": "ย้ายมนตร์เสริมประเภทนี้ไปผูกกับไอเทมอื่นได้บ่อยแค่ไหน"
           }
         }
       },
@@ -3422,9 +3422,9 @@
       "ElementalDiscipline": "วิชาธาตุ",
       "FightingStyle": "สไตล์การต่อสู้",
       "HuntersPrey": "เหยื่อของนักล่า",
-      "Ki": "ความสามารถ Ki",
+      "Ki": "ความสามารถปราณ",
       "Maneuver": "ท่าต่อสู้",
-      "Metamagic": "ตัวเลือก Metamagic",
+      "Metamagic": "ตัวเลือกดัดแปลงเวท",
       "Multiattack": "โจมตีหลายครั้ง",
       "PactBoon": "พรแห่งพันธสัญญา",
       "PsionicPower": "พลังจิต",
@@ -3435,15 +3435,15 @@
       "Label": "ฟีต",
       "EpicBoon": "ฟีต: พรระดับมหากาพย์",
       "FightingStyle": "ฟีต: สไตล์การต่อสู้",
-      "General": "Feat ทั่วไป",
-      "Origin": "Feat ต้นกำเนิด (Origin)"
+      "General": "พรสวรรค์ทั่วไป",
+      "Origin": "พรสวรรค์ต้นกำเนิด"
     },
     "Monster": "ความสามารถมอนสเตอร์",
     "PietyTrait": "นิสัยแห่งศรัทธา",
     "Species": {
       "Label": "ความสามารถของเผ่า",
       "LabelLegacy": "ความสามารถของเผ่า",
-      "Lineage": "สายเลือด (Lineage)"
+      "Lineage": "สายเลือด"
     },
     "SupernaturalGift": {
       "Label": "ของขวัญเหนือธรรมชาติ",
@@ -3474,13 +3474,13 @@
   "DND5E.FORWARD": {
     "FIELDS": {
       "activity": {
-        "label": "activity ที่จะเรียก"
+        "label": "แอคทิวิตีที่จะเรียก"
       }
     },
-    "Hint": "เรียก activity อื่นในไอเทมนี้ โดยใช้รายละเอียดการใช้และการเพิ่มระดับต่างออกไป",
+    "Hint": "เรียกแอคทิวิตีอื่นในไอเทมนี้ โดยใช้รายละเอียดการใช้และการเพิ่มระดับต่างออกไป",
     "Title": "ส่งต่อ",
     "Warning": {
-      "NoActivity": "ต้องตั้ง activity ที่ลิงก์ก่อนจึงจะใช้ activity ส่งต่อได้"
+      "NoActivity": "ต้องตั้งแอคทิวิตีที่ลิงก์ก่อนจึงจะใช้แอคทิวิตีส่งต่อได้"
     }
   },
   "DND5E.Faith": "ความศรัทธา",
@@ -3488,7 +3488,7 @@
   "DND5E.FeatureAdd": "สร้างความสามารถ",
   "DND5E.FeatureAttack": "โจมตีด้วยความสามารถ",
   "DND5E.FeaturePassive": "ความสามารถติดตัว",
-  "DND5E.FeatureRechargeOn": "Recharge เมื่อ",
+  "DND5E.FeatureRechargeOn": "ชาร์จใหม่เมื่อ",
   "DND5E.FeatureRechargeResult": "ผล 1d6",
   "DND5E.FeatureSearch": "ค้นหาความสามารถ",
   "DND5E.FeatureUsage": "การใช้ความสามารถ",
@@ -3497,7 +3497,7 @@
   "DND5E.FeaturesClass": "ความสามารถของ {class}",
   "DND5E.FeaturesOther": "ความสามารถอื่น",
   "DND5E.Feats": "ฟีต",
-  "DND5E.FeetAbbr": "ft.",
+  "DND5E.FeetAbbr": "ฟุต",
   "DND5E.Filter": "ตัวกรอง",
   "DND5E.FilterClear": "ล้างตัวกรอง",
   "DND5E.FilterGroupCategory": "จัดกลุ่มตามหมวด",
@@ -3521,14 +3521,14 @@
   "DND5E.FLAGS": {
     "EnhancedDualWielding": {
       "Name": "ถือสองอาวุธขั้นสูง",
-      "Hint": "โจมตีเพิ่มด้วย Bonus Action ได้ด้วยอาวุธประชิดใดก็ได้ที่ไม่มีคุณสมบัติ Two-Handed"
+      "Hint": "โจมตีเพิ่มด้วยแอคชันโบนัสได้ด้วยอาวุธประชิดใดก็ได้ที่ไม่มีคุณสมบัติสองมือ"
     },
     "IgnoreArmorSpeedReduction": {
       "Name": "ไม่ลดความเร็วจากเกราะ",
-      "Hint": "ไม่ลดความเร็วเมื่อสวมเกราะที่ Strength ไม่ถึงเกณฑ์"
+      "Hint": "ไม่ลดความเร็วเมื่อสวมเกราะที่พละกำลังไม่ถึงเกณฑ์"
     }
   },
-  "DND5E.FlagsInstructions": "ตั้งค่าความสามารถและลักษณะของตัวละครที่ปรับการทำงานของระบบ D&D Fifth Edition",
+  "DND5E.FlagsInstructions": "ตั้งค่าความสามารถและลักษณะของตัวละครที่ปรับการทำงานของระบบ D&D ฉบับที่ 5",
   "DND5E.FlagsSave": "อัปเดตลักษณะพิเศษ",
   "DND5E.FlagsTitle": "ตั้งค่าลักษณะพิเศษ",
   "DND5E.FlagsDiamondSoul": "วิญญาณเพชร",
@@ -3536,25 +3536,25 @@
   "DND5E.FlagsPowerfulBuild": "โครงร่างทรงพลัง",
   "DND5E.FlagsPowerfulBuildHint": "เพิ่มน้ำหนักบรรทุก",
   "DND5E.FlagsElvenAccuracy": "ความแม่นยำแบบเอลฟ์",
-  "DND5E.FlagsElvenAccuracyHint": "ทอย d20 เพิ่ม 1 ลูกเมื่อมี Advantage กับ Dex, Int, Wis หรือ Cha",
+  "DND5E.FlagsElvenAccuracyHint": "ทอย d20 เพิ่ม 1 ลูกเมื่อได้เปรียบกับความคล่องแคล่ว สติปัญญา ปัญญาญาณ หรือเสน่ห์",
   "DND5E.FlagsHalflingLucky": "โชคดีแบบฮาล์ฟลิง",
   "DND5E.FlagsHalflingLuckyHint": "ทอยใหม่เมื่อได้ 1 ในการทอย d20",
   "DND5E.FlagsHalflingNimbleness": "ความคล่องแคล่วแบบฮาล์ฟลิง",
   "DND5E.FlagsHalflingNimblenessHint": "เดินผ่านสิ่งมีชีวิตที่ตัวใหญ่กว่าได้ไม่ถูกขวาง",
   "DND5E.FlagsAlert": "ฟีต: ตื่นตัว",
-  "DND5E.FlagsAlertHint": "ชำนาญการทอย Initiative",
-  "DND5E.FlagsAlertHintLegacy": "+5 ให้ Initiative",
+  "DND5E.FlagsAlertHint": "ชำนาญการทอยลำดับการเล่น",
+  "DND5E.FlagsAlertHintLegacy": "+5 ให้ลำดับการเล่น",
   "DND5E.FlagsJOAT": "รู้ไปทุกเรื่อง",
   "DND5E.FlagsJOATHint": "ได้ครึ่งหนึ่งของโบนัสความชำนาญกับเช็กความสามารถที่ยังไม่ชำนาญ",
   "DND5E.FlagsObservant": "ฟีต: ช่างสังเกต",
-  "DND5E.FlagsObservantHint": "+5 ให้ Perception และ Investigation แบบ passive",
+  "DND5E.FlagsObservantHint": "+5 ให้ค่าการรับรู้และสืบสวนแบบไม่ต้องทอย",
   "DND5E.FlagsTavernBrawler": "ฟีต: นักต่อยในโรงเตี๊ยม",
   "DND5E.FlagsTavernBrawlerHint": "ชำนาญอาวุธด้นสด",
   "DND5E.FlagsReliableTalent": "พรสวรรค์ไว้ใจได้",
-  "DND5E.FlagsReliableTalentHint": "ความสามารถ Reliable Talent ของ Rogue",
+  "DND5E.FlagsReliableTalentHint": "ความสามารถฝีมือไว้ใจได้ของโจร",
   "DND5E.FlagsRemarkableAthlete": "นักกีฬาเหนือคน",
-  "DND5E.FlagsRemarkableAthleteHint": "Advantage กับการทอย Initiative และเช็ก Athletics",
-  "DND5E.FlagsRemarkableAthleteHintLegacy": "ได้ครึ่งหนึ่งของโบนัสความชำนาญ (ปัดขึ้น) กับเช็กความสามารถด้านร่างกายและ Initiative",
+  "DND5E.FlagsRemarkableAthleteHint": "ได้เปรียบกับการทอยลำดับการเล่นและการทดสอบกรีฑา",
+  "DND5E.FlagsRemarkableAthleteHintLegacy": "ได้ครึ่งหนึ่งของโบนัสความชำนาญ (ปัดขึ้น) กับการทดสอบความสามารถด้านร่างกายและลำดับการเล่น",
   "DND5E.FlagsWeaponCritThreshold": "เกณฑ์คริติคอลของอาวุธ",
   "DND5E.FlagsWeaponCritThresholdHint": "ขยายเกณฑ์คริติคอลสำหรับการโจมตีด้วยอาวุธ",
   "DND5E.FlagsSpellCritThreshold": "เกณฑ์คริติคอลของคาถา",
@@ -3578,7 +3578,7 @@
   "DND5E.GlobalBonus": "โบนัสรวม",
   "DND5E.GrantedAbilities": "ความสามารถที่ได้รับ",
   "DND5E.GroupInventory": "ไอเทม",
-  "DND5E.GroupHP": "HP รวม",
+  "DND5E.GroupHP": "พลังชีวิตรวม",
   "DND5E.GroupSummary": "กลุ่มของ {members}",
   "DND5E.GroupSummaryEmpty": "กลุ่มว่าง",
   "DND5E.GroupControls": "การควบคุม",
@@ -3605,7 +3605,7 @@
     "Challenge": "ความท้าทาย",
     "Distribute": {
       "noxp": "แจกเงินกองกลาง",
-      "xp": "แจก XP และเงินกองกลาง"
+      "xp": "แจกแต้มประสบการณ์และเงินกองกลาง"
     },
     "Member": {
       "one": "สมาชิก",
@@ -3717,98 +3717,98 @@
     "Hint": "ฟื้นฟูสิ่งมีชีวิต",
     "Title": "ฟื้นฟู",
     "Type": {
-      "Healing": "HP",
+      "Healing": "พลังชีวิต",
       "HealingShort": "ฟื้นฟู",
-      "Maximum": "HP สูงสุด",
-      "MaximumShort": "HP สูงสุด",
-      "Temporary": "HP ชั่วคราว",
-      "TemporaryShort": "HP ชั่วคราว"
+      "Maximum": "พลังชีวิตสูงสุด",
+      "MaximumShort": "พลังชีวิตสูงสุด",
+      "Temporary": "พลังชีวิตชั่วคราว",
+      "TemporaryShort": "พลังชีวิตชั่วคราว"
     }
   },
   "DND5E.Height": "ส่วนสูง",
   "DND5E.HITPOINTS": {
     "Bloodied": {
-      "label": "เกณฑ์ Bloodied"
+      "label": "เกณฑ์เลือดพร่อง"
     },
     "Counted": {
       "one": "{number} แต้มพลังชีวิต",
       "other": "{number} แต้มพลังชีวิต"
     },
     "DT": {
-      "abbr": "DT"
+      "abbr": "เกณฑ์ความเสียหาย"
     },
     "Other": {
       "label": "ตัวเลือกอื่น"
     }
   },
-  "DND5E.HitPoints": "HP",
+  "DND5E.HitPoints": "พลังชีวิต",
   "DND5E.HitPointsBonusLevel": "โบนัสต่อเลเวล",
   "DND5E.HitPointsBonusOverall": "โบนัสรวม",
-  "DND5E.HitPointsConfig": "ตั้งค่า HP",
-  "DND5E.HitPointsCurrent": "HP ปัจจุบัน",
-  "DND5E.HitPointsMax": "HP สูงสุด",
-  "DND5E.HitPointsMin": "HP ต่ำสุด",
+  "DND5E.HitPointsConfig": "ตั้งค่าพลังชีวิต",
+  "DND5E.HitPointsCurrent": "พลังชีวิตปัจจุบัน",
+  "DND5E.HitPointsMax": "พลังชีวิตสูงสุด",
+  "DND5E.HitPointsMin": "พลังชีวิตต่ำสุด",
   "DND5E.HitPointsOverride": "กำหนดค่าสูงสุดเอง",
-  "DND5E.HitPointsOverrideHint": "แทนค่า HP ที่คำนวณอัตโนมัติ โดยไม่นับ HP จากคลาส โบนัส และค่าปรับความสามารถ",
-  "DND5E.HitPointsTemp": "HP ชั่วคราว",
-  "DND5E.HitPointsTempShort": "HP ชั่วคราว",
+  "DND5E.HitPointsOverrideHint": "แทนค่าพลังชีวิตที่คำนวณอัตโนมัติ โดยไม่นับพลังชีวิตจากคลาส โบนัส และค่าปรับความสามารถ",
+  "DND5E.HitPointsTemp": "พลังชีวิตชั่วคราว",
+  "DND5E.HitPointsTempShort": "พลังชีวิตชั่วคราว",
   "DND5E.HitPointsTempMax": "ค่าสูงสุดชั่วคราว",
-  "DND5E.HitPointsTempMaxHint": "เปลี่ยน HP สูงสุดชั่วคราว",
-  "DND5E.HitPointsTempMaxShort": "HP สูงสุดชั่วคราว",
-  "DND5E.HP": "HP",
-  "DND5E.HPFormula": "สูตร HP",
-  "DND5E.HPFormulaError": "คำนวณสูตร HP ที่ใส่ไม่ได้",
-  "DND5E.HPFormulaRollMessage": "ทอยสูตร HP",
+  "DND5E.HitPointsTempMaxHint": "เปลี่ยนพลังชีวิตสูงสุดชั่วคราว",
+  "DND5E.HitPointsTempMaxShort": "พลังชีวิตสูงสุดชั่วคราว",
+  "DND5E.HP": "พลังชีวิต",
+  "DND5E.HPFormula": "สูตรพลังชีวิต",
+  "DND5E.HPFormulaError": "คำนวณสูตรพลังชีวิตที่ใส่ไม่ได้",
+  "DND5E.HPFormulaRollMessage": "ทอยสูตรพลังชีวิต",
   "DND5E.HITDICE": {
-    "Abbreviation": "HD",
+    "Abbreviation": "ลูกเต๋าพลังชีวิต",
     "Action": {
       "Decrease": "ลด",
       "Increase": "เพิ่ม"
     },
     "Available": "เหลือ {number}",
-    "Config": "ปรับ Hit Dice",
+    "Config": "ปรับลูกเต๋าพลังชีวิต",
     "Counted": {
-      "one": "ลูกเต๋า HP {number} ลูก",
-      "other": "ลูกเต๋า HP {number} ลูก"
+      "one": "ลูกเต๋าพลังชีวิต {number} ลูก",
+      "other": "ลูกเต๋าพลังชีวิต {number} ลูก"
     }
   },
-  "DND5E.HitDie": "ลูกเต๋า HP",
-  "DND5E.HitDice": "ลูกเต๋า HP",
-  "DND5E.HitDiceConfig": "ปรับ Hit Dice",
-  "DND5E.HitDiceConfigHint": "ปรับจำนวน Hit Dice ที่เหลือของแต่ละคลาส",
-  "DND5E.HitDiceMax": "Hit Dice สูงสุด",
-  "DND5E.HitDiceRemaining": "Hit Dice ที่เหลือ",
-  "DND5E.HitDiceRoll": "ทอย Hit Dice",
-  "DND5E.HitDiceWarn": "{name} ไม่มี Hit Dice {formula} เหลือแล้ว!",
-  "DND5E.HitDiceNPCWarn": "{name} ไม่มี Hit Dice เหลือแล้ว!",
+  "DND5E.HitDie": "ลูกเต๋าพลังชีวิต",
+  "DND5E.HitDice": "ลูกเต๋าพลังชีวิต",
+  "DND5E.HitDiceConfig": "ปรับลูกเต๋าพลังชีวิต",
+  "DND5E.HitDiceConfigHint": "ปรับจำนวนลูกเต๋าพลังชีวิตที่เหลือของแต่ละคลาส",
+  "DND5E.HitDiceMax": "ลูกเต๋าพลังชีวิตสูงสุด",
+  "DND5E.HitDiceRemaining": "ลูกเต๋าพลังชีวิตที่เหลือ",
+  "DND5E.HitDiceRoll": "ทอยลูกเต๋าพลังชีวิต",
+  "DND5E.HitDiceWarn": "{name} ไม่มีลูกเต๋าพลังชีวิต {formula} เหลือแล้ว!",
+  "DND5E.HitDiceNPCWarn": "{name} ไม่มีลูกเต๋าพลังชีวิตเหลือแล้ว!",
   "DND5E.Ideals": "อุดมการณ์",
   "DND5E.Identified": "ระบุแล้ว",
   "DND5E.Identifier": "รหัส",
-  "DND5E.IdentifierCustom": "Identifier กำหนดเอง",
-  "DND5E.IdentifierError": "Identifier ใช้ได้แค่ตัวอักษร (a-z) ตัวเลข (0-9) ขีด (-) และขีดล่าง (_)",
+  "DND5E.IdentifierCustom": "รหัสอ้างอิงกำหนดเอง",
+  "DND5E.IdentifierError": "รหัสอ้างอิงใช้ได้แค่ตัวอักษร (a-z) ตัวเลข (0-9) ขีด (-) และขีดล่าง (_)",
   "DND5E.Identify": "ระบุ",
   "DND5E.Immunities": "ภูมิคุ้มกัน",
   "DND5E.Initiative": "ลำดับเทิร์น",
   "DND5E.InitiativeAbbr": "ลำดับ",
-  "DND5E.InitiativeRoll": "ทอย Initiative",
-  "DND5E.InitiativeConfig": "ตั้งค่า Initiative",
-  "DND5E.InitiativeConfigHint": "ตั้งค่าค่าปรับและโบนัส Initiative ของ Actor นี้",
+  "DND5E.InitiativeRoll": "ทอยลำดับการเล่น",
+  "DND5E.InitiativeConfig": "ตั้งค่าลำดับการเล่น",
+  "DND5E.InitiativeConfigHint": "ตั้งค่าค่าปรับและโบนัสลำดับการเล่นของตัวละครนี้",
   "DND5E.INITIATIVE": {
     "FIELDS": {
       "attributes": {
         "init": {
           "roll": {
             "bonus": {
-              "label": "โบนัส Initiative"
+              "label": "โบนัสลำดับการเล่น"
             },
             "max": {
-              "label": "ทอย Initiative สูงสุด"
+              "label": "ผลทอยลำดับการเล่นสูงสุด"
             },
             "min": {
-              "label": "ทอย Initiative ต่ำสุด"
+              "label": "ผลทอยลำดับการเล่นต่ำสุด"
             },
             "mode": {
-              "label": "โหมด Advantage ของ Initiative"
+              "label": "โหมดได้เปรียบของลำดับการเล่น"
             }
           }
         }
@@ -3838,18 +3838,18 @@
   "DND5E.ItemConsumableSubtype": "ประเภท{category}",
   "DND5E.ItemConsumableType": "ประเภทของสิ้นเปลือง",
   "DND5E.ItemCreate": "สร้างไอเทม",
-  "DND5E.ItemCritThreshold": "เกณฑ์ Critical Hit",
-  "DND5E.ItemCritExtraDamage": "ความเสียหาย Critical Hit เพิ่ม",
+  "DND5E.ItemCritThreshold": "เกณฑ์คริติคอล",
+  "DND5E.ItemCritExtraDamage": "ความเสียหายคริติคอลเพิ่ม",
   "DND5E.ItemDelete": "ลบไอเทม",
   "DND5E.ItemEdit": "แก้ไอเทม",
   "DND5E.ItemEquipmentAction": "แอคชันอุปกรณ์",
   "DND5E.ItemEquipmentBase": "อุปกรณ์พื้นฐาน",
   "DND5E.ItemEquipmentDetails": "รายละเอียดอุปกรณ์",
-  "DND5E.ItemEquipmentDexMod": "ค่าปรับ Dexterity สูงสุด",
-  "DND5E.ItemEquipmentDexModAbbr": "Dex สูงสุด",
+  "DND5E.ItemEquipmentDexMod": "ค่าปรับความคล่องแคล่วสูงสุด",
+  "DND5E.ItemEquipmentDexModAbbr": "คล่องแคล่วสูงสุด",
   "DND5E.ItemEquipmentProperties": "คุณสมบัติอุปกรณ์",
   "DND5E.ItemEquipmentStatus": "สถานะอุปกรณ์",
-  "DND5E.ItemEquipmentStealthDisav": "ทำให้ Stealth ติด Disadvantage",
+  "DND5E.ItemEquipmentStealthDisav": "ลอบเร้นเสียเปรียบ",
   "DND5E.ItemEquipmentType": "ประเภทอุปกรณ์",
   "DND5E.ItemEquipmentUsage": "การใช้อุปกรณ์",
   "DND5E.ItemFacilityDetails": "รายละเอียดสิ่งอำนวยความสะดวก",
@@ -3870,7 +3870,7 @@
   "DND5E.ItemLossRoll": "{name} เสีย {count} ชาร์จ",
   "DND5E.ItemRecoveryRollMax": "{name} ฟื้นชาร์จทั้งหมด",
   "DND5E.ItemRecoveryFormulaWarning": "ฟื้นจำนวนครั้งของ {name} ไม่ได้ สูตรการฟื้น '{formula}' ไม่ถูกต้อง ({uuid})",
-  "DND5E.ItemRequiredStr": "Strength ที่ต้องการ",
+  "DND5E.ItemRequiredStr": "พละกำลังที่ต้องการ",
   "DND5E.Items": "ไอเทม",
   "DND5E.ItemSiegeProperties": "คุณสมบัติอาวุธล้อมเมือง",
   "DND5E.ItemSpeciesDetails": "รายละเอียดเผ่า",
@@ -3900,7 +3900,7 @@
     },
     "Property": {
       "Adamantine": "อดาแมนไทน์",
-      "Ammunition": "Ammunition (กระสุน)",
+      "Ammunition": "ใช้กระสุน",
       "Concentration": "สมาธิ",
       "Finesse": "คล่องมือ",
       "Firearm": "อาวุธปืน",
@@ -3910,7 +3910,7 @@
       "Hydrating": "ให้น้ำ",
       "Light": "เบา",
       "Loading": "บรรจุช้า",
-      "Material": "วัตถุดิบ (Material)",
+      "Material": "วัตถุ",
       "Magical": "เวทมนตร์",
       "Nutritious": "ให้อาหาร",
       "Reach": "เอื้อมไกล",
@@ -3919,7 +3919,7 @@
       "Ritual": "พิธีกรรม",
       "Sidekick": "ผู้ช่วย",
       "Silvered": "ชุบเงิน",
-      "Somatic": "ท่าทาง (Somatic)",
+      "Somatic": "ท่าทาง",
       "Special": "พิเศษ",
       "StealthDisadvantage": "เสียเปรียบตอนย่อง",
       "Thrown": "ขว้างได้",
@@ -3927,7 +3927,7 @@
       "TwoHanded": "สองมือ",
       "UnidentifiedContents": "ซ่อนของข้างในที่ยังไม่ระบุ",
       "Versatile": "ถือได้สองแบบ",
-      "Verbal": "เสียง (Verbal)",
+      "Verbal": "เสียง",
       "WeightlessContents": "ของข้างในไม่มีน้ำหนัก"
     },
     "Rarity": {
@@ -3965,11 +3965,11 @@
     "Label": "รัง",
     "Action": {
       "Label": "แอคชันรัง",
-      "Initiative": "ลำดับ Initiative ของ Lair Action",
-      "Uses": "ใช้ Lair Action"
+      "Initiative": "ลำดับการเล่นของแอคชันรัง",
+      "Uses": "ใช้แอคชันรัง"
     },
-    "HasLair": "มี Lair",
-    "Inside": "อยู่ใน Lair"
+    "HasLair": "มีรัง",
+    "Inside": "อยู่ในรัง"
   },
   "DND5E.Language": {
     "All": "ทุกภาษา",
@@ -4018,20 +4018,20 @@
   },
   "DND5E.Languages": "ภาษา",
   "DND5E.LegendaryAction": {
-    "Description": "จำนวนครั้ง Legendary Action: {uses} ทันทีหลังจบเทิร์นของสิ่งมีชีวิตอื่น {name} ใช้ 1 ครั้งเพื่อทำแอคชันด้านล่างได้ 1 อย่าง {name} ได้จำนวนครั้งคืนทั้งหมดตอนเริ่มเทิร์นของตน",
-    "DescriptionLegacy": "{name} ทำ {usesNamed} ได้ โดยเลือกจากตัวเลือกด้านล่าง ใช้ได้ทีละ 1 ตัวเลือก และเฉพาะตอนจบเทิร์นของสิ่งมีชีวิตอื่น {name} ได้ Legendary Action ที่ใช้ไปคืนตอนเริ่มเทิร์นของตน",
+    "Description": "จำนวนครั้งแอคชันตำนาน: {uses} ทันทีหลังจบเทิร์นของสิ่งมีชีวิตอื่น {name} ใช้ 1 ครั้งเพื่อทำแอคชันด้านล่างได้ 1 อย่าง {name} ได้จำนวนครั้งคืนทั้งหมดตอนเริ่มเทิร์นของตน",
+    "DescriptionLegacy": "{name} ทำ {usesNamed} ได้ โดยเลือกจากตัวเลือกด้านล่าง ใช้ได้ทีละ 1 ตัวเลือก และเฉพาะตอนจบเทิร์นของสิ่งมีชีวิตอื่น {name} ได้แอคชันตำนานที่ใช้ไปคืนตอนเริ่มเทิร์นของตน",
     "Label": "แอคชันตำนาน",
     "LabelPl": "แอคชันตำนาน",
-    "LairUses": "{normal} ({lair} ใน Lair)",
-    "Max": "Legendary Action สูงสุด",
+    "LairUses": "{normal} ({lair} ในรัง)",
+    "Max": "แอคชันตำนานสูงสุด",
     "Ordinal": {
-      "one": "Legendary Action ที่ {n}",
-      "two": "Legendary Action ที่ {n}",
-      "few": "Legendary Action ที่ {n}",
-      "other": "Legendary Action ที่ {n}"
+      "one": "แอคชันตำนานที่ {n}",
+      "two": "แอคชันตำนานที่ {n}",
+      "few": "แอคชันตำนานที่ {n}",
+      "other": "แอคชันตำนานที่ {n}"
     },
-    "Remaining": "Legendary Action ที่เหลือ",
-    "Spent": "Legendary Action ที่ใช้ไป"
+    "Remaining": "แอคชันตำนานที่เหลือ",
+    "Spent": "แอคชันตำนานที่ใช้ไป"
   },
   "DND5E.LegendaryResistance": {
     "Action": {
@@ -4042,17 +4042,17 @@
     },
     "Label": "ต้านทานระดับตำนาน",
     "LabelPl": "ต้านทานระดับตำนาน",
-    "LairUses": "{normal}/วัน หรือ {lair}/วัน ใน Lair",
-    "Max": "Legendary Resistance สูงสุด",
+    "LairUses": "{normal}/วัน หรือ {lair}/วัน ในรัง",
+    "Max": "ต้านทานตำนานสูงสุด",
     "Ordinal": {
-      "one": "Legendary Resistance ที่ {n}",
-      "two": "Legendary Resistance ที่ {n}",
-      "few": "Legendary Resistance ที่ {n}",
-      "other": "Legendary Resistance ที่ {n}"
+      "one": "ต้านทานตำนานครั้งที่ {n}",
+      "two": "ต้านทานตำนานครั้งที่ {n}",
+      "few": "ต้านทานตำนานครั้งที่ {n}",
+      "other": "ต้านทานตำนานครั้งที่ {n}"
     },
-    "Remaining": "Legendary Resistance ที่เหลือ",
-    "Resisted": "ใช้ Legendary Resistance แล้ว",
-    "Spent": "Legendary Resistance ที่ใช้ไป"
+    "Remaining": "ต้านทานตำนานที่เหลือ",
+    "Resisted": "ใช้ต้านทานตำนานแล้ว",
+    "Spent": "ต้านทานตำนานที่ใช้ไป"
   },
   "DND5E.Level": "เลเวล",
   "DND5E.LevelAvg": "เลเวลเฉลี่ย",
@@ -4115,12 +4115,12 @@
       },
       "traits": {
         "important": {
-          "hint": "NPC สำคัญจะนับ death save, hit dice และความภักดี (ถ้าเปิดใช้) NPC ที่มีเลเวลคลาสถือว่าสำคัญเสมอ ไม่ว่าตั้งค่านี้อย่างไร",
-          "label": "NPC สำคัญ"
+          "hint": "ตัวละครประกอบสำคัญจะนับทอยเซฟความตาย ลูกเต๋าพลังชีวิต และความภักดี (ถ้าเปิดใช้) ตัวละครประกอบที่มีเลเวลคลาสถือว่าสำคัญเสมอ ไม่ว่าตั้งค่านี้อย่างไร",
+          "label": "ตัวละครประกอบสำคัญ"
         }
       }
     },
-    "Label": "ตัวละครของ GM",
+    "Label": "ตัวละครประกอบ",
     "SECTIONS": {
       "Actions": "แอคชัน",
       "BonusActions": "แอคชันเสริม",
@@ -4155,12 +4155,12 @@
   "DND5E.Period": "ช่วงเวลา",
   "DND5E.PersonalityTraits": "บุคลิกภาพ",
   "DND5E.PIETY": {
-    "Configure": "ตั้งค่า Piety",
+    "Configure": "ตั้งค่าความศรัทธา",
     "Label": "ศรัทธา",
     "FIELDS": {
       "value": {
-        "label": "คะแนน Piety",
-        "hint": "คะแนน Piety ปัจจุบันของตัวละครนี้"
+        "label": "ค่าความศรัทธา",
+        "hint": "ค่าความศรัทธาปัจจุบันของตัวละครนี้"
       }
     }
   },
@@ -4173,7 +4173,7 @@
       "prerequisites": {
         "items": {
           "display": "ต้องมี {items}",
-          "hint": "Identifier ของไอเทมที่ตัวละครต้องมีก่อนเลือกไอเทมนี้",
+          "hint": "รหัสอ้างอิงของไอเทมที่ตัวละครต้องมีก่อนเลือกไอเทมนี้",
           "label": "ไอเทมที่ต้องมี"
         },
         "label": "เงื่อนไขก่อนรับ",
@@ -4205,7 +4205,7 @@
   "DND5E.Price": "ราคา",
   "DND5E.Proficiency": "ความชำนาญ",
   "DND5E.ProficiencyBonus": "โบนัสความชำนาญ",
-  "DND5E.ProficiencyBonusAbbr": "PB",
+  "DND5E.ProficiencyBonusAbbr": "โบนัสชำนาญ",
   "DND5E.ProficiencyConfigurationHint": "ตั้งค่าความชำนาญและโบนัส",
   "DND5E.ProficiencyConfigureTitle": "ตั้งค่า {label}",
   "DND5E.ProficiencyLevel": "ระดับความชำนาญ",
@@ -4232,7 +4232,7 @@
         },
         "override": {
           "label": "กำหนดระยะเอง",
-          "hint": "ใช้ค่าระยะนี้แทนระยะของไอเทมเมื่อใช้ activity นี้"
+          "hint": "ใช้ค่าระยะนี้แทนระยะของไอเทมเมื่อใช้แอคทิวิตีนี้"
         },
         "reach": {
           "label": "ระยะเอื้อม"
@@ -4274,19 +4274,19 @@
     "APPLYACTIVEEFFECT": {
       "FIELDS": {
         "dispositions": {
-          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะ Token ที่มีท่าทีตามนี้",
+          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะโทเคนที่มีท่าทีตามนี้",
           "label": "ท่าที"
         },
         "effects": {
-          "hint": "เอฟเฟกต์ที่ใส่ให้ Token ภายใน Region",
+          "hint": "เอฟเฟกต์ที่ใส่ให้โทเคนภายในพื้นที่",
           "label": "เอฟเฟกต์"
         },
         "sizes": {
-          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะ Token ขนาดตามนี้",
+          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะโทเคนขนาดตามนี้",
           "label": "ขนาด"
         },
         "types": {
-          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะ Token ประเภทสิ่งมีชีวิตตามนี้",
+          "hint": "ถ้าตั้งไว้ จะใส่เอฟเฟกต์เฉพาะโทเคนประเภทสิ่งมีชีวิตตามนี้",
           "label": "ประเภท"
         }
       }
@@ -4294,7 +4294,7 @@
     "DIFFICULTTERRAIN": {
       "FIELDS": {
         "ignoredDispositions": {
-          "hint": "Token ที่มีท่าทีตามนี้ไม่ได้รับผลจากพื้นที่เดินยากนี้",
+          "hint": "โทเคนที่มีท่าทีตามนี้ไม่ได้รับผลจากพื้นที่เดินยากนี้",
           "label": "ท่าทีที่ไม่นับ"
         },
         "magical": {
@@ -4369,11 +4369,11 @@
         "time": {
           "mode": {
             "label": "โหมดความเร็ว",
-            "hint": "วิธีคิดความเร็วการหมุนจากเวลาหมุน คงที่เท่าเดิมไม่ว่าหมุนไกลแค่ไหน (fixed) หรือขึ้นกับระยะที่หมุน (variable)"
+            "hint": "วิธีคิดความเร็วการหมุนจากเวลาหมุน คงที่เท่าเดิมไม่ว่าหมุนไกลแค่ไหน (คงที่) หรือขึ้นกับระยะที่หมุน (แปรผัน)"
           },
           "value": {
             "label": "เวลาหมุน",
-            "hint": "เวลาเป็นมิลลิวินาทีที่ใช้หมุนไปตำแหน่งถัดไป (โหมด fixed) หรือหมุน 90˚ (โหมด variable)"
+            "hint": "เวลาเป็นมิลลิวินาทีที่ใช้หมุนไปตำแหน่งถัดไป (โหมดคงที่) หรือหมุน 90˚ (โหมดแปรผัน)"
           }
         },
         "walls": {
@@ -4391,7 +4391,7 @@
         "Variable": "แปรผัน (เวลาหมุน 90˚)"
       },
       "Warning": {
-        "RecursiveRegion": "หมุน Region ที่มี behavior นี้อยู่เองไม่ได้"
+        "RecursiveRegion": "หมุนพื้นที่ที่มีพฤติกรรมนี้อยู่เองไม่ได้"
       }
     }
   },
@@ -4436,20 +4436,20 @@
     },
     "HitDice": {
       "AutoSpend": {
-        "Hint": "ใช้ hit dice อัตโนมัติจนหมดหรือ HP เต็ม",
-        "Label": "ใช้ HD อัตโนมัติ"
+        "Hint": "ใช้ลูกเต๋าพลังชีวิตอัตโนมัติจนหมดหรือพลังชีวิตเต็ม",
+        "Label": "ใช้ลูกเต๋าพลังชีวิตอัตโนมัติ"
       },
-      "None": "ไม่มี Hit Dice เหลือให้ทอยในการพักนี้",
+      "None": "ไม่มีลูกเต๋าพลังชีวิตเหลือให้ทอยในการพักนี้",
       "Select": "เลือกลูกเต๋าที่จะทอย"
     },
     "Label": "พัก",
     "Long": {
-      "Abbreviation": "LR",
+      "Abbreviation": "พักยาว",
       "Hint": {
-        "Group": "เมื่อพักยาว สมาชิกกลุ่มจะได้ HP, hit dice, ทรัพยากรคลาส, ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
-        "GroupLegacy": "เมื่อพักยาว สมาชิกกลุ่มจะได้ HP, hit dice ครึ่งหนึ่งของค่าสูงสุด, ทรัพยากรคลาส, ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
-        "Normal": "เมื่อพักยาว คุณจะได้ HP, hit dice, ทรัพยากรคลาส, ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
-        "NormalLegacy": "เมื่อพักยาว คุณจะได้ HP, hit dice ครึ่งหนึ่งของค่าสูงสุด, ทรัพยากรคลาส, ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน"
+        "Group": "เมื่อพักยาว สมาชิกกลุ่มจะได้พลังชีวิต ลูกเต๋าพลังชีวิต ทรัพยากรคลาส ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
+        "GroupLegacy": "เมื่อพักยาว สมาชิกกลุ่มจะได้พลังชีวิต ลูกเต๋าพลังชีวิตครึ่งหนึ่งของค่าสูงสุด ทรัพยากรคลาส ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
+        "Normal": "เมื่อพักยาว คุณจะได้พลังชีวิต ลูกเต๋าพลังชีวิต ทรัพยากรคลาส ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน",
+        "NormalLegacy": "เมื่อพักยาว คุณจะได้พลังชีวิต ลูกเต๋าพลังชีวิตครึ่งหนึ่งของค่าสูงสุด ทรัพยากรคลาส ชาร์จไอเทมที่ใช้ได้จำกัด และช่องคาถาคืน"
       },
       "Label": "พักยาว",
       "LabelShort": "พักยาว",
@@ -4466,11 +4466,11 @@
       "Label": "วันใหม่"
     },
     "RecoverTempHP": {
-      "Label": "ลบ HP ชั่วคราว"
+      "Label": "ลบพลังชีวิตชั่วคราว"
     },
     "RecoverTempMaxHP": {
-      "Hint": "ลบการปรับ HP สูงสุดทั้งหมดของตัวละคร",
-      "Label": "คืน HP สูงสุด"
+      "Hint": "ลบการปรับพลังชีวิตสูงสุดทั้งหมดของตัวละคร",
+      "Label": "คืนพลังชีวิตสูงสุด"
     },
     "Request": {
       "AutoRest": {
@@ -4480,10 +4480,10 @@
       "Label": "ขอให้พัก"
     },
     "Short": {
-      "Abbreviation": "SR",
+      "Abbreviation": "พักสั้น",
       "Hint": {
-        "Group": "เมื่อพักสั้น สมาชิกกลุ่มใช้ Hit Dice ได้ และได้จำนวนครั้งใช้ไอเทมคืน",
-        "Normal": "เมื่อพักสั้น คุณใช้ Hit Dice ที่เหลือได้ และได้จำนวนครั้งใช้ไอเทมคืน"
+        "Group": "เมื่อพักสั้น สมาชิกกลุ่มใช้ลูกเต๋าพลังชีวิตได้ และได้จำนวนครั้งใช้ไอเทมคืน",
+        "Normal": "เมื่อพักสั้น คุณใช้ลูกเต๋าพลังชีวิตที่เหลือได้ และได้จำนวนครั้งใช้ไอเทมคืน"
       },
       "Label": "พักสั้น",
       "LabelShort": "พักสั้น",
@@ -4494,7 +4494,7 @@
       }
     },
     "Warning": {
-      "OnlyByRequest": "พักได้เฉพาะเมื่อ GM ขอเท่านั้น"
+      "OnlyByRequest": "พักได้เฉพาะเมื่อผู้คุมเกมสั่งเท่านั้น"
     }
   },
   "DND5E.Ritual": "พิธีกรรม",
@@ -4512,7 +4512,7 @@
         "type": "ชนิดความเสียหาย"
       },
       "proficient": "ชำนาญ",
-      "skill": "Skill ที่ทอย",
+      "skill": "ทักษะที่ทอย",
       "tool": "เครื่องมือที่ทอย",
       "type": "ประเภทการทอย"
     },
@@ -4530,7 +4530,7 @@
               "label": "ค่าต่ำสุดทอยเช็กความสามารถทั้งหมด"
             },
             "mode": {
-              "label": "โหมด Advantage เช็กความสามารถทั้งหมด"
+              "label": "โหมดได้เปรียบเช็กความสามารถทั้งหมด"
             },
             "proficiency": {
               "label": "ความชำนาญเช็กความสามารถทั้งหมด"
@@ -4548,7 +4548,7 @@
               "label": "ค่าต่ำสุดทอยเซฟทั้งหมด"
             },
             "mode": {
-              "label": "โหมด Advantage ทอยเซฟทั้งหมด"
+              "label": "โหมดได้เปรียบทอยเซฟทั้งหมด"
             },
             "proficiency": {
               "label": "ความชำนาญทอยเซฟทั้งหมด"
@@ -4556,19 +4556,19 @@
           },
           "skill": {
             "bonus": {
-              "label": "โบนัสเช็ก Skill ทั้งหมด"
+              "label": "โบนัสเช็กทักษะทั้งหมด"
             },
             "max": {
-              "label": "ค่าสูงสุดทอยเช็ก Skill ทั้งหมด"
+              "label": "ผลทอยเช็กทักษะสูงสุด (ทั้งหมด)"
             },
             "min": {
-              "label": "ค่าต่ำสุดทอยเช็ก Skill ทั้งหมด"
+              "label": "ผลทอยเช็กทักษะต่ำสุด (ทั้งหมด)"
             },
             "mode": {
-              "label": "โหมด Advantage เช็ก Skill ทั้งหมด"
+              "label": "โหมดได้เปรียบเช็กทักษะทั้งหมด"
             },
             "proficiency": {
-              "label": "ความชำนาญเช็ก Skill ทั้งหมด"
+              "label": "ความชำนาญเช็กทักษะทั้งหมด"
             }
           },
           "tool": {
@@ -4582,7 +4582,7 @@
               "label": "ค่าต่ำสุดทอยเช็กเครื่องมือทั้งหมด"
             },
             "mode": {
-              "label": "โหมด Advantage เช็กเครื่องมือทั้งหมด"
+              "label": "โหมดได้เปรียบเช็กเครื่องมือทั้งหมด"
             },
             "proficiency": {
               "label": "ความชำนาญเช็กเครื่องมือทั้งหมด"
@@ -4601,7 +4601,7 @@
             "label": "ค่าต่ำสุดทอยโจมตีทั้งหมด"
           },
           "mode": {
-            "label": "โหมด Advantage การโจมตีทั้งหมด"
+            "label": "โหมดได้เปรียบการโจมตีทั้งหมด"
           },
           "msak": {
             "bonus": {
@@ -4614,7 +4614,7 @@
               "label": "ค่าต่ำสุดทอยโจมตีเวทระยะประชิด"
             },
             "mode": {
-              "label": "โหมด Advantage โจมตีเวทระยะประชิด"
+              "label": "โหมดได้เปรียบโจมตีเวทระยะประชิด"
             }
           },
           "mwak": {
@@ -4628,7 +4628,7 @@
               "label": "ค่าต่ำสุดทอยโจมตีอาวุธระยะประชิด"
             },
             "mode": {
-              "label": "โหมด Advantage โจมตีอาวุธระยะประชิด"
+              "label": "โหมดได้เปรียบโจมตีอาวุธระยะประชิด"
             }
           },
           "rsak": {
@@ -4642,7 +4642,7 @@
               "label": "ค่าต่ำสุดทอยโจมตีเวทระยะไกล"
             },
             "mode": {
-              "label": "โหมด Advantage โจมตีเวทระยะไกล"
+              "label": "โหมดได้เปรียบโจมตีเวทระยะไกล"
             }
           },
           "rwak": {
@@ -4656,7 +4656,7 @@
               "label": "ค่าต่ำสุดทอยโจมตีอาวุธระยะไกล"
             },
             "mode": {
-              "label": "โหมด Advantage โจมตีอาวุธระยะไกล"
+              "label": "โหมดได้เปรียบโจมตีอาวุธระยะไกล"
             }
           }
         },
@@ -4686,7 +4686,7 @@
       }
     },
     "Formatter": {
-      "AdvantageMode": "โหมด Advantage ของ {name}",
+      "AdvantageMode": "โหมดได้เปรียบของ {name}",
       "Bonus": "โบนัสทอย {name}",
       "Maximum": "ค่าสูงสุดทอย {name}",
       "Minimum": "ค่าต่ำสุดทอย {name}",
@@ -4704,7 +4704,7 @@
           "label": "ค่าทอยต่ำสุด"
         },
         "mode": {
-          "label": "โหมด Advantage"
+          "label": "โหมดได้เปรียบ"
         }
       },
       "Damage": {
@@ -4807,20 +4807,20 @@
         },
         "bonus": {
           "label": "โบนัสเซฟ",
-          "hint": "โบนัสที่บวกให้ทุกการทอยเซฟจาก activity นี้"
+          "hint": "โบนัสที่บวกให้ทุกการทอยเซฟจากแอคทิวิตีนี้"
         },
         "dc": {
-          "label": "DC",
+          "label": "ค่ายาก",
           "bonus": {
-            "label": "โบนัส DC"
+            "label": "โบนัสค่ายาก"
           },
           "calculation": {
-            "label": "การคำนวณ DC",
-            "hint": "วิธีหรือความสามารถที่ใช้คำนวณ DC"
+            "label": "การคำนวณค่ายาก",
+            "hint": "วิธีหรือความสามารถที่ใช้คำนวณค่ายาก"
           },
           "formula": {
-            "label": "สูตร DC",
-            "hint": "สูตรกำหนดเองหรือค่าคงที่ของ DC เซฟ"
+            "label": "สูตรค่ายาก",
+            "hint": "สูตรกำหนดเองหรือค่าคงที่ของค่ายากเซฟ"
           },
           "CustomFormula": "สูตรกำหนดเอง",
           "DefaultFormula": "ค่าปกติ: 8 + @mod + @prof"
@@ -4838,24 +4838,24 @@
       "other": "เซฟ"
     }
   },
-  "DND5E.SaveGlobalBonusHint": "โบนัสนี้ใช้กับทุกการทอยเซฟของ actor นี้",
+  "DND5E.SaveGlobalBonusHint": "โบนัสนี้ใช้กับทุกการทอยเซฟของตัวละครนี้",
   "DND5E.Scroll": {
-    "CreateFrom": "สร้าง Scroll จาก {spell}",
-    "CreateScroll": "สร้าง Scroll",
-    "Details": "รายละเอียด Scroll",
+    "CreateFrom": "สร้างม้วนคาถาจาก {spell}",
+    "CreateScroll": "สร้างม้วนคาถา",
+    "Details": "รายละเอียดม้วนคาถา",
     "Explanation": {
       "Label": "คำอธิบาย",
-      "Hint": "จำนวนกฎการใช้ spell scroll ที่ใส่ใน scroll ที่สร้าง",
+      "Hint": "ปริมาณกฎการใช้ม้วนคาถาที่ใส่ในม้วนคาถาที่สร้าง",
       "Complete": "ครบถ้วน",
       "Reference": "อ้างอิง"
     },
-    "RequiresConcentration": "ต้องใช้ Concentration",
-    "SaveDC": "DC เซฟ",
+    "RequiresConcentration": "ต้องใช้สมาธิ",
+    "SaveDC": "ค่ายากเซฟ",
     "Values": "ค่าของคาถา"
   },
   "DND5E.Senses": "ประสาทสัมผัส",
   "DND5E.SensesConfig": "ตั้งค่าประสาทสัมผัส",
-  "DND5E.SensesConfigHint": "ตั้งค่าประสาทสัมผัสพิเศษที่ actor นี้มี",
+  "DND5E.SensesConfigHint": "ตั้งค่าประสาทสัมผัสพิเศษที่ตัวละครนี้มี",
   "DND5E.SenseDarkvision": "มองเห็นในที่มืด",
   "DND5E.SenseBlindsight": "สัมผัสรอบตัว",
   "DND5E.SenseTremorsense": "รับรู้แรงสั่นสะเทือน",
@@ -4864,8 +4864,8 @@
   "DND5E.SenseSpecial": "ประสาทสัมผัสพิเศษ",
   "DND5E.Shape": "รูปทรง",
   "DND5E.SheetClass": {
-    "ActiveEffect": "ชีต Active Effect D&D 5e",
-    "AdventureImporter": "ตัวนำเข้า Adventure D&D 5e",
+    "ActiveEffect": "ชีตเอฟเฟกต์ D&D 5e",
+    "AdventureImporter": "ตัวนำเข้าการผจญภัย D&D 5e",
     "Character": "ชีตตัวละคร D&D 5e",
     "ClassSummary": "ชีตสรุปคลาส D&D 5e",
     "Container": "ชีตภาชนะ D&D 5e",
@@ -4874,24 +4874,24 @@
     "Faction": "ชีตฝ่าย D&D 5e",
     "Group": "ชีตกลุ่ม D&D 5e",
     "Item": "ชีตไอเทม D&D 5e",
-    "JournalEntry": "ชีต Journal Entry D&D 5e",
-    "JournalEntryLegacy": "ชีต Journal Entry D&D 5e (แบบเก่า)",
+    "JournalEntry": "ชีตบันทึก D&D 5e",
+    "JournalEntryLegacy": "ชีตบันทึก D&D 5e (แบบเก่า)",
     "MapLocation": "ชีตตำแหน่งบนแผนที่ D&D 5e",
-    "NPC": "ชีต NPC D&D 5e",
-    "RollTable": "ชีต Roll Table D&D 5e",
+    "NPC": "ชีตตัวละครประกอบ D&D 5e",
+    "RollTable": "ชีตตารางสุ่ม D&D 5e",
     "RotateArea": "ชีตพื้นที่หมุน D&D 5e",
     "Rule": "ชีตกฎ D&D 5e",
     "SpellList": "ชีตรายชื่อคาถา D&D 5e",
-    "Token": "ชีต Token D&D 5e",
+    "Token": "ชีตโทเคน D&D 5e",
     "Vehicle": "ชีตยานพาหนะ D&D 5e"
   },
   "DND5E.SheetModeEdit": "แก้ไข",
   "DND5E.SheetModePlay": "เล่น",
   "DND5E.SavingThrow": "ทอยเซฟ",
-  "DND5E.SavingThrowDC": "ทอยเซฟ {ability} DC {dc}",
+  "DND5E.SavingThrowDC": "ทอยเซฟ{ability} ค่ายาก {dc}",
   "DND5E.SavingThrowRoll": "ทอยเซฟ {ability}",
   "DND5E.SavingThrowShort": "เซฟ",
-  "DND5E.SaveDC": "เซฟ {ability} DC {dc}",
+  "DND5E.SaveDC": "เซฟ{ability} ค่ายาก {dc}",
   "DND5E.SavePromptTitle": "ทอยเซฟ {ability}",
   "DND5E.ScalingFormula": "สูตรที่เพิ่ม",
   "DND5E.ScalingMode": "โหมดการเพิ่ม",
@@ -4907,33 +4907,33 @@
   "DND5E.SchoolTrs": "สายแปรสภาพ",
   "DND5E.Size": "ขนาด",
   "DND5E.SizeGargantuan": "มหึมา",
-  "DND5E.SizeGargantuanAbbr": "Gt",
+  "DND5E.SizeGargantuanAbbr": "มหึมา",
   "DND5E.SizeHuge": "ใหญ่มาก",
-  "DND5E.SizeHugeAbbr": "Hg",
+  "DND5E.SizeHugeAbbr": "ใหญ่มาก",
   "DND5E.SizeLarge": "ใหญ่",
-  "DND5E.SizeLargeAbbr": "Lg",
+  "DND5E.SizeLargeAbbr": "ใหญ่",
   "DND5E.SizeMedium": "กลาง",
-  "DND5E.SizeMediumAbbr": "Md",
+  "DND5E.SizeMediumAbbr": "กลาง",
   "DND5E.SizeSmall": "เล็ก",
-  "DND5E.SizeSmallAbbr": "Sm",
+  "DND5E.SizeSmallAbbr": "เล็ก",
   "DND5E.SizeTiny": "จิ๋ว",
-  "DND5E.SizeTinyAbbr": "Tn",
+  "DND5E.SizeTinyAbbr": "จิ๋ว",
   "DND5E.SKILL": {
     "FIELDS": {
       "skills": {
         "element": {
           "roll": {
             "bonus": {
-              "label": "โบนัสเช็ก Skill"
+              "label": "โบนัสเช็กทักษะ"
             },
             "max": {
-              "label": "ค่าสูงสุดทอยเช็ก Skill"
+              "label": "ผลทอยเช็กทักษะสูงสุด"
             },
             "min": {
-              "label": "ค่าต่ำสุดทอยเช็ก Skill"
+              "label": "ผลทอยเช็กทักษะต่ำสุด"
             },
             "mode": {
-              "label": "โหมด Advantage เช็ก Skill"
+              "label": "โหมดได้เปรียบเช็กทักษะ"
             }
           }
         }
@@ -4941,23 +4941,23 @@
     },
     "Formatter": {
       "CheckBonus": "โบนัสเช็ก {name}",
-      "PassiveBonus": "โบนัส Passive {name}",
+      "PassiveBonus": "โบนัส{name} (ค่าติดตัว)",
       "Proficiency": "ความชำนาญ {name}"
     },
     "SECTIONS": {
       "Details": "รายละเอียด {label}",
       "Bonuses": {
         "Label": "โบนัส {label}",
-        "Hint": "โบนัสนี้ใช้กับค่า passive และการเช็กด้วย {label}"
+        "Hint": "โบนัสนี้ใช้กับค่าติดตัวและการเช็กด้วย {label}"
       },
       "Global": {
-        "Label": "โบนัสรวมทุก Skill",
-        "Hint": "โบนัสนี้ใช้กับการเช็กด้วย skill ใดก็ได้"
+        "Label": "โบนัสรวมทุกทักษะ",
+        "Hint": "โบนัสนี้ใช้กับการเช็กด้วยทักษะใดก็ได้"
       }
     }
   },
-  "DND5E.Skill": "Skill",
-  "DND5E.Skills": "Skill",
+  "DND5E.Skill": "ทักษะ",
+  "DND5E.Skills": "ทักษะ",
   "DND5E.SkillAcr": "Acrobatics",
   "DND5E.SkillAni": "Animal Handling",
   "DND5E.SkillArc": "Arcana",
@@ -4980,17 +4980,17 @@
   "DND5E.SkillTitle": "{ability} ({skill})",
   "DND5E.SkillPromptTitle": "เช็ก {ability} ({skill})",
   "DND5E.SkillConfigureTitle": "ตั้งค่า {skill}",
-  "DND5E.SkillConfigure": "ตั้งค่า Skill",
-  "DND5E.SkillsConfig": "ตั้งค่า Skill",
-  "DND5E.SkillBonuses": "โบนัส Skill",
-  "DND5E.SkillBonusPassive": "โบนัส Passive",
-  "DND5E.SkillConfigurationHint": "ตั้งค่าความชำนาญและโบนัสของ skill",
-  "DND5E.SkillGlobalBonusCheckHint": "โบนัสนี้ใช้กับทุกการเช็ก skill ของ actor นี้",
+  "DND5E.SkillConfigure": "ตั้งค่าทักษะ",
+  "DND5E.SkillsConfig": "ตั้งค่าทักษะ",
+  "DND5E.SkillBonuses": "โบนัสทักษะ",
+  "DND5E.SkillBonusPassive": "โบนัสค่าติดตัว",
+  "DND5E.SkillConfigurationHint": "ตั้งค่าความชำนาญและโบนัสของทักษะ",
+  "DND5E.SkillGlobalBonusCheckHint": "โบนัสนี้ใช้กับทุกการเช็กทักษะของตัวละครนี้",
   "DND5E.SkillModifierHint": "ค่าปรับ {skill}",
-  "DND5E.SkillPassiveHint": "Passive {skill}",
-  "DND5E.SkillPassiveSpecificHint": "Passive {ability} ({skill})",
-  "DND5E.SkillPassiveScore": "ค่า Passive {skill}",
-  "DND5E.SkillPassives": "ค่า Passive ของ Skill",
+  "DND5E.SkillPassiveHint": "{skill} (ค่าติดตัว)",
+  "DND5E.SkillPassiveSpecificHint": "{ability} ({skill}) ค่าติดตัว",
+  "DND5E.SkillPassiveScore": "ค่าติดตัว {skill}",
+  "DND5E.SkillPassives": "ค่าติดตัวของทักษะ",
   "DND5E.Skin": "ผิว",
   "DND5E.Skip": "ข้าม",
   "DND5E.SOURCE": {
@@ -5080,7 +5080,7 @@
         "label": "ร่ายเวทโดยกำเนิด"
       },
       "Ritual": {
-        "label": "Ritual เท่านั้น"
+        "label": "พิธีกรรมเท่านั้น"
       },
       "Spell": {
         "label": "การร่ายเวท",
@@ -5129,7 +5129,7 @@
   "DND5E.SpellComponents": "ส่วนประกอบคาถา",
   "DND5E.SpellComponentsMaterial": "{components} (วัตถุดิบ: {materials})",
   "DND5E.SpellCreate": "สร้างคาถา",
-  "DND5E.SpellDC": "DC คาถา",
+  "DND5E.SpellDC": "ค่ายากคาถา",
   "DND5E.SpellDetails": "รายละเอียดคาถา",
   "DND5E.SpellEffects": "เอฟเฟกต์คาถา",
   "DND5E.SpellHeader": {
@@ -5153,7 +5153,7 @@
   "DND5E.SpellLevel8": "ระดับ 8",
   "DND5E.SpellLevel9": "ระดับ 9",
   "DND5E.SpellLevelSpell": "{level} ({n} ช่อง)",
-  "DND5E.SpellLevelPact": "ช่อง Pact [ระดับ {level}] ({n} ช่อง)",
+  "DND5E.SpellLevelPact": "ช่องพันธสัญญา [ระดับ {level}] ({n} ช่อง)",
   "DND5E.SpellMaterials": "วัตถุดิบร่ายเวท",
   "DND5E.SpellMaterialsConsumed": "ใช้วัตถุดิบหมด",
   "DND5E.SpellMaterialsCost": "ราคาวัตถุดิบ",
@@ -5163,7 +5163,7 @@
   "DND5E.SpellNone": "ไม่มี",
   "DND5E.SpellPrepAtWill": "ร่ายได้ไม่จำกัด",
   "DND5E.SpellPrepInnate": "ร่ายเวทโดยกำเนิด",
-  "DND5E.SpellPrepRitual": "Ritual เท่านั้น",
+  "DND5E.SpellPrepRitual": "พิธีกรรมเท่านั้น",
   "DND5E.SpellPrepPrepared": "เตรียมแล้ว",
   "DND5E.SpellPrepAlways": "เตรียมไว้เสมอ",
   "DND5E.SpellPreparation": {
@@ -5194,7 +5194,7 @@
   "DND5E.SpellSlotsN.two": "ช่องระดับ {n}",
   "DND5E.SpellSlotsN.few": "ช่องระดับ {n}",
   "DND5E.SpellSlotsN.other": "ช่องระดับ {n}",
-  "DND5E.SpellSlotsPact": "ช่อง Pact",
+  "DND5E.SpellSlotsPact": "ช่องพันธสัญญา",
   "DND5E.SpellSlotsConfig": "ตั้งค่าช่องคาถา",
   "DND5E.SpellTag": "แท็กคาถา",
   "DND5E.SpellTarget": "เป้าของคาถา",
@@ -5215,7 +5215,7 @@
     },
     "Choice": {
       "Armor": "เลือกเกราะ",
-      "Focus": "เลือก Spellcasting Focus",
+      "Focus": "เลือกอุปกรณ์ร่ายเวท",
       "Tool": "เลือกเครื่องมือ",
       "Weapon": "เลือกอาวุธ"
     },
@@ -5236,14 +5236,14 @@
     },
     "Wealth": {
       "Label": "เงินเริ่มต้น",
-      "Hint": "สูตรเป็น GP ใช้แทนอุปกรณ์เริ่มต้นได้"
+      "Hint": "สูตรเป็นเหรียญทอง ใช้แทนอุปกรณ์เริ่มต้นได้"
     }
   },
   "DND5E.SubclassAdd": "เพิ่มซับคลาส",
-  "DND5E.SubclassIdentifierHint": "Identifier นี้ควรตรงกับ identifier ของคลาสหลัก เพื่อให้เชื่อมกันถูกต้อง",
+  "DND5E.SubclassIdentifierHint": "รหัสอ้างอิงนี้ควรตรงกับรหัสอ้างอิงของคลาสหลัก เพื่อให้เชื่อมกันถูกต้อง",
   "DND5E.SubclassAssignmentError": "{class} มีซับคลาสแล้ว ลบซับคลาส '{subclass}' เดิมก่อนเพิ่มอันใหม่",
-  "DND5E.SubclassDuplicateError": "actor นี้มีซับคลาสที่ identifier {identifier} อยู่แล้ว",
-  "DND5E.SubclassMismatchWarn": "ซับคลาส {name} ไม่มีคลาสที่ identifier '{class}' ตรงกัน",
+  "DND5E.SubclassDuplicateError": "ตัวละครนี้มีซับคลาสที่รหัสอ้างอิง {identifier} อยู่แล้ว",
+  "DND5E.SubclassMismatchWarn": "ซับคลาส {name} ไม่มีคลาสที่รหัสอ้างอิง '{class}' ตรงกัน",
   "DND5E.SubclassName": "ชื่อซับคลาส",
   "DND5E.SubclassOf": "ซับคลาสของ {class}",
   "DND5E.Subtype": "ประเภทย่อย",
@@ -5252,24 +5252,24 @@
     "FIELDS": {
       "bonuses": {
         "ac": {
-          "label": "โบนัส AC",
-          "hint": "โบนัส AC ของสิ่งมีชีวิตที่อัญเชิญ บวกเพิ่มจากค่าใน statblock"
+          "label": "โบนัสค่าเกราะ",
+          "hint": "โบนัสค่าเกราะของสิ่งมีชีวิตที่อัญเชิญ บวกเพิ่มจากค่าในบล็อกค่าสถานะ"
         },
         "attackDamage": {
           "label": "โบนัสความเสียหายโจมตี",
           "hint": "ความเสียหายเพิ่มจากการโจมตีของสิ่งมีชีวิต"
         },
         "hd": {
-          "label": "โบนัส Hit Dice",
-          "hint": "Hit dice ที่เพิ่มให้สิ่งมีชีวิต นอกเหนือจากที่ได้จากสูตร HP ใน statblock ใช้ได้เฉพาะตอนอัญเชิญ actor แบบ NPC"
+          "label": "โบนัสลูกเต๋าพลังชีวิต",
+          "hint": "ลูกเต๋าพลังชีวิตที่เพิ่มให้สิ่งมีชีวิต นอกเหนือจากที่ได้จากสูตรพลังชีวิตในบล็อกค่าสถานะ ใช้ได้เฉพาะตอนอัญเชิญตัวละครประกอบ"
         },
         "healing": {
           "label": "โบนัสฟื้นฟู",
           "hint": "การฟื้นฟูเพิ่มจากความสามารถฟื้นฟู"
         },
         "hp": {
-          "label": "โบนัส HP",
-          "hint": "HP ที่เพิ่มให้สิ่งมีชีวิต นอกเหนือจากค่าใน statblock"
+          "label": "โบนัสพลังชีวิต",
+          "hint": "พลังชีวิตที่เพิ่มให้สิ่งมีชีวิต นอกเหนือจากค่าในบล็อกค่าสถานะ"
         },
         "saveDamage": {
           "label": "โบนัสความเสียหายแบบเซฟ",
@@ -5278,7 +5278,7 @@
       },
       "creatureSizes": {
         "label": "ขนาดสิ่งมีชีวิต",
-        "hint": "สิ่งมีชีวิตและ token ที่อัญเชิญจะเปลี่ยนเป็นขนาดนี้ ถ้าเลือกหลายขนาด ผู้เล่นเลือกได้ตอนอัญเชิญ"
+        "hint": "สิ่งมีชีวิตและโทเคนที่อัญเชิญจะเปลี่ยนเป็นขนาดนี้ ถ้าเลือกหลายขนาด ผู้เล่นเลือกได้ตอนอัญเชิญ"
       },
       "creatureTypes": {
         "label": "ประเภทสิ่งมีชีวิต",
@@ -5289,13 +5289,13 @@
           "label": "ค่าโจมตีคงที่"
         },
         "save": {
-          "label": "DC เซฟคงที่"
+          "label": "ค่ายากเซฟคงที่"
         }
       },
       "match": {
         "ability": {
           "label": "ใช้ความสามารถตาม",
-          "hint": "ความสามารถที่ใช้เมื่อปรับค่าโจมตีและ DC เซฟให้ตรงกัน"
+          "hint": "ความสามารถที่ใช้เมื่อปรับค่าโจมตีและค่ายากเซฟให้ตรงกัน"
         },
         "attacks": {
           "label": "ใช้ค่าโจมตีตามผู้อัญเชิญ",
@@ -5310,8 +5310,8 @@
           "hint": "ปรับความชำนาญของสิ่งมีชีวิตที่อัญเชิญให้เท่ากับของผู้อัญเชิญ"
         },
         "saves": {
-          "label": "ใช้ DC เซฟตามผู้อัญเชิญ",
-          "hint": "ปรับ DC เซฟในความสามารถของสิ่งมีชีวิตที่อัญเชิญให้เท่ากับของผู้อัญเชิญ"
+          "label": "ใช้ค่ายากเซฟตามผู้อัญเชิญ",
+          "hint": "ปรับค่ายากเซฟในความสามารถของสิ่งมีชีวิตที่อัญเชิญให้เท่ากับของผู้อัญเชิญ"
         }
       },
       "profiles": {
@@ -5321,8 +5321,8 @@
           },
           "cr": {
             "label": "ระดับความท้าทาย",
-            "abbr": "CR",
-            "hint": "CR สูงสุดของสิ่งมีชีวิตที่อัญเชิญ"
+            "abbr": "ค่าท้าทาย",
+            "hint": "ค่าท้าทายสูงสุดของสิ่งมีชีวิตที่อัญเชิญ"
           },
           "level": {
             "label": "ขีดจำกัดเลเวล",
@@ -5351,13 +5351,13 @@
       "summon": {
         "label": "รายละเอียดการอัญเชิญ",
         "identifier": {
-          "label": "Identifier คลาส",
-          "hint": "Identifier ที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดสำหรับขีดจำกัดเลเวลของโปรไฟล์"
+          "label": "รหัสอ้างอิงคลาส",
+          "hint": "รหัสอ้างอิงที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดสำหรับขีดจำกัดเลเวลของโปรไฟล์"
         },
         "mode": {
           "label": "โหมด",
           "hint": "กำหนดวิธีระบุสิ่งมีชีวิตที่จะอัญเชิญ",
-          "CR": "ตาม Challenge Rating และประเภท",
+          "CR": "ตามระดับความท้าทายและประเภท",
           "Direct": "ลิงก์ตรง"
         },
         "prompt": {
@@ -5366,8 +5366,8 @@
         }
       },
       "tempHP": {
-        "label": "HP ชั่วคราว",
-        "hint": "ให้ HP ชั่วคราวแก่สิ่งมีชีวิตที่อัญเชิญ แทนที่ HP ชั่วคราวเดิม"
+        "label": "พลังชีวิตชั่วคราว",
+        "hint": "ให้พลังชีวิตชั่วคราวแก่สิ่งมีชีวิตที่อัญเชิญ แทนที่พลังชีวิตชั่วคราวเดิม"
       }
     },
     "Action": {
@@ -5377,7 +5377,7 @@
     },
     "CreatureChanges": {
       "Label": "การเปลี่ยนแปลงสิ่งมีชีวิต",
-      "Hint": "การเปลี่ยนแปลงที่จะใส่ให้สิ่งมีชีวิตที่อัญเชิญ การอ้างอิง @ ในสูตรด้านล่างจะใช้ค่าของผู้อัญเชิญ อ้างค่าของสิ่งที่อัญเชิญได้ด้วย @summon (เช่น @summon.attributes.hd.max เพื่ออ้างจำนวน hit dice ของสิ่งมีชีวิต)"
+      "Hint": "การเปลี่ยนแปลงที่จะใส่ให้สิ่งมีชีวิตที่อัญเชิญ การอ้างอิง @ ในสูตรด้านล่างจะใช้ค่าของผู้อัญเชิญ อ้างค่าของสิ่งที่อัญเชิญได้ด้วย @summon (เช่น @summon.attributes.hd.max เพื่ออ้างจำนวนลูกเต๋าพลังชีวิตของสิ่งมีชีวิต)"
     },
     "DamageChanges": {
       "Label": "การเปลี่ยนแปลงความเสียหาย"
@@ -5393,7 +5393,7 @@
         "Create": "สร้างโปรไฟล์",
         "Delete": "ลบโปรไฟล์"
       },
-      "ChallengeRatingLabel": "Challenge Rating {cr} หรือต่ำกว่า",
+      "ChallengeRatingLabel": "ระดับความท้าทาย {cr} หรือต่ำกว่า",
       "DropHint": "ลากสิ่งมีชีวิตมาวางที่นี่",
       "Empty": "คลิกปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้างโปรไฟล์",
       "EmptyDrop": "คลิกปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้างโปรไฟล์ หรือลากสิ่งมีชีวิตที่จะอัญเชิญมาวางที่นี่"
@@ -5408,7 +5408,7 @@
       "NoOwnership": "ต้องเป็นเจ้าของ '{actor}' จึงจะอัญเชิญได้",
       "NoProfile": "ไม่พบโปรไฟล์อัญเชิญ {profileId} ใน '{item}'",
       "PlaceTokens": "วางสิ่งที่อัญเชิญลงฉากไม่สำเร็จ",
-      "Wildcard": "ต้องมีสิทธิ์ 'Use File Browser' จึงจะอัญเชิญสิ่งมีชีวิตที่ใช้ภาพแบบ wildcard ได้"
+      "Wildcard": "ต้องมีสิทธิ์ 'ใช้ตัวเลือกไฟล์' จึงจะอัญเชิญสิ่งมีชีวิตที่ใช้ภาพแบบสุ่ม (ไวลด์การ์ด) ได้"
     }
   },
   "DND5E.Summoning": {
@@ -5492,7 +5492,7 @@
         },
         "override": {
           "label": "กำหนดเป้าเอง",
-          "hint": "ใช้ค่าเป้าเหล่านี้แทนค่าของไอเทมเมื่อใช้ activity นี้"
+          "hint": "ใช้ค่าเป้าเหล่านี้แทนค่าของไอเทมเมื่อใช้แอคทิวิตีนี้"
         },
         "prompt": {
           "label": "ถามให้วางเทมเพลตพื้นที่",
@@ -5747,7 +5747,7 @@
         "hint": "ตั้งระยะเทเลพอร์ตสูงสุด",
         "override": {
           "label": "กำหนดเอง",
-          "hint": "ไม่ใช้ระยะปกติของ activity แล้วตั้งระยะเทเลพอร์ตสูงสุดเอง"
+          "hint": "ไม่ใช้ระยะปกติของแอคทิวิตี แล้วตั้งระยะเทเลพอร์ตสูงสุดเอง"
         },
         "units": {
           "label": "หน่วยระยะทาง"
@@ -5801,7 +5801,7 @@
       "LightDimRadius": "รัศมีแสงสลัว"
     },
     "LockScale": {
-      "Hint": "ไม่ปรับสเกลโทเคน ถ้าขนาดของ Actor เป็น Small",
+      "Hint": "ไม่ปรับสเกลโทเคน ถ้าขนาดของตัวละครเป็นเล็ก",
       "Label": "ล็อกสเกล"
     },
     "LockSize": {
@@ -5832,7 +5832,7 @@
               "label": "ผลทอยเช็กเครื่องมือต่ำสุด"
             },
             "mode": {
-              "label": "โหมด Advantage เช็กเครื่องมือ"
+              "label": "โหมดได้เปรียบเช็กเครื่องมือ"
             }
           }
         }
@@ -5885,9 +5885,9 @@
     },
     "Condition": {
       "Immunity": {
-        "one": "immunity ต่อสภาวะ",
-        "other": "immunity ต่อสภาวะ",
-        "title": "immunity ต่อสภาวะ"
+        "one": "ภูมิคุ้มกันสภาวะ",
+        "other": "ภูมิคุ้มกันสภาวะ",
+        "title": "ภูมิคุ้มกันสภาวะ"
       }
     },
     "Choose": {
@@ -5900,9 +5900,9 @@
     "Chosen": "คุณลักษณะที่เลือก",
     "Damage": {
       "Immunity": {
-        "one": "immunity ต่อความเสียหาย",
-        "other": "immunity ต่อความเสียหาย",
-        "title": "immunity ต่อความเสียหาย"
+        "one": "ภูมิคุ้มกันความเสียหาย",
+        "other": "ภูมิคุ้มกันความเสียหาย",
+        "title": "ภูมิคุ้มกันความเสียหาย"
       },
       "Modification": {
         "one": "ปรับความเสียหาย",
@@ -5910,14 +5910,14 @@
         "title": "ปรับความเสียหาย"
       },
       "Resistance": {
-        "one": "resistance ต่อความเสียหาย",
-        "other": "resistance ต่อความเสียหาย",
-        "title": "resistance ต่อความเสียหาย"
+        "one": "ต้านทานความเสียหาย",
+        "other": "ต้านทานความเสียหาย",
+        "title": "ต้านทานความเสียหาย"
       },
       "Vulnerability": {
-        "one": "vulnerability ต่อความเสียหาย",
-        "other": "vulnerability ต่อความเสียหาย",
-        "title": "vulnerability ต่อความเสียหาย"
+        "one": "แพ้ทางความเสียหาย",
+        "other": "แพ้ทางความเสียหาย",
+        "title": "แพ้ทางความเสียหาย"
       }
     },
     "Generic": {
@@ -5936,9 +5936,9 @@
       "title": "ความชำนาญทอยเซฟ"
     },
     "Skill": {
-      "one": "ความชำนาญ skill",
-      "other": "ความชำนาญ skill",
-      "title": "ความชำนาญ skill"
+      "one": "ความชำนาญทักษะ",
+      "other": "ความชำนาญทักษะ",
+      "title": "ความชำนาญทักษะ"
     },
     "Tool": {
       "one": "ความชำนาญเครื่องมือ",
@@ -5965,8 +5965,8 @@
         "element": {
           "cr": {
             "label": "ระดับความท้าทาย",
-            "abbr": "CR",
-            "hint": "CR สูงสุดของสิ่งมีชีวิตต้นแบบ"
+            "abbr": "ค่าท้าทาย",
+            "hint": "ค่าท้าทายสูงสุดของสิ่งมีชีวิตต้นแบบ"
           },
           "level": {
             "label": "จำกัดเลเวล",
@@ -5995,7 +5995,7 @@
             "label": "ประเภทสิ่งมีชีวิต"
           },
           "uuid": {
-            "label": "Actor ที่ลิงก์"
+            "label": "ตัวละครที่ลิงก์"
           }
         },
         "label": "โปรไฟล์การแปลงร่าง"
@@ -6011,13 +6011,13 @@
           "label": "ไม่มีร่าง"
         },
         "identifier": {
-          "label": "Identifier ของคลาส",
-          "hint": "Identifier ที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดคลาสหนึ่งในการจำกัดเลเวลของโปรไฟล์"
+          "label": "รหัสอ้างอิงของคลาส",
+          "hint": "รหัสอ้างอิงที่ใช้ตัดสินว่าจะใช้เลเวลตัวละครหรือเลเวลของคลาสใดคลาสหนึ่งในการจำกัดเลเวลของโปรไฟล์"
         },
         "mode": {
           "label": "โหมด",
           "hint": "กำหนดวิธีคิดการเปลี่ยนแปลงตอนแปลงร่าง",
-          "CR": "ค่าสถานะสิ่งมีชีวิต (ตาม Challenge Rating)",
+          "CR": "ค่าสถานะสิ่งมีชีวิต (ตามระดับความท้าทาย)",
           "Direct": "ค่าสถานะสิ่งมีชีวิต (ลิงก์ตรง)",
           "Form": "เลือกร่าง"
         },
@@ -6026,7 +6026,7 @@
         }
       }
     },
-    "Hint": "เปลี่ยน Actor โดยใช้ค่าสถานะของอีกตัว",
+    "Hint": "เปลี่ยนตัวละครโดยใช้ค่าสถานะของอีกตัว",
     "NoForm": "ไม่มีร่าง",
     "Preset": {
       "Appearance": {
@@ -6046,7 +6046,7 @@
         "Create": "สร้างโปรไฟล์",
         "Delete": "ลบโปรไฟล์"
       },
-      "ChallengeRatingLabel": "Challenge Rating {cr} หรือต่ำกว่า",
+      "ChallengeRatingLabel": "ระดับความท้าทาย {cr} หรือต่ำกว่า",
       "DropHint": "ลากสิ่งมีชีวิตมาวางที่นี่",
       "Empty": "คลิกปุ่ม <i class=\"fas fa-plus\"></i> ด้านบนเพื่อสร้างโปรไฟล์",
       "Label": "โปรไฟล์การแปลงร่าง"
@@ -6075,12 +6075,12 @@
           "Label": "เอฟเฟกต์จากความสามารถ"
         },
         "Origin": {
-          "Hint": "เก็บเอฟเฟกต์ที่สร้างบน Actor ต้นทางนี้โดยตรง",
-          "Label": "Actor นี้"
+          "Hint": "เก็บเอฟเฟกต์ที่สร้างบนตัวละครต้นทางนี้โดยตรง",
+          "Label": "ตัวละครนี้"
         },
         "OtherOrigin": {
-          "Hint": "เก็บเอฟเฟกต์ที่ Actor อื่นใส่ให้",
-          "Label": "Actor อื่น"
+          "Hint": "เก็บเอฟเฟกต์ที่ตัวละครอื่นใส่ให้",
+          "Label": "ตัวละครอื่น"
         },
         "Spell": {
           "Label": "เอฟเฟกต์จากคาถา"
@@ -6091,7 +6091,7 @@
           "label": "เอฟเฟกต์"
         },
         "keep": {
-          "hint": "รายละเอียดเหล่านี้จะคงไว้จาก Actor ต้นทาง",
+          "hint": "รายละเอียดเหล่านี้จะคงไว้จากตัวละครต้นทาง",
           "label": "คงไว้"
         },
         "merge": {
@@ -6099,19 +6099,19 @@
           "label": "รวม"
         },
         "minimumAC": {
-          "hint": "สูตรกำหนด AC ของร่างที่แปลง ถ้า AC ของ Actor เป้าไม่สูงกว่าอยู่แล้ว",
-          "label": "AC ขั้นต่ำ"
+          "hint": "สูตรกำหนดค่าเกราะของร่างที่แปลง ถ้าค่าเกราะของตัวละครเป้าไม่สูงกว่าอยู่แล้ว",
+          "label": "ค่าเกราะขั้นต่ำ"
         },
         "other": {
           "label": "ตัวเลือกอื่น"
         },
         "spellLists": {
-          "hint": "คาถาในรายการคาถาเหล่านี้จะคงไว้ ถ้า Actor มีไอเทมที่ตรงกัน",
+          "hint": "คาถาในรายการคาถาเหล่านี้จะคงไว้ ถ้าตัวละครมีไอเทมที่ตรงกัน",
           "label": "รายการคาถาที่คงไว้"
         },
         "tempFormula": {
-          "hint": "สูตร HP ชั่วคราวที่จะได้เมื่อแปลงร่าง",
-          "label": "สูตร HP ชั่วคราว"
+          "hint": "สูตรพลังชีวิตชั่วคราวที่จะได้เมื่อแปลงร่าง",
+          "label": "สูตรพลังชีวิตชั่วคราว"
         },
         "transformTokens": {
           "label": "แปลงโทเคน"
@@ -6134,24 +6134,24 @@
           "Label": "ความชำนาญอุปกรณ์"
         },
         "Health": {
-          "Label": "HP และ Hit Dice"
+          "Label": "พลังชีวิตและลูกเต๋าพลังชีวิต"
         },
         "Languages": {
           "Label": "ภาษา"
         },
         "Mental": {
-          "Hint": "คงค่า Intelligence, Wisdom และ Charisma",
+          "Hint": "คงค่าสติปัญญา ปัญญาญาณ และเสน่ห์",
           "Label": "ค่าความสามารถด้านจิตใจ"
         },
         "Physical": {
-          "Hint": "คงค่า Strength, Dexterity และ Constitution",
+          "Hint": "คงค่าพละกำลัง ความคล่องแคล่ว และความอึด",
           "Label": "ค่าความสามารถด้านร่างกาย"
         },
         "Proficiency": {
           "Label": "โบนัสความชำนาญ"
         },
         "Resistances": {
-          "Label": "resistance ต่อความเสียหาย"
+          "Label": "ต้านทานความเสียหาย"
         },
         "Saves": {
           "Label": "ความชำนาญทอยเซฟ"
@@ -6161,13 +6161,13 @@
           "Label": "ตัวเอง"
         },
         "Skills": {
-          "Label": "ความชำนาญ skill"
+          "Label": "ความชำนาญทักษะ"
         },
         "Spells": {
           "Label": "คาถา"
         },
         "TempHP": {
-          "Label": "HP ชั่วคราว"
+          "Label": "พลังชีวิตชั่วคราว"
         },
         "Vision": {
           "Label": "การมองเห็น"
@@ -6178,17 +6178,17 @@
           "Label": "ความชำนาญทอยเซฟ"
         },
         "Skills": {
-          "Label": "ความชำนาญ skill"
+          "Label": "ความชำนาญทักษะ"
         }
       }
     },
     "TemporaryClass": "คลาสชั่วคราว",
     "Title": "แปลงร่าง",
     "Warning": {
-      "NoOwnership": "คุณไม่มีสิทธิ์แปลงร่าง Actor นี้",
+      "NoOwnership": "คุณไม่มีสิทธิ์แปลงร่างตัวละครนี้",
       "NoPermission": "ผู้เล่นยังไม่ได้รับสิทธิ์แปลงร่าง",
-      "OriginalActor": "ไม่พบ Actor เดิมที่มี ID '{reference}'",
-      "SourceActor": "ไม่พบ Actor ที่จะแปลงร่างเป็น"
+      "OriginalActor": "ไม่พบตัวละครเดิมที่มีรหัส '{reference}'",
+      "SourceActor": "ไม่พบตัวละครที่จะแปลงร่างเป็น"
     }
   },
   "DND5E.TRAVEL": {
@@ -6249,12 +6249,12 @@
   "DND5E.UNITS": {
     "DISTANCE": {
       "Foot": {
-        "Abbreviation": "ft",
+        "Abbreviation": "ฟุต",
         "Label": "ฟุต",
         "Template": "ฟุต"
       },
       "Kilometer": {
-        "Abbreviation": "km",
+        "Abbreviation": "กม.",
         "Label": "กิโลเมตร",
         "Template": "กิโลเมตร"
       },
@@ -6265,7 +6265,7 @@
         "Template": "เมตร"
       },
       "Mile": {
-        "Abbreviation": "mi",
+        "Abbreviation": "ไมล์",
         "Label": "ไมล์",
         "Template": "ไมล์"
       }
@@ -6312,13 +6312,13 @@
     },
     "TRAVEL": {
       "Kilometer": {
-        "AbbreviationHour": "km/h",
-        "AbbreviationDay": "km/วัน",
+        "AbbreviationHour": "กม./ชม.",
+        "AbbreviationDay": "กม./วัน",
         "Label": "กิโลเมตร"
       },
       "Label": "หน่วยการเดินทาง",
       "Mile": {
-        "AbbreviationDay": "mi/วัน",
+        "AbbreviationDay": "ไมล์/วัน",
         "AbbreviationHour": "ไมล์/ชม.",
         "Label": "ไมล์"
       }
@@ -6327,7 +6327,7 @@
       "Label": "หน่วยปริมาตร",
       "CubicFoot": {
         "Label": "ลูกบาศก์ฟุต",
-        "Abbreviation": "ft³",
+        "Abbreviation": "ลบ.ฟุต",
         "Counted": {
           "narrow": {
             "one": "{number} ลบ.ฟุต",
@@ -6352,7 +6352,7 @@
       "Label": "หน่วยน้ำหนัก",
       "Kilogram": {
         "Label": "กิโลกรัม",
-        "Abbreviation": "kg"
+        "Abbreviation": "กก."
       },
       "Megagram": {
         "Label": "ตัน (เมตริก)",
@@ -6374,11 +6374,11 @@
       },
       "Pound": {
         "Label": "ปอนด์",
-        "Abbreviation": "lb"
+        "Abbreviation": "ปอนด์"
       },
       "Ton": {
         "Label": "ตัน",
-        "Abbreviation": "tn",
+        "Abbreviation": "ตัน",
         "Counted": {
           "narrow": {
             "one": "{number} ตัน",
@@ -6424,7 +6424,7 @@
         },
         "recovery": {
           "label": "การฟื้นจำนวนครั้ง",
-          "hint": "รูปแบบการฟื้นจำนวนครั้งของ activity นี้",
+          "hint": "รูปแบบการฟื้นจำนวนครั้งของแอคทิวิตีนี้",
           "FIELDS": {
             "period": {
               "label": "ช่วงเวลาฟื้น",
@@ -6469,11 +6469,11 @@
         },
         "LongRest": {
           "Label": "พักยาว",
-          "Abbreviation": "LR"
+          "Abbreviation": "พักยาว"
         },
         "ShortRest": {
           "Label": "พักสั้น",
-          "Abbreviation": "SR"
+          "Abbreviation": "พักสั้น"
         },
         "Turn": {
           "Label": "ทุกเทิร์น"
@@ -6522,7 +6522,7 @@
         }
       }
     },
-    "Hint": "ทอยอะไรก็ได้ หรือระบุว่าทำแอคชันอื่นที่ไม่มี activity ประเภทอื่นรองรับ",
+    "Hint": "ทอยอะไรก็ได้ หรือระบุว่าทำแอคชันอื่นที่ไม่มีแอคทิวิตีประเภทอื่นรองรับ",
     "Title": "ใช้"
   },
   "DND5E.Value": "ค่า",
@@ -6625,7 +6625,7 @@
     "Mishap": {
       "label": "อุบัติเหตุ",
       "Threshold": {
-        "abbr": "MT",
+        "abbr": "เกณฑ์อุบัติเหตุ",
         "label": "เกณฑ์อุบัติเหตุ"
       }
     },
@@ -6639,18 +6639,18 @@
           "label": "ลูกเรือ"
         },
         "hp": {
-          "label": "HP",
+          "label": "พลังชีวิต",
           "conditions": {
-            "label": "เงื่อนไขตาม HP"
+            "label": "เงื่อนไขตามพลังชีวิต"
           },
           "dt": {
             "label": "เกณฑ์ความเสียหาย"
           },
           "max": {
-            "label": "HP สูงสุด"
+            "label": "พลังชีวิตสูงสุด"
           },
           "value": {
-            "label": "HP ปัจจุบัน"
+            "label": "พลังชีวิตปัจจุบัน"
           }
         },
         "speed": {
@@ -6665,7 +6665,7 @@
     },
     "Option": {
       "Abilities": "แสดงค่าความสามารถ",
-      "Initiative": "แสดง Initiative",
+      "Initiative": "แสดงลำดับการเล่น",
       "Quality": "แสดงคุณภาพ"
     },
     "Tabs": {
@@ -6690,13 +6690,13 @@
   },
   "DND5E.Vehicle": "ยานพาหนะ",
   "DND5E.Versatile": "ถือได้สองแบบ",
-  "DND5E.VersatileDamage": "ความเสียหาย Versatile",
-  "DND5E.VsDC": "เทียบ DC",
+  "DND5E.VersatileDamage": "ความเสียหายใช้ได้สองแบบ",
+  "DND5E.VsDC": "เทียบค่ายาก",
   "DND5E.Vulnerabilities": "แพ้ทาง",
-  "DND5E.WarnBadACFormula": "คำนวณสูตร AC \"{formula}\" ไม่ได้",
-  "DND5E.WarnCantAddMultipleAdvancements": "ตอนนี้ยังเพิ่มไอเทมที่มี advancement หลายชิ้นให้ Actor พร้อมกันไม่ได้ กรุณาเพิ่มทีละชิ้น",
-  "DND5E.WarnMultipleArmor": "สวมเกราะมากกว่า 1 ชุด ค่า AC อาจคำนวณผิด",
-  "DND5E.WarnMultipleShields": "ถือโล่มากกว่า 1 อัน ค่า AC อาจคำนวณผิด",
+  "DND5E.WarnBadACFormula": "คำนวณสูตรค่าเกราะ \"{formula}\" ไม่ได้",
+  "DND5E.WarnCantAddMultipleAdvancements": "ตอนนี้ยังเพิ่มไอเทมที่มีการเลื่อนขั้นหลายชิ้นให้ตัวละครพร้อมกันไม่ได้ กรุณาเพิ่มทีละชิ้น",
+  "DND5E.WarnMultipleArmor": "สวมเกราะมากกว่า 1 ชุด ค่าเกราะอาจคำนวณผิด",
+  "DND5E.WarnMultipleShields": "ถือโล่มากกว่า 1 อัน ค่าเกราะอาจคำนวณผิด",
   "DND5E.WEAPON": {
     "FIELDS": {
       "ammunition": {
@@ -6706,7 +6706,7 @@
       },
       "armor": {
         "value": {
-          "label": "AC"
+          "label": "ค่าเกราะ"
         }
       },
       "damage": {
@@ -6750,7 +6750,7 @@
       },
       "mastery": {
         "label": "ท่าเฉพาะอาวุธ",
-        "hint": "ความสามารถพิเศษของอาวุธ ปลดล็อกให้ตัวละครที่มี Weapon Mastery หรือความสามารถที่เกี่ยวข้อง"
+        "hint": "ความสามารถพิเศษของอาวุธ ปลดล็อกให้ตัวละครที่มีความเชี่ยวชาญอาวุธหรือความสามารถที่เกี่ยวข้อง"
       }
     },
     "Mastery": {
@@ -6768,24 +6768,24 @@
   },
   "DND5E.WeaponCategory": "อาวุธ {category}",
   "DND5E.WeaponImprov": "อาวุธจำเป็น",
-  "DND5E.WeaponMartialM": "อาวุธ Martial ระยะประชิด",
+  "DND5E.WeaponMartialM": "อาวุธชั้นสูงระยะประชิด",
   "DND5E.WeaponMartialProficiency": "อาวุธสงคราม",
-  "DND5E.WeaponMartialR": "อาวุธ Martial ระยะไกล",
+  "DND5E.WeaponMartialR": "อาวุธชั้นสูงระยะไกล",
   "DND5E.WeaponNatural": "อาวุธธรรมชาติ",
   "DND5E.WeaponSiege": "อาวุธล้อมเมือง",
-  "DND5E.WeaponSimpleM": "อาวุธ Simple ระยะประชิด",
+  "DND5E.WeaponSimpleM": "อาวุธพื้นฐานระยะประชิด",
   "DND5E.WeaponSimpleProficiency": "อาวุธพื้นฐาน",
-  "DND5E.WeaponSimpleR": "อาวุธ Simple ระยะไกล",
+  "DND5E.WeaponSimpleR": "อาวุธพื้นฐานระยะไกล",
   "DND5E.Weight": "น้ำหนัก",
   "DND5E.WELCOME": {
     "Button": "หน้าต้อนรับ",
     "Message": {
-      "Bugs": "<p>เจอบั๊กไหม ขอความช่วยเหลือจากชุมชนได้ที่ <a href=\"{discord}\">Discord ทางการ</a> หรือแจ้งปัญหาที่ <a href=\"{issues}\">issue tracker</a> ของระบบ</p>",
+      "Bugs": "<p>เจอบั๊กไหม ขอความช่วยเหลือจากชุมชนได้ที่ <a href=\"{discord}\">Discord ทางการ</a> หรือแจ้งปัญหาที่ <a href=\"{issues}\">หน้าแจ้งปัญหา</a> ของระบบ</p>",
       "Changes": "<p>ดู<a href=\"{changes}\">สิ่งที่เปลี่ยน</a>ในเวอร์ชันล่าสุด</p>",
       "Content": "<p>ไปที่แท็บ <strong>เนื้อหาทางการ</strong> เพื่อดูว่ามีหนังสือ D&D 5e เล่มไหนบ้าง และเปิดใช้ในโลกนี้</p>",
-      "Documentation": "<p>ดู <a href=\"{wiki}\">Documentation Wiki</a> สำหรับวิธีใช้ระบบโดยละเอียด</p>",
-      "Introduction": "<p>ยินดีต้อนรับสู่ระบบเกมทางการของ <strong>Dungeons & Dragons Fifth Edition</strong></p>",
-      "MoreContent": "<p>หาเนื้อหา Dungeons & Dragons Fifth Edition เพิ่มได้ที่ <a href=\"{marketplace}\">Foundry VTT Marketplace</a> ทางการ</p>"
+      "Documentation": "<p>ดู <a href=\"{wiki}\">วิกิคู่มือ</a> สำหรับวิธีใช้ระบบโดยละเอียด</p>",
+      "Introduction": "<p>ยินดีต้อนรับสู่ระบบเกมทางการของ <strong>Dungeons & Dragons ฉบับที่ 5</strong></p>",
+      "MoreContent": "<p>หาเนื้อหา Dungeons & Dragons ฉบับที่ 5 เพิ่มได้ที่ <a href=\"{marketplace}\">ร้านค้า Foundry VTT</a> ทางการ</p>"
     },
     "Module": {
       "Enabled": "เปิดใช้แล้ว",
@@ -6831,21 +6831,21 @@
     "DamageExtended": "<em>ถ้าโดน:</em> {damage}",
     "DamageLong": "ความเสียหาย {damage}",
     "DamageShort": "{formula} ความเสียหาย {type}",
-    "DC": "{check} ความยาก DC {dc}",
-    "DCPassiveShort": "{check} ค่าติดตัว ความยาก DC {dc}",
-    "DCPassiveLong": "ค่า passive {check} ตั้งแต่ {dc} ขึ้นไป",
+    "DC": "{check} ค่ายาก {dc}",
+    "DCPassiveShort": "{check} ค่าติดตัว ค่ายาก {dc}",
+    "DCPassiveLong": "ค่าติดตัว {check} ตั้งแต่ {dc} ขึ้นไป",
     "ItemActivity": "{item} (ใช้ {activity})",
-    "NoActorWarning": "ไม่พบ Actor ที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
+    "NoActorWarning": "ไม่พบตัวละครที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
     "PassiveShort": "{check} ค่าติดตัว",
-    "PassiveLong": "ค่า passive {check}",
+    "PassiveLong": "ค่าติดตัว {check}",
     "RequestRoll": "ขอให้ทอย",
     "RollRequest": "คำขอให้ทอย",
     "SaveShort": "เซฟ {save}",
     "SaveLong": "ทอยเซฟ {save}",
     "SpecificCheck": "เช็ก {ability} ({type})",
     "Warning": {
-      "NoActivityOnItem": "{item} ของ {actor} ไม่มี Activity ชื่อ {activity}",
-      "NoActor": "ไม่พบ Actor ที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
+      "NoActivityOnItem": "{item} ของ {actor} ไม่มีแอคทิวิตีชื่อ {activity}",
+      "NoActor": "ไม่พบตัวละครที่เลือกหรือที่กำหนดไว้สำหรับทอยครั้งนี้",
       "NoItemOnActor": "{actor} ไม่มีไอเทมชื่อ {item}"
     }
   },
@@ -6869,8 +6869,8 @@
     "Quote": "คำพูดเด่น",
     "Reference": "อ้างอิง",
     "Save": "ทอยเซฟ",
-    "Skill": "เช็ก skill",
-    "VTTAdvice": "คำแนะนำ VTT"
+    "Skill": "เช็กทักษะ",
+    "VTTAdvice": "คำแนะนำสำหรับโต๊ะเกมออนไลน์"
   },
   "EFFECT.DND5E": {
     "StatusAntimagic": "ต้านเวทมนตร์",
@@ -6878,7 +6878,7 @@
     "StatusBloodied": "บาดเจ็บหนัก",
     "StatusBurning": "ติดไฟ",
     "StatusBurrowing": "ขุดดิน",
-    "StatusConcentrating": "กำลัง Concentration",
+    "StatusConcentrating": "กำลังใช้สมาธิ",
     "StatusCursed": "ถูกสาป",
     "StatusDead": "ตาย",
     "StatusDehydration": "ขาดน้ำ",
@@ -6917,8 +6917,8 @@
             "hint": "ข้อความเพิ่มเติมที่แสดงใต้ส่วนอุปกรณ์เริ่มต้น"
           },
           "additionalHitPoints": {
-            "label": "คำอธิบาย HP เพิ่มเติม",
-            "hint": "ข้อความเพิ่มเติมที่แสดงใต้ส่วน HP ที่สร้างอัตโนมัติ"
+            "label": "คำอธิบายพลังชีวิตเพิ่มเติม",
+            "hint": "ข้อความเพิ่มเติมที่แสดงใต้ส่วนพลังชีวิตที่สร้างอัตโนมัติ"
           },
           "additionalTraits": {
             "label": "คำอธิบายความชำนาญเพิ่มเติม",
@@ -6938,7 +6938,7 @@
         },
         "style": {
           "label": "รูปแบบ",
-          "hint": "บังคับให้หน้าใช้รูปแบบ modern หรือ legacy แทนรูปแบบที่คลาสกำหนด"
+          "hint": "บังคับให้หน้าใช้รูปแบบฉบับใหม่หรือฉบับเดิม แทนรูปแบบที่คลาสกำหนด"
         },
         "subclassHeader": {
           "label": "หัวข้อซับคลาส"
@@ -6951,21 +6951,21 @@
       "EquipmentDescription": "คุณเริ่มต้นด้วยอุปกรณ์ต่อไปนี้ เพิ่มจากอุปกรณ์ที่ได้จากภูมิหลัง:",
       "Features": {
         "DescriptionLegacy": "ในฐานะ {lowercaseName} คุณได้ความสามารถคลาสต่อไปนี้ ซึ่งสรุปไว้ในตาราง {name}",
-        "DescriptionModern": "ในฐานะ {name} คุณได้ความสามารถคลาสต่อไปนี้เมื่อถึงเลเวล {name} ที่ระบุ ความสามารถเหล่านี้อยู่ในตาราง {name} Features",
+        "DescriptionModern": "ในฐานะ {name} คุณได้ความสามารถคลาสต่อไปนี้เมื่อถึงเลเวล {name} ที่ระบุ ความสามารถเหล่านี้อยู่ในตารางความสามารถ{name}",
         "Header": "ความสามารถคลาส",
         "Name": "เลเวล {level}: {name}"
       },
       "HitPoints": {
-        "Header": "HP",
-        "HitDiceLegacy": "<strong>Hit Dice:</strong> {dice} ต่อเลเวล {class}",
+        "Header": "พลังชีวิต",
+        "HitDiceLegacy": "<strong>ลูกเต๋าพลังชีวิต:</strong> {dice} ต่อเลเวล {class}",
         "HitDiceModern": "{dice} ต่อเลเวล {class}",
-        "Level1": "<strong>HP ที่เลเวล 1:</strong> {max} + ค่าปรับ Constitution ของคุณ",
-        "LevelX": "<strong>HP ที่เลเวลสูงขึ้น:</strong> {dice} (หรือ {average}) + ค่าปรับ Constitution ของคุณ ต่อเลเวล {class} หลังเลเวล 1"
+        "Level1": "<strong>พลังชีวิตที่เลเวล 1:</strong> {max} + ค่าปรับความอึดของคุณ",
+        "LevelX": "<strong>พลังชีวิตที่เลเวลสูงขึ้น:</strong> {dice} (หรือ {average}) + ค่าปรับความอึดของคุณ ต่อเลเวล {class} หลังเลเวล 1"
       },
       "ItemHint": "ลากคลาสมาวางที่นี่",
       "NoValidClass": "ยังไม่ได้เลือกคลาสที่ใช้ได้ กดปุ่มแก้ไขเพื่อเพิ่มคลาส",
       "OptionalFeaturesCaption": "ความสามารถคลาสเสริม",
-      "OptionalFeaturesDescription": "ส่วนต่อไปนี้เป็นความสามารถเสริมของ {class} ไม่ได้รับอัตโนมัติ เลือกได้หนึ่ง บางส่วน หรือทั้งหมดตามที่ DM อนุญาต",
+      "OptionalFeaturesDescription": "ส่วนต่อไปนี้เป็นความสามารถเสริมของ {class} ไม่ได้รับอัตโนมัติ เลือกได้หนึ่ง บางส่วน หรือทั้งหมดตามที่ผู้คุมเกมอนุญาต",
       "SpellSlotLevel": "ระดับช่อง",
       "SpellSlots": "ช่องคาถา",
       "SpellSlotsPerSpellLevel": "ช่องคาถาต่อระดับคาถา",
@@ -6994,7 +6994,7 @@
         "None": "ไม่จัดกลุ่ม",
         "School": "ตามสำนักเวท"
       },
-      "IdentifierHint": "Identifier ควรตรงกับที่กำหนดในเอกสารที่เกี่ยวข้อง (ถ้ามี) เช่น ถ้าสร้างรายการคาถาของคลาส Wizard ให้ใช้ identifier 'wizard'",
+      "IdentifierHint": "รหัสอ้างอิงควรตรงกับที่กำหนดในเอกสารที่เกี่ยวข้อง (ถ้ามี) เช่น ถ้าสร้างรายการคาถาของคลาสพ่อมด ให้ใช้รหัสอ้างอิง 'wizard'",
       "Type": {
         "Label": "ประเภทรายการคาถา",
         "Other": "ไม่จัดหมวด"
@@ -7019,7 +7019,7 @@
         },
         "style": {
           "label": "รูปแบบ",
-          "hint": "บังคับให้หน้าใช้รูปแบบ modern หรือ legacy แทนรูปแบบที่ซับคลาสกำหนด"
+          "hint": "บังคับให้หน้าใช้รูปแบบฉบับใหม่หรือฉบับเดิม แทนรูปแบบที่ซับคลาสกำหนด"
         }
       },
       "ItemHint": "ลากซับคลาสมาวางที่นี่",
@@ -7028,20 +7028,20 @@
   },
   "KEYBINDINGS.DND5E.DragCopy": "บังคับคัดลอกเมื่อลากเอกสาร",
   "KEYBINDINGS.DND5E.DragMove": "บังคับย้ายเมื่อลากเอกสาร",
-  "KEYBINDINGS.DND5E.OpenCompendiumBrowser": "เปิด Compendium Browser",
-  "KEYBINDINGS.DND5E.SkipDialogAdvantage": "ข้ามหน้าต่าง (ทอยแบบ Advantage/คริติคอล)",
-  "KEYBINDINGS.DND5E.SkipDialogDisadvantage": "ข้ามหน้าต่าง (ทอยแบบ Disadvantage/ไม่คริติคอล)",
+  "KEYBINDINGS.DND5E.OpenCompendiumBrowser": "เปิดตัวค้นคลังข้อมูล",
+  "KEYBINDINGS.DND5E.SkipDialogAdvantage": "ข้ามหน้าต่าง (ทอยแบบได้เปรียบ/คริติคอล)",
+  "KEYBINDINGS.DND5E.SkipDialogDisadvantage": "ข้ามหน้าต่าง (ทอยแบบเสียเปรียบ/ไม่คริติคอล)",
   "KEYBINDINGS.DND5E.SkipDialogNormal": "ข้ามหน้าต่าง",
   "KEYBINDINGS.DND5E.ToggleSheetMode": "สลับโหมดชีต",
-  "MACRO.5eMissingTargetWarn": "Actor '{actor}' ที่คุณควบคุมไม่มี {type} ชื่อ '{name}'",
-  "MACRO.5eMultipleTargetsWarn": "Actor '{actor}' ที่คุณควบคุมมี {type} ชื่อ '{name}' มากกว่า 1 อัน จะใช้อันแรกที่พบ",
-  "MACRO.5eNoActorSelected": "ไม่พบ Actor ที่เลือกหรือที่กำหนดไว้สำหรับมาโครนี้",
+  "MACRO.5eMissingTargetWarn": "ตัวละคร '{actor}' ที่คุณควบคุมไม่มี {type} ชื่อ '{name}'",
+  "MACRO.5eMultipleTargetsWarn": "ตัวละคร '{actor}' ที่คุณควบคุมมี {type} ชื่อ '{name}' มากกว่า 1 อัน จะใช้อันแรกที่พบ",
+  "MACRO.5eNoActorSelected": "ไม่พบตัวละครที่เลือกหรือที่กำหนดไว้สำหรับมาโครนี้",
   "MACRO.5eUnownedWarn": "สร้างปุ่มมาโครได้เฉพาะไอเทมที่คุณเป็นเจ้าของ",
   "MIGRATION.DND5E": {
     "Compendium": {
-      "Failed": "ย้ายข้อมูล compendium {compendium} ไม่สำเร็จ",
-      "Migrate": "กำลังย้ายข้อมูล compendium {compendium} สำหรับเวอร์ชัน {version}",
-      "Refresh": "กำลังรีเฟรช compendium {compendium}"
+      "Failed": "ย้ายข้อมูลคลังข้อมูล {compendium} ไม่สำเร็จ",
+      "Migrate": "กำลังย้ายข้อมูลคลังข้อมูล {compendium} สำหรับเวอร์ชัน {version}",
+      "Refresh": "กำลังรีเฟรชคลังข้อมูล {compendium}"
     },
     "World": {
       "Begin": "กำลังย้ายข้อมูลระบบ D&D 5e สำหรับเวอร์ชัน {version} กรุณารอ อย่าปิดเกมหรือปิดเซิร์ฟเวอร์",
@@ -7053,14 +7053,14 @@
   },
   "SETTINGS.5eAutoCollapseCardL": "ย่อคำอธิบายในการ์ดไอเทมในแชตอัตโนมัติ",
   "SETTINGS.5eAutoCollapseCardN": "ย่อการ์ดไอเทมในแชต",
-  "SETTINGS.5eAutoSpellTemplateL": "เมื่อร่ายคาถา ให้เริ่มสร้างเทมเพลตพื้นที่ของคาถานั้นทันที ถ้ามี (ผู้เล่นต้องมีบทบาท TRUSTED ขึ้นไป)",
+  "SETTINGS.5eAutoSpellTemplateL": "เมื่อร่ายคาถา ให้เริ่มสร้างเทมเพลตพื้นที่ของคาถานั้นทันที ถ้ามี (ผู้เล่นต้องมีบทบาทผู้เล่นที่ไว้ใจขึ้นไป)",
   "SETTINGS.5eAutoSpellTemplateN": "วางเทมเพลตคาถาทุกครั้ง",
   "SETTINGS.5eNoAdvancementsN": "ปิดระบบอัตโนมัติตอนเลเวลอัป",
   "SETTINGS.5eNoAdvancementsL": "ไม่ถามตัวเลือกตอนเลเวลอัปหรือสร้างตัวละคร",
-  "SETTINGS.5eNoConcentrationN": "ปิดการติดตาม Concentration",
-  "SETTINGS.5eNoConcentrationL": "ปิดการติดตาม Concentration อัตโนมัติของระบบ",
-  "SETTINGS.5eNoExhaustionN": "ปิดระบบ exhaustion อัตโนมัติ",
-  "SETTINGS.5eNoExhaustionL": "ปิดการใส่เอฟเฟกต์ exhaustion อัตโนมัติของระบบ",
+  "SETTINGS.5eNoConcentrationN": "ปิดการติดตามสมาธิ",
+  "SETTINGS.5eNoConcentrationL": "ปิดการติดตามสมาธิอัตโนมัติของระบบ",
+  "SETTINGS.5eNoExhaustionN": "ปิดระบบความอ่อนล้าอัตโนมัติ",
+  "SETTINGS.5eNoExhaustionL": "ปิดการใส่เอฟเฟกต์ความอ่อนล้าอัตโนมัติของระบบ",
   "SETTINGS.5eGridAlignedSquareTemplatesL": "เทมเพลตสี่เหลี่ยมที่สร้างจากการร่ายคาถาหรือใช้ไอเทม จะล็อกให้ตรงกริดและหมุนไม่ได้",
   "SETTINGS.5eGridAlignedSquareTemplatesN": "เทมเพลตสี่เหลี่ยมตรงกริด",
   "SETTINGS.DND5E": {
@@ -7082,14 +7082,14 @@
       },
       "SenseVision": {
         "Name": "ซิงก์ประสาทสัมผัสกับการมองเห็นโทเคน",
-        "Hint": "ตั้งระยะมองเห็น โหมดการมองเห็น และโหมดตรวจจับของโทเคนอัตโนมัติตามประสาทสัมผัสของ Actor",
-        "Notice": "การมองเห็นและการตรวจจับซิงก์มาจาก {senses} ของ Actor นี้",
+        "Hint": "ตั้งระยะมองเห็น โหมดการมองเห็น และโหมดตรวจจับของโทเคนอัตโนมัติตามประสาทสัมผัสของตัวละคร",
+        "Notice": "การมองเห็นและการตรวจจับซิงก์มาจาก{senses}ของตัวละครนี้",
         "Senses": "ประสาทสัมผัส"
       }
     },
     "BLOODIED": {
-      "Name": "สถานะ Bloodied",
-      "Hint": "ตั้งว่าจะติดตามสถานะ Bloodied อัตโนมัติไหม และใครมองเห็น",
+      "Name": "สถานะเลือดพร่อง",
+      "Hint": "ตั้งว่าจะติดตามสถานะเลือดพร่องอัตโนมัติไหม และใครมองเห็น",
       "All": "แสดงกับโทเคนฝ่ายเดียวกัน เป็นกลาง และศัตรู",
       "Player": "แสดงเฉพาะโทเคนฝ่ายเดียวกัน",
       "None": "ไม่แสดง"
@@ -7116,31 +7116,31 @@
       "Label": "ตั้งค่าการต่อสู้",
       "Name": "การต่อสู้",
       "DexTiebreaker": {
-        "Name": "ตัดสินเสมอด้วย Dexterity",
-        "Hint": "ต่อท้ายค่า Dexterity ดิบเพื่อตัดสินเมื่อ Initiative เท่ากัน"
+        "Name": "ตัดสินเสมอด้วยความคล่องแคล่ว",
+        "Hint": "ต่อท้ายค่าความคล่องแคล่วดิบเพื่อตัดสินเมื่อลำดับการเล่นเท่ากัน"
       },
       "AutoApplyDowned": {
         "Name": "ใส่สถานะหมดสติ/ตายอัตโนมัติ",
-        "Hint": "ใส่สถานะ Dead หรือ Unconscious ให้สิ่งมีชีวิตอัตโนมัติเมื่อ HP เหลือ 0 ในการต่อสู้ NPC ที่ไม่สำคัญจะเป็น Dead ส่วน NPC สำคัญและตัวละครผู้เล่นจะเป็น Unconscious ก่อน และเป็น Dead ถ้าทอยเซฟความตายล้มเหลว 3 ครั้ง",
+        "Hint": "ใส่สถานะตายหรือหมดสติให้สิ่งมีชีวิตอัตโนมัติเมื่อพลังชีวิตเหลือ 0 ในการต่อสู้ ตัวละครประกอบที่ไม่สำคัญจะตาย ส่วนตัวละครประกอบสำคัญและตัวละครผู้เล่นจะหมดสติก่อน และตายถ้าทอยเซฟความตายล้มเหลว 3 ครั้ง",
         "None": "ไม่ใช้",
-        "DeadOnly": "เฉพาะ NPC (ตายอย่างเดียว)",
-        "NPCs": "เฉพาะ NPC (ตายและหมดสติ)",
+        "DeadOnly": "เฉพาะตัวละครประกอบ (ตายอย่างเดียว)",
+        "NPCs": "เฉพาะตัวละครประกอบ (ตายและหมดสติ)",
         "All": "ทุกครั้ง"
       },
       "InitiativeScore": {
-        "Name": "ค่า Initiative คงที่",
-        "Hint": "ใช้ค่า Initiative คงที่ของสิ่งมีชีวิต (10 + โบนัส) แทนการทอย Initiative",
+        "Name": "ค่าลำดับการเล่นคงที่",
+        "Hint": "ใช้ค่าลำดับการเล่นคงที่ของสิ่งมีชีวิต (10 + โบนัส) แทนการทอยลำดับการเล่น",
         "All": "ใช้ค่าคงที่กับทุกตัว",
-        "None": "ทอย Initiative ทุกครั้ง",
-        "NPCs": "ใช้ค่าคงที่กับ NPC ของ GM"
+        "None": "ทอยลำดับการเล่นทุกครั้ง",
+        "NPCs": "ใช้ค่าคงที่กับตัวละครประกอบของผู้คุมเกม"
       },
       "InitiativeGroupCombatants": {
         "Name": "จัดกลุ่มผู้ร่วมต่อสู้",
-        "Hint": "จัดกลุ่มผู้ร่วมต่อสู้ที่มีค่า Initiative เท่ากันในตัวติดตามการต่อสู้"
+        "Hint": "จัดกลุ่มผู้ร่วมต่อสู้ที่มีค่าลำดับการเล่นเท่ากันในตัวติดตามการต่อสู้"
       },
       "InitiativeGroupRoll": {
         "Name": "ทอยครั้งเดียวต่อชนิดสิ่งมีชีวิต",
-        "Hint": "ใช้ผลทอย Initiative เดียวกันกับสิ่งมีชีวิตที่เหมือนกัน"
+        "Hint": "ใช้ผลทอยลำดับการเล่นเดียวกันกับสิ่งมีชีวิตที่เหมือนกัน"
       }
     },
     "CONDITIONS": {
@@ -7158,8 +7158,8 @@
       }
     },
     "DEFAULTSKILLS": {
-      "Name": "skill เริ่มต้น",
-      "Hint": "skill เริ่มต้นที่แสดงบนชีต NPC เสมอไม่ว่าจะชำนาญระดับไหน"
+      "Name": "ทักษะเริ่มต้น",
+      "Hint": "ทักษะเริ่มต้นที่แสดงบนชีตตัวละครประกอบเสมอไม่ว่าจะชำนาญระดับไหน"
     },
     "ENCOUNTERS": {
       "Name": "การเผชิญหน้า",
@@ -7168,13 +7168,13 @@
         "Hint": "ตั้งว่าจะเพิ่มสมาชิกการเผชิญหน้าเข้าการต่อสู้ไหมเมื่อวางลงฉาก",
         "CreateCombatants": "เพิ่มเข้าการต่อสู้",
         "None": "ไม่ทำอะไร",
-        "RollInitiative": "เพิ่มเข้าการต่อสู้และทอย Initiative"
+        "RollInitiative": "เพิ่มเข้าการต่อสู้และทอยลำดับการเล่น"
       }
     },
     "General": "ทั่วไป",
     "LOYALTY": {
-      "Hint": "เปิดใช้การติดตาม Loyalty (ตัวเลือกเสริม)",
-      "Name": "ค่า Loyalty"
+      "Hint": "เปิดใช้การติดตามความภักดี (ตัวเลือกเสริม)",
+      "Name": "ค่าความภักดี"
     },
     "METRIC": {
       "LengthUnits": {
@@ -7187,29 +7187,29 @@
       },
       "WeightUnits": {
         "Name": "ใช้หน่วยน้ำหนักเมตริก",
-        "Hint": "เปลี่ยน lb ทั้งหมดเป็น kg และคำนวณน้ำหนักบรรทุกด้วยหน่วยเมตริก"
+        "Hint": "เปลี่ยนหน่วยปอนด์ทั้งหมดเป็นกิโลกรัม และคำนวณน้ำหนักบรรทุกด้วยหน่วยเมตริก"
       }
     },
     "NPCS": {
-      "Name": "ตัวละครของ GM",
+      "Name": "ตัวละครประกอบ",
       "AutoRecharge": {
-        "Name": "Recharge ความสามารถ",
-        "Hint": "ทอย Recharge ความสามารถของ NPC อัตโนมัติตอนต้นเทิร์นของ NPC",
-        "No": "ไม่ Recharge อัตโนมัติ",
-        "Silent": "Recharge โดยไม่สร้างการ์ดแชต",
-        "Yes": "Recharge และแสดงการ์ดแชต"
+        "Name": "ชาร์จความสามารถใหม่",
+        "Hint": "ทอยชาร์จความสามารถของตัวละครประกอบใหม่อัตโนมัติตอนต้นเทิร์นของตัวละครนั้น",
+        "No": "ไม่ชาร์จใหม่อัตโนมัติ",
+        "Silent": "ชาร์จใหม่โดยไม่สร้างการ์ดแชต",
+        "Yes": "ชาร์จใหม่และแสดงการ์ดแชต"
       },
       "AutoRollNPCHP": {
-        "Name": "HP",
-        "Hint": "ตั้งว่าจะทอย HP สูงสุดของ NPC ไหมทุกครั้งที่สร้างโทเคนใหม่",
+        "Name": "พลังชีวิต",
+        "Hint": "ตั้งว่าจะทอยพลังชีวิตสูงสุดของตัวละครประกอบไหมทุกครั้งที่สร้างโทเคนใหม่",
         "No": "ไม่ทอย",
         "Silent": "ทอยโดยไม่สร้างการ์ดแชต",
         "Yes": "ทอยและสร้างการ์ดแชต"
       }
     },
     "PIETY": {
-      "Hint": "เปิดใช้การติดตาม Piety ของตัวละครผู้เล่น (ตัวเลือกเสริม)",
-      "Name": "ค่า Piety"
+      "Hint": "เปิดใช้การติดตามความศรัทธาของตัวละครผู้เล่น (ตัวเลือกเสริม)",
+      "Name": "ค่าความศรัทธา"
     },
     "PERMISSIONS": {
       "AllowDamage": {
@@ -7217,25 +7217,25 @@
         "Name": "ให้ผู้เล่นใส่ความเสียหายได้"
       },
       "AllowEffects": {
-        "Hint": "ให้ผู้เล่นใช้ถาดใส่เอฟเฟกต์ได้ เมื่อ Actor ที่ตัวเองเป็นเจ้าของเป็นเป้าของเอฟเฟกต์",
+        "Hint": "ให้ผู้เล่นใช้ถาดใส่เอฟเฟกต์ได้ เมื่อตัวละครที่ตัวเองเป็นเจ้าของเป็นเป้าของเอฟเฟกต์",
         "Name": "ให้ผู้เล่นใส่เอฟเฟกต์ได้"
       },
       "AllowRests": {
-        "Hint": "ให้ผู้เล่นพักจากชีตตัวละครได้เอง ถ้าปิด ผู้เล่นจะพักได้เฉพาะเมื่อ GM สั่งพักจากปาร์ตี้",
+        "Hint": "ให้ผู้เล่นพักจากชีตตัวละครได้เอง ถ้าปิด ผู้เล่นจะพักได้เฉพาะเมื่อผู้คุมเกมสั่งพักจากปาร์ตี้",
         "Name": "ให้พักเองได้"
       },
       "AllowSummoning": {
-        "Hint": "ให้ผู้เล่นใช้ความสามารถอัญเชิญเพื่อเรียก Actor ได้ ผู้เล่นต้องมีสิทธิ์ Create Tokens ของ core ด้วย",
+        "Hint": "ให้ผู้เล่นใช้ความสามารถอัญเชิญเพื่อเรียกตัวละครได้ ผู้เล่นต้องมีสิทธิ์ 'สร้างโทเคน' ของระบบหลักด้วย",
         "Name": "อนุญาตการอัญเชิญ"
       },
       "AllowTransformation": {
-        "Hint": "ให้ผู้เล่นแปลงร่าง Actor ของตัวเองได้ ผู้เล่นต้องมีสิทธิ์ Create Actors และ Create Tokens ของ core ด้วย",
+        "Hint": "ให้ผู้เล่นแปลงร่างตัวละครของตัวเองได้ ผู้เล่นต้องมีสิทธิ์ 'สร้างตัวละคร' และ 'สร้างโทเคน' ของระบบหลักด้วย",
         "Name": "อนุญาตการแปลงร่าง"
       }
     },
     "RENOWN": {
-      "Hint": "เปิดใช้การติดตาม Renown ของตัวละครและกลุ่ม (ตัวเลือกเสริม)",
-      "Name": "ค่า Renown"
+      "Hint": "เปิดใช้การติดตามชื่อเสียงของตัวละครและกลุ่ม (ตัวเลือกเสริม)",
+      "Name": "ค่าชื่อเสียง"
     },
     "RULESVERSION": {
       "Name": "เวอร์ชันกฎ",
@@ -7252,8 +7252,8 @@
       "Label": "ตั้งค่ากฎทางเลือก",
       "Name": "กฎทางเลือก",
       "AllowFeats": {
-        "Hint": "ให้ผู้เล่นเลือก feat แทนการเพิ่มค่าความสามารถตอนเลเวลอัป เมื่อใช้กฎเดิม (Legacy)",
-        "Name": "อนุญาต Feat"
+        "Hint": "ให้ผู้เล่นเลือกพรสวรรค์แทนการเพิ่มค่าความสามารถตอนเลเวลอัป เมื่อใช้กฎฉบับเดิม (2014)",
+        "Name": "อนุญาตพรสวรรค์"
       },
       "CurrencyWeight": {
         "Hint": "เงินที่พกอยู่มีผลกับน้ำหนักบรรทุกของตัวละคร",
@@ -7267,55 +7267,55 @@
         "Variant": "ทางเลือก (แบกหนักและแบกหนักมาก)"
       },
       "HonorScore": {
-        "Hint": "เปิดใช้ค่าความสามารถ Honor (ตัวเลือกเสริม)",
-        "Name": "ค่าความสามารถ Honor"
+        "Hint": "เปิดใช้ค่าความสามารถเกียรติยศ (ตัวเลือกเสริม)",
+        "Name": "ค่าความสามารถเกียรติยศ"
       },
       "LevelingMode": {
         "Hint": "กำหนดวิธีที่ผู้เล่นขึ้นเลเวล",
         "Name": "โหมดขึ้นเลเวล",
-        "NoXP": "ขึ้นเลเวลโดยไม่ใช้ XP",
-        "XP": "ค่าประสบการณ์ (XP)",
-        "XPBoons": "ค่าประสบการณ์ (XP) พร้อม Epic Boon"
+        "NoXP": "ขึ้นเลเวลโดยไม่ใช้แต้มประสบการณ์",
+        "XP": "แต้มประสบการณ์",
+        "XPBoons": "แต้มประสบการณ์ พร้อมพรมหากาพย์"
       },
       "ProficiencyModifier": {
-        "Bonus": "PHB: โบนัส (+2, +3, +4, +5, +6)",
-        "Dice": "DMG: ลูกเต๋า (1d4, 1d6, 1d8, 1d10, 1d12)",
+        "Bonus": "คู่มือผู้เล่น: โบนัส (+2, +3, +4, +5, +6)",
+        "Dice": "คู่มือผู้คุมเกม: ลูกเต๋า (1d4, 1d6, 1d8, 1d10, 1d12)",
         "Hint": "ตั้งให้โบนัสความชำนาญเป็นค่าคงที่หรือทอยลูกเต๋า",
         "Name": "ทางเลือกโบนัสความชำนาญ"
       },
       "Rest": {
-        "Epic": "Epic Heroism (พักยาว: 1 ชั่วโมง, พักสั้น: 1 นาที)",
-        "Gritty": "Gritty Realism (พักยาว: 7 วัน, พักสั้น: 8 ชั่วโมง)",
+        "Epic": "วีรชนมหากาพย์ (พักยาว: 1 ชั่วโมง, พักสั้น: 1 นาที)",
+        "Gritty": "สมจริงแบบโหด (พักยาว: 7 วัน, พักสั้น: 8 ชั่วโมง)",
         "Hint": "ตั้งว่าจะใช้กฎการพักแบบไหนในเกมของระบบนี้",
         "Name": "รูปแบบการพัก",
-        "Normal": "Player's Handbook (พักยาว: 8 ชั่วโมง, พักสั้น: 1 ชั่วโมง)"
+        "Normal": "คู่มือผู้เล่น (พักยาว: 8 ชั่วโมง, พักสั้น: 1 ชั่วโมง)"
       },
       "SanityScore": {
-        "Hint": "เปิดใช้ค่าความสามารถ Sanity (ตัวเลือกเสริม)",
-        "Name": "ค่าความสามารถ Sanity"
+        "Hint": "เปิดใช้ค่าความสามารถสติสัมปชัญญะ (ตัวเลือกเสริม)",
+        "Name": "ค่าความสามารถสติสัมปชัญญะ"
       }
     },
     "VISIBILITY": {
-      "Hint": "ตัวเลือกต่าง ๆ ที่กำหนดว่าผู้เล่นเห็นข้อมูลบางอย่างที่ DM อาจอยากเก็บเป็นความลับได้ไหม",
+      "Hint": "ตัวเลือกต่าง ๆ ที่กำหนดว่าผู้เล่นเห็นข้อมูลบางอย่างที่ผู้คุมเกมอาจอยากเก็บเป็นความลับได้ไหม",
       "Label": "ตั้งค่าการมองเห็นข้อมูล",
       "Name": "การมองเห็นข้อมูล",
       "Attack": {
         "Name": "การเห็นผลการโจมตี",
         "Hint": "กำหนดว่าผู้เล่นเห็นผลทอยโจมตีในการ์ดแชตแค่ไหน",
-        "All": "แสดงผลและ AC ของเป้า",
+        "All": "แสดงผลและค่าเกราะของเป้า",
         "HideAC": "แสดงแค่ผล",
         "None": "ซ่อนทั้งหมด"
       },
       "Challenge": {
         "All": "แสดงทั้งหมด",
-        "Hint": "กำหนดว่าผู้เล่นเห็น DC ของการทอยไหนบ้าง และจะไฮไลต์สำเร็จ/ล้มเหลวไหม",
-        "Name": "การเห็น DC",
+        "Hint": "กำหนดว่าผู้เล่นเห็นค่ายากของการทอยไหนบ้าง และจะไฮไลต์สำเร็จ/ล้มเหลวไหม",
+        "Name": "การเห็นค่ายาก",
         "None": "ซ่อนทั้งหมด",
         "Player": "แสดงเฉพาะของผู้เล่นคนอื่น"
       },
       "ItemDescriptions": {
-        "Hint": "ซ่อนคำอธิบายไอเทมของ NPC จากผู้เล่นเมื่อ DM โพสต์ลงแชต จะซ่อนเฉพาะไอเทมที่ไม่ได้ตั้ง Chat Description ไว้",
-        "Name": "ซ่อนคำอธิบาย NPC"
+        "Hint": "ซ่อนคำอธิบายไอเทมของตัวละครประกอบจากผู้เล่นเมื่อผู้คุมเกมโพสต์ลงแชต จะซ่อนเฉพาะไอเทมที่ไม่ได้ตั้งคำอธิบายสำหรับแชตไว้",
+        "Name": "ซ่อนคำอธิบายตัวละครประกอบ"
       }
     }
   },
