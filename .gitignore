@@ -2,3 +2,4 @@ extract/
 __pycache__/
 work/in/
 work/out/
+dist/
