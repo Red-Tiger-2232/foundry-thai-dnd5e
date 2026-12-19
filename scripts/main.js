@@ -256,6 +256,21 @@ function wrapPrepare(cls, fn) {
   }
 }
 
+// Foundry's first-launch tips are saved into chat in whatever language the GM had
+// when the world was created; show them in the current language instead.
+function translateWelcome(message, html) {
+  if ( !message.getFlag?.("core", "nue") || game.i18n.lang === "en" ) return;
+  const box = html.querySelector(".message-content");
+  if ( !box ) return;
+  const L = k => game.i18n.localize(`NUE.${k}`);
+  const invite = message.content.includes('nue">' + (game.i18n._fallback?.NUE?.FirstLaunchInvite ?? "Inviting Your Players"))
+    || message.content.includes("FirstLaunchInvite") || /Inviting Your Players|Invitation Links/.test(message.content);
+  const parts = invite ? ["FirstLaunchInvite", "FirstLaunchInviteBody", "FirstLaunchTroubleshooting"]
+    : ["FirstLaunchHeader", "FirstLaunchBody", "FirstLaunchKB"];
+  box.innerHTML = `<h3 class="nue">${L(parts[0])}</h3><p class="nue">${L(parts[1])}</p>`
+    + `<p class="nue">${L(parts[2])}</p><footer class="nue">${L("FirstLaunchHint")}</footer>`;
+}
+
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "enabled", {
     name: "แสดงคำอธิบายภาษาไทย",
@@ -281,6 +296,7 @@ Hooks.once("init", () => {
   wrapPrepare(CONFIG.RollTable.documentClass, translateTable);
   wrapPrepare(CONFIG.TableResult.documentClass, translateResult);
   Hooks.on("renderChatMessageHTML", addRollTooltip);
+  Hooks.on("renderChatMessageHTML", translateWelcome);
   if ( game.settings.get(MODULE_ID, "thaiWords") ) Hooks.once("ready", startDisplayLayer);
   console.log(`${MODULE_ID} | Thai text ready: ${Object.keys(DATA.spells).length} spells, `
     + `${Object.keys(DATA.texts).length} other texts, `
