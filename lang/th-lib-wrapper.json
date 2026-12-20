@@ -1,0 +1,146 @@
+{
+	"lib-wrapper": {
+		"settings": {
+			"yes": "ใช่",
+			"no": "ไม่",
+			"save": "บันทึก",
+			"reload": "โหลดใหม่",
+			"reset": "รีเซ็ต",
+
+			"notify-issues-gm": {
+				"name": "แจ้ง GM เมื่อพบปัญหา",
+				"hint": "แจ้งเตือน GM เมื่อพบปัญหา เช่น โมดูลชนกัน"
+			},
+			"notify-issues-player": {
+				"name": "แจ้งผู้เล่นเมื่อพบปัญหา",
+				"hint": "แจ้งเตือนผู้เล่นเมื่อพบปัญหา เช่น โมดูลชนกัน"
+			},
+			"high-performance-mode": {
+				"name": "โหมดประสิทธิภาพสูง",
+				"hint": "ปิดการตรวจหาการชนกันแบบไดนามิกเกือบทั้งหมดเพื่อให้เร็วขึ้น เหมาะกับเครื่องสเปกต่ำ แต่จะตรวจเจอการชนกันได้น้อยลงมาก จึงควรปิดโหมดนี้ตอนติดตั้งหรืออัปเดตแพ็กเกจ"
+			},
+			"log-verbosity": {
+				"name": "ระดับรายละเอียดของ log",
+				"hint": "ระดับรายละเอียดของข้อความ libWrapper ในคอนโซล JavaScript",
+				"choices": {
+					"never"   : "ไม่แสดงเลย",
+					"all"     : "ทั้งหมด",
+					"trace"   : "Trace",
+					"debug"   : "Debug",
+					"info"    : "ข้อมูล",
+					"warning" : "คำเตือน",
+					"error"   : "ข้อผิดพลาด",
+					"critical": "ร้ายแรง",
+					"always"  : "แสดงเสมอ"
+				}
+			},
+
+			"menu": {
+				"title": "เมนูตั้งค่า libWrapper",
+
+				"priorities": {
+					"name": "ลำดับความสำคัญ",
+					"package-inactive": "ไม่ได้เปิดใช้",
+					"statistics-disabled": "หมายเหตุ: ปิดการเก็บสถิติอยู่ จึงแสดงแพ็กเกจที่ไม่ได้จัดลำดับไม่ได้",
+
+					"prioritized": {
+						"title": "แพ็กเกจที่ให้ความสำคัญก่อน",
+						"hint": "แพ็กเกจในรายการนี้จะได้ลำดับก่อนแพ็กเกจที่ไม่อยู่ในรายการ\nยิ่งอยู่สูงในรายการ ยิ่งได้ลำดับก่อน"
+					},
+
+					"unprioritized": {
+						"title": "แพ็กเกจที่ไม่ได้จัดลำดับ",
+						"hint": "แพ็กเกจเหล่านี้ไม่ได้ถูกเลื่อนขึ้นหรือลง\nลำดับระหว่างกันเป็นแบบมาก่อนได้ก่อน\nแพ็กเกจใหม่จะอยู่ในรายการนี้"
+					},
+
+					"deprioritized": {
+						"title": "แพ็กเกจที่ให้ความสำคัญทีหลัง",
+						"hint": "แพ็กเกจในรายการนี้จะได้ลำดับหลังแพ็กเกจที่ไม่อยู่ในรายการ\nยิ่งอยู่สูงในรายการ ยิ่งได้ลำดับก่อน",
+						"note": "แพ็กเกจที่ไม่ได้ใช้ libWrapper จะได้ลำดับหลังสุด แม้แต่หลังแพ็กเกจในรายการนี้"
+					}
+				},
+
+				"conflicts": {
+					"name": "การชนกัน",
+					"none-detected": "ไม่พบการชนกัน",
+					"statistics-disabled": "ปิดการเก็บสถิติอยู่",
+					"show-ignored": "แสดงการชนกันที่ละเว้นไว้"
+				},
+
+				"active-wrappers": {
+					"name": "Wrapper ที่ทำงานอยู่",
+					"none-active": "ตอนนี้ไม่มี wrapper ที่ทำงานอยู่"
+				},
+
+				"about": {
+					"name": "เกี่ยวกับ",
+					"full-name": "เกี่ยวกับ libWrapper",
+					"credits": "{name} {version} โดย {author}",
+					"credits-translation": "แปลไทยโดยโมดูล D&D 5e ภาษาไทย",
+
+					"description": "'libWrapper' เป็นไลบรารีที่ช่วยให้ผู้พัฒนาแพ็กเกจแก้โค้ดหลักของ Foundry VTT ได้ง่าย และลดโอกาสชนกับแพ็กเกจอื่น",
+					"info": "ดูข้อมูลเพิ่มเติมของโมดูลนี้ได้ที่ <a href=\"{repo_url}\">คลังแพ็กเกจของ Foundry VTT</a> และ <a href=\"{github_url}\">หน้า Github</a> ของโปรเจกต์",
+					"support": "<b>ถ้าเจอปัญหา</b> วิธีที่ง่ายที่สุดคือถามในชุมชน ช่องทางช่วยเหลือที่ใหญ่ที่สุดคือ:",
+					"issue-tracker": "ถ้าเจอ <b>ข้อผิดพลาดภายในของ libWrapper</b> หรือคุณเป็น <b>ผู้พัฒนาแพ็กเกจ</b> ส่งคำขอความช่วยเหลือได้ที่ <a href=\"{issues_url}\">Github Issue Tracker ของ libWrapper</a>"
+				},
+
+				"warning-reset-priorities": "การรีเซ็ตลำดับความสำคัญจะย้ายทุกแพ็กเกจกลับไปเป็น 'ไม่ได้จัดลำดับ' ย้อนกลับไม่ได้ ต้องการทำต่อหรือไม่?",
+				"warning-save": "ควรโหลดหน้านี้ใหม่เพื่อใช้ลำดับความสำคัญใหม่ ต้องการโหลดใหม่หรือไม่?"
+			}
+		},
+
+		"packages": {
+			"unknown-title": "ไม่ทราบ",
+
+			"type-plus-id": "{type} {id}",
+			"type-plus-title": "{type} {title}",
+
+			"types": {
+				"module" : "โมดูล",
+				"system" : "ระบบ",
+				"world"  : "สคริปต์ของโลก",
+				"unknown": "แพ็กเกจ"
+			}
+		},
+
+		"error": {
+			"see-js-console": "(ดูคอนโซล JS)",
+			"tech-details": "== รายละเอียดทางเทคนิค:",
+			"community-support": "ขอความช่วยเหลือจากชุมชน:",
+			"not-lw": "นี่*ไม่ใช่*บั๊กของ libWrapper",
+
+			"external": {
+				"notification": "{title}: พบข้อผิดพลาดใน{type}",
+				"message": "พบข้อผิดพลาดใน{type} {title}",
+				"info": "ดูข้อมูลของ{type}นี้ได้ที่: {url}",
+				"report": "แจ้งปัญหานี้ได้ที่: {url}",
+				"likely-not-updated": "{type}นี้น่าจะยังไม่ได้อัปเดตให้รองรับ FVTT {version}"
+			},
+
+			"internal": {
+				"message": "พบข้อผิดพลาดภายใน",
+				"message-with-package": "พบข้อผิดพลาดภายใน เกี่ยวกับ{type} {title}",
+				"info": "ดูข้อมูลของ libWrapper ได้ที่: {url}",
+				"report": "แจ้งปัญหานี้ได้ที่: {url}"
+			},
+
+			"conflict": {
+				"potential": "{main} และ {other} แก้ส่วนเดียวกันของ FoundryVTT จึงมีโอกาสชนกันสูง",
+				"confirmed": "พบการชนกันระหว่าง {main} และ {other}",
+				"info": "ดูข้อมูลของแพ็กเกจเหล่านี้ได้ที่:",
+				"report": "แจ้งการชนกันนี้ได้ที่:"
+			}
+		},
+
+		"support-channels": [
+			{
+				"title": "ช่อง #modules-troubleshooting ใน Discord ของ FoundryVTT",
+				"url": "https://discord.gg/foundryvtt"
+			},
+			{
+				"title": "FoundryVTT Reddit",
+				"url": "https://www.reddit.com/r/FoundryVTT"
+			}
+		]
+	}
+}

@@ -2,7 +2,7 @@
   "id": "thai-dnd5e",
   "title": "D&D 5e ภาษาไทย (Thai translation)",
   "description": "<p>แปล D&D 5e (dnd5e) เป็นภาษาไทยทั้งระบบ สำหรับผู้เล่นและ GM ที่อ่านภาษาอังกฤษไม่คล่อง: คาถา สภาวะ ความสามารถของคลาส เผ่า ภูมิหลัง feat ไอเทม มอนสเตอร์ หนังสือกฎ ตารางสุ่ม ปุ่มต่าง ๆ และหน้าตาของ Foundry ชื่อเป็นภาษาอังกฤษ ชี้เมาส์เห็นชื่อไทย (เปิดโหมดชื่อไทยได้) ค่าความสามารถเป็นอังกฤษ คาถามีกล่องสรุป \"ใครทอยอะไร\" แปลในหน่วยความจำ ไม่แก้ข้อมูลในโลก ปิดโมดูลแล้วกลับเป็นภาษาอังกฤษ</p><p>Thai translation of the dnd5e system SRD content and the Foundry VTT interface.</p>",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -42,6 +42,24 @@
       "name": "ภาษาไทย (Thai)",
       "path": "lang/th.json",
       "system": "dnd5e"
+    },
+    {
+      "lang": "th",
+      "name": "ภาษาไทย (Thai)",
+      "path": "lang/th-ddb-importer.json",
+      "module": "ddb-importer"
+    },
+    {
+      "lang": "th",
+      "name": "ภาษาไทย (Thai)",
+      "path": "lang/th-lib-wrapper.json",
+      "module": "lib-wrapper"
+    },
+    {
+      "lang": "th",
+      "name": "ภาษาไทย (Thai)",
+      "path": "lang/th-plutonium.json",
+      "module": "plutonium"
     }
   ]
 }

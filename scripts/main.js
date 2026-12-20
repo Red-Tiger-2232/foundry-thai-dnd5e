@@ -116,11 +116,19 @@ function translateItem(item) {
   }
   entry ||= textEntry(description.value);
   // Imported copies (D&D Beyond importer, Plutonium, hand-made) have different English text: match by name.
-  if ( !entry && !/[\u0E00-\u0E7F]/.test(description.value) ) entry = entryByName(item);
+  if ( !entry && !/[\u0E00-\u0E7F]/.test(description.value) ) {
+    entry = entryByName(item);
+    // Imported weapons carry the proficiency/mastery boilerplate: keep it (in Thai) after the matched text.
+    const extra = item.type === "weapon" ? weaponTextThai(description.value) : null;
+    if ( extra && extra !== description.value ) {
+      const kept = !entry ? statBlockThai(extra) : extra.replace(/<p[^>]*>(?:(?![\u0E00-\u0E7F])[\s\S])*?<\/p>/g, "");   // drop paragraphs still in English
+      entry = { ...(entry ?? { th: item.name, gm: [] }), desc: (entry?.desc ?? "") + kept };
+    }
+  }
   if ( entry ) description.value = spellHTML(entry, item.name);
   else {
     // No Thai text for this one (imported monster, book content): translate the stat-block phrases.
-    description.value = statBlockThai(description.value);
+    description.value = statBlockThai(weaponTextThai(description.value));
     if ( description.chat ) description.chat = statBlockThai(description.chat);
   }
 }
@@ -152,6 +160,36 @@ const STAT_RULES = [
   [new RegExp(`(${ABIL}) Saving Throw: DC (\\d+)`, "g"), "ทอยเซฟ $1: DC $2"],
   [/\bFailure:/g, "ล้มเหลว:"], [/\bSuccess:/g, "สำเร็จ:"]
 ];
+// Weapon boilerplate that importers (D&D Beyond, Plutonium) put in otherwise empty weapon descriptions:
+// the proficiency sentence, the mastery intro and the mastery property paragraph (2024 rules).
+const MASTERY_TH = {
+  Cleave: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยการทอยโจมตีระยะประชิดด้วยอาวุธนี้ คุณทอยโจมตีระยะประชิดด้วยอาวุธนี้ใส่สิ่งมีชีวิตตัวที่สองได้ โดยตัวที่สองต้องอยู่ห่างตัวแรกไม่เกิน 5 ฟุตและอยู่ในระยะเอื้อมของคุณ ถ้าโดน ตัวที่สองรับความเสียหายของอาวุธ แต่ไม่ต้องบวกค่าปรับความสามารถของคุณ เว้นแต่ค่าปรับนั้นติดลบ คุณโจมตีเพิ่มแบบนี้ได้ 1 ครั้งต่อเทิร์น",
+  Graze: "ถ้าการทอยโจมตีด้วยอาวุธนี้พลาดสิ่งมีชีวิตตัวหนึ่ง คุณสร้างความเสียหายใส่สิ่งมีชีวิตนั้นได้เท่ากับค่าปรับความสามารถที่คุณใช้ทอยโจมตี ความเสียหายนี้เป็นชนิดเดียวกับของอาวุธ และเพิ่มได้ด้วยการเพิ่มค่าปรับความสามารถเท่านั้น",
+  Nick: "เมื่อคุณทำการโจมตีเพิ่มจากคุณสมบัติ Light คุณทำการโจมตีนั้นเป็นส่วนหนึ่งของแอคชัน Attack แทนการใช้ Bonus Action ได้ คุณทำการโจมตีเพิ่มนี้ได้แค่ 1 ครั้งต่อเทิร์น",
+  Push: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยอาวุธนี้ คุณผลักสิ่งมีชีวิตนั้นออกไปตรง ๆ จากตัวคุณได้ไกลสุด 10 ฟุต ถ้ามันมีขนาด Large หรือเล็กกว่า",
+  Sap: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยอาวุธนี้ สิ่งมีชีวิตนั้นจะติด Disadvantage กับการทอยโจมตีครั้งถัดไปของมัน ที่ทำก่อนถึงต้นเทิร์นถัดไปของคุณ",
+  Slow: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยอาวุธนี้และทำความเสียหายได้ คุณลดความเร็ว (Speed) ของมันลง 10 ฟุตได้จนถึงต้นเทิร์นถัดไปของคุณ ถ้าสิ่งมีชีวิตโดนอาวุธที่มีคุณสมบัตินี้หลายครั้ง ความเร็วจะลดรวมกันไม่เกิน 10 ฟุต",
+  Topple: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยอาวุธนี้ คุณบังคับให้มันทอยเซฟ Constitution ได้ (DC เท่ากับ 8 + ค่าปรับความสามารถที่ใช้ทอยโจมตี + โบนัสความชำนาญของคุณ) ถ้าเซฟล้มเหลว มันจะติดสภาวะ Prone",
+  Vex: "ถ้าคุณโจมตีโดนสิ่งมีชีวิตด้วยอาวุธนี้และทำความเสียหายได้ คุณจะได้ Advantage กับการทอยโจมตีครั้งถัดไปใส่สิ่งมีชีวิตนั้น ที่ทำก่อนจบเทิร์นถัดไปของคุณ"
+};
+const MASTERY_RE = new RegExp(`^\\s*(${Object.keys(MASTERY_TH).join("|")})\\s*\\.\\s*(?:If|When)\\b`, "i");
+const plainText = html => html.replace(/@\w+\[[^\]]*\](?:\{([^}]*)\})?/g, (m, l) => l ?? "")
+  .replace(/\[\[[^\]]*\]\](?:\{([^}]*)\})?/g, (m, l) => l ?? "").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ");
+function weaponTextThai(html) {
+  if ( !html || !/allows you to add your proficiency bonus|mastery propert|\b(?:If you hit|If your attack roll|When you make the extra attack)/i.test(html) ) return html;
+  html = html.replace(/Proficiency with (?:an? |the )?(.+?) allows you to add your proficiency bonus to the attack roll for any attack you make with (?:it|them)\.?/gi,
+    "ถ้าคุณมีความชำนาญ (proficiency) กับ $1 จะบวกโบนัสความชำนาญเข้ากับการทอยโจมตีทุกครั้งที่โจมตีด้วยอาวุธนี้");
+  html = html.replace(/This weapon has the following mastery propert(?:y|ies)\.\s*To use (?:this|these) propert(?:y|ies), you must have a feature that lets you use (?:it|them)\.?/gi,
+    "อาวุธนี้มีคุณสมบัติ Mastery ต่อไปนี้ คุณต้องมีความสามารถที่ให้ใช้ Weapon Mastery ได้ จึงจะใช้คุณสมบัตินี้ได้");
+  return html.replace(/(<p[^>]*>)([\s\S]*?)(<\/p>)/g, (m, open, inner, close) => {
+    const k = plainText(inner).match(MASTERY_RE)?.[1];
+    if ( !k ) return m;
+    const key = Object.keys(MASTERY_TH).find(x => x.toLowerCase() === k.toLowerCase());
+    const at = inner.search(/\b(?:If you|If your|When you)\b/);
+    return at < 0 ? m : `${open}${inner.slice(0, at)}${MASTERY_TH[key]}${close}`;
+  });
+}
+
 function statBlockThai(html) {
   if ( !html || !/to hit|Attack Roll:|saving throw|Saving Throw:| damage\b/.test(html) ) return html;
   // Only touch text, not tags or enricher brackets.

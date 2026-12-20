@@ -1,0 +1,9 @@
+{
+	"PLUT.Delete": "ลบ",
+	"PLUT.Reset": "รีเซ็ต",
+	"PLUT.Name": "ชื่อ",
+	"PLUT.Type": "ประเภท",
+	"PLUT.Find items...": "ค้นหาไอเทม...",
+
+	"TYPES.JournalEntryPage.plutonium.url": "URL ที่ฝังไว้"
+}
